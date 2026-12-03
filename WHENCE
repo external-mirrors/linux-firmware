@@ -6897,6 +6897,22 @@ SPDX-License-Identifier: LicenseRef-LICENCE.mediatek
 
 --------------------------------------------------------------------------
 
+Driver: mt7928 - MediaTek MT7928 Wireless MACs
+
+File: mediatek/mt7928/CBMCU_CODE_MT7935_1_1.bin
+Version: 20261130T140504
+File: mediatek/mt7928/WIFI_MT7935_PATCH_MCU_1_1_hdr.bin
+Version: 20261130140526a
+File: mediatek/mt7928/WIFI_MT7935_PHY_RAM_CODE_1_1.bin
+Version: 20261130140516
+File: mediatek/mt7928/WIFI_RAM_CODE_MT7935_1_1.bin
+Version: 20261130140707
+
+Licence: Redistributable. See LICENCE.mediatek for details.
+SPDX-License-Identifier: LicenseRef-LICENCE.mediatek
+
+--------------------------------------------------------------------------
+
 Driver: mtk-2p5ge - MediaTek MT798x Internal 2.5G Ethernet Phy
 
 File: mediatek/mt7988/i2p5ge-phy-pmb.bin
