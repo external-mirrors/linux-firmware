@@ -6897,6 +6897,16 @@ SPDX-License-Identifier: LicenseRef-LICENCE.mediatek
 
 --------------------------------------------------------------------------
 
+Driver: mt7928 - MediaTek MT7928 bluetooth chipset
+
+File: mediatek/mt7928/BT_RAM_CODE_MT7935_1_1_hdr.bin
+Version: 20261130140646
+
+Licence: Redistributable. See LICENCE.mediatek for details.
+SPDX-License-Identifier: LicenseRef-LICENCE.mediatek
+
+--------------------------------------------------------------------------
+
 Driver: mtk-2p5ge - MediaTek MT798x Internal 2.5G Ethernet Phy
 
 File: mediatek/mt7988/i2p5ge-phy-pmb.bin
