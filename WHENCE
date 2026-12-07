@@ -7674,7 +7674,7 @@ RawFile: qcom/kaanapali/soccpr.jsn
 # qcom/maili
 File: qcom/maili/adsp.mbn
 File: qcom/maili/adsp_dtb.mbn
-Version: LPAIDSP.HT.1.6-00701.4-HAWI-3
+Version: LPAIDSP.HT.1.6-00962.8-HAWI-1
 RawFile: qcom/maili/adspr.jsn
 RawFile: qcom/maili/adsps.jsn
 RawFile: qcom/maili/adspua.jsn
