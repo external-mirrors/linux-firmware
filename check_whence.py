@@ -41,6 +41,15 @@ def list_whence_files():
                 continue
 
 
+def list_whence_license_refs():
+    with open("WHENCE", encoding="utf-8") as whence:
+        for line in whence:
+            match = re.match(r"SPDX-License-Identifier:\s*(.*)", line)
+            if match:
+                for name in re.findall(r"LicenseRef-[^\s()]*", match.group(1)):
+                    yield name
+
+
 def list_links_list():
     with open("WHENCE", encoding="utf-8") as whence:
         for line in whence:
@@ -133,6 +142,11 @@ def main():
     for name in set(link for link in whence_links if whence_links.count(link) > 1):
         sys.stderr.write("E: %s listed in WHENCE twice\n" % name)
         ret = 1
+
+    for name in sorted(set(list_whence_license_refs())):
+        if not re.fullmatch(r"LicenseRef-[A-Za-z0-9.-]+", name):
+            sys.stderr.write("E: %s is not a valid SPDX identifier\n" % name)
+            ret = 1
 
     for name in set(file for file in whence_files if os.path.islink(file)):
         sys.stderr.write("E: %s listed in WHENCE as File, but is a symlink\n" % name)
