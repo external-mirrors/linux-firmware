@@ -7350,6 +7350,7 @@ File: qcom/gen70500_sqe.fw
 Version: v1.62
 File: qcom/x1e80100/gen70500_zap.mbn
 Version: v0.15
+Link: qcom/x1e80100/Thundercomm/DEVKIT/qcdxkmsuc8380.mbn -> ../../gen70500_zap.mbn
 File: qcom/gen70900_aqe.fw
 Version: v0.23
 File: qcom/gen70900_sqe.fw
@@ -7595,6 +7596,8 @@ RawFile: qcom/x1e80100/LENOVO/21N1/adspua.jsn
 File: qcom/x1e80100/cdsp.mbn
 File: qcom/x1e80100/cdsp_dtb.mbn
 Version: CDSP.HT.2.9.c1-00094-HAMOA-1
+Link: qcom/x1e80100/Thundercomm/DEVKIT/qccdsp8380.mbn -> ../../cdsp.mbn
+Link: qcom/x1e80100/Thundercomm/DEVKIT/cdsp_dtbs.elf -> ../../cdsp_dtb.mbn
 RawFile: qcom/x1e80100/cdspr.jsn
 File: qcom/x1e80100/LENOVO/21N1/qcadsp8380.mbn
 Version: ADSP.HT.5.9.c7-00004-HAMOA-1
@@ -7770,6 +7773,8 @@ RawFile: qcom/eliza/adspua.jsn
 File: qcom/x1e80100/adsp.mbn
 File: qcom/x1e80100/adsp_dtb.mbn
 Version: ADSP.HT.5.9-00839-HAMOA-1
+Link: qcom/x1e80100/Thundercomm/DEVKIT/qcadsp8380.mbn -> ../../adsp.mbn
+Link: qcom/x1e80100/Thundercomm/DEVKIT/adsp_dtbs.elf -> ../../adsp_dtb.mbn
 RawFile: qcom/x1e80100/adspr.jsn
 RawFile: qcom/x1e80100/adsps.jsn
 RawFile: qcom/x1e80100/adspua.jsn
