@@ -10997,6 +10997,8 @@ File: qcom/sm8650/ayaneo/ps2/SM8650-APS2-tplg.bin
 File: qcom/sm8650/SM8650-HDK-tplg.bin
 File: qcom/sm8650/SM8650-QRD-tplg.bin
 File: qcom/sm8650/SM8650-MTP-tplg.bin
+File: qcom/sm8750/LENOVO/TB322FC/audioreach-tplg.bin
+Link: qcom/sm8750/Lenovo-Y700-Gen4-tplg.bin -> LENOVO/TB322FC/audioreach-tplg.bin
 File: qcom/sm8750/SM8750-MTP-tplg.bin
 File: qcom/sm8750/SM8750-QRD-tplg.bin
 File: qcom/x1e80100/LENOVO/21N1/X1E80100-LENOVO-Thinkpad-T14s-tplg.bin
