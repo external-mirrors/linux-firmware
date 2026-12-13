@@ -155,6 +155,9 @@ check and it reports a phantom mismatch.
   (`make dedup`).
 - `build_packages.py` — builds `.deb`/`.rpm` (`make deb` / `make rpm`); templates
   in `contrib/templates/`.
+- `check_whence.py --list-licenses` — prints the SPDX identifier and the
+  `LICENSES/` files `WHENCE` gives for every `File:` and `RawFile:` entry, one
+  tab-separated line per file, for packagers that split the tree.
 - `make dist` — builds a release tarball.
 - `contrib/process_linux_firmware.py` — maintainer-side processing helper.
 
