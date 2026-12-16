@@ -11077,6 +11077,26 @@ Originates from https://github.com/linux-msm/audioreach-topology.git
 
 --------------------------------------------------------------------------
 
+Driver: ti-tac5xx2 - tac5572 firmware
+
+File: ti/audio/tac5572/5572-0EB5-2-FF.bin
+File: ti/audio/tac5572/5572-0EB6-2-FF.bin
+File: ti/audio/tac5572/5572-0EB7-2-FF.bin
+File: ti/audio/tac5572/5572-0EB8-2-FF.bin
+File: ti/audio/tac5572/5572-0EB9-2-FF.bin
+File: ti/audio/tac5572/5572-0EC0-2-FF.bin
+File: ti/audio/tac5572/5572-0EC1-2-FF.bin
+File: ti/audio/tac5572/5572-0EC2-2-FF.bin
+File: ti/audio/tac5572/5572-0EC3-2-FF.bin
+File: ti/audio/tac5572/5572-0EC4-2-FF.bin
+File: ti/audio/tac5572/5572-0EC8-2-FF.bin
+
+Licence: Redistributable. LICENCE.ti-tspa for details. Marked:
+SPDX-License-Identifier: LicenseRef-LICENCE.ti-tspa
+	 Copyright (C) 2026 Texas Instruments
+
+--------------------------------------------------------------------------
+
 Driver: ti-tas257x - tas257x firmware
 
 File: ti/audio/tas257x/tas2573-2amp-reg.bin
