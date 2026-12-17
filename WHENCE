@@ -7579,7 +7579,7 @@ SPDX-License-Identifier: LicenseRef-LICENSE.qcom-3
 
 # qcom/qcs615
 File: qcom/qcs615/adsp.mbn
-Version: ADSP.VT.5.2.c6-00095-SM6150-8
+Version: ADSP.VT.5.2.c6-00105-SM6150-2
 RawFile: qcom/qcs615/adspr.jsn
 RawFile: qcom/qcs615/adsps.jsn
 RawFile: qcom/qcs615/adspua.jsn
