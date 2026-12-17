@@ -6238,6 +6238,27 @@ File: nvidia/gv100/nvdec/scrubber.bin
 File: nvidia/gv100/sec2/desc.bin
 File: nvidia/gv100/sec2/image.bin
 File: nvidia/gv100/sec2/sig.bin
+
+Link: nvidia/gv11b/acr/bl.bin -> ../../gv100/acr/unload_bl.bin
+File: nvidia/gv11b/acr/ucode_load.bin
+File: nvidia/gv11b/gr/fecs_bl.bin
+File: nvidia/gv11b/gr/fecs_data.bin
+File: nvidia/gv11b/gr/fecs_inst.bin
+File: nvidia/gv11b/gr/fecs_sig.bin
+File: nvidia/gv11b/gr/gpccs_bl.bin
+File: nvidia/gv11b/gr/gpccs_data.bin
+File: nvidia/gv11b/gr/gpccs_inst.bin
+File: nvidia/gv11b/gr/gpccs_sig.bin
+File: nvidia/gv11b/gr/sw_bundle_init.bin
+File: nvidia/gv11b/gr/sw_ctx.bin
+Link: nvidia/gv11b/gr/sw_method_init.bin -> ../../gv100/gr/sw_method_init.bin
+File: nvidia/gv11b/gr/sw_nonctx.bin
+Link: nvidia/gv11b/gr/sw_veid_bundle_init.bin -> ../../tu102/gr/sw_veid_bundle_init.bin
+File: nvidia/gv11b/pmu/desc.bin
+File: nvidia/gv11b/pmu/image.bin
+File: nvidia/gv11b/pmu/sig.bin
+Version: l4t-r35.7.0
+
 File: nvidia/tu102/acr/bl.bin
 File: nvidia/tu102/acr/ucode_ahesasc.bin
 File: nvidia/tu102/acr/ucode_asb.bin
