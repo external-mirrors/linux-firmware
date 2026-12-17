@@ -11818,6 +11818,10 @@ File: arm/mali/arch13.8/mali_csffw.bin
 Version: arch13.8
 File: arm/mali/arch14.8/mali_csffw.bin
 Version: arch14.8
+File: arm/mali/arch15.8/mali_csffw.bin
+Version: arch15.8
+File: arm/mali/arch15.14/mali_csffw.bin
+Version: arch15.14
 
 License: Redistributable. See LICENCE.mali-csffw-vpu for details
 SPDX-License-Identifier: LicenseRef-LICENCE.mali-csffw-vpu
