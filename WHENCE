@@ -1015,7 +1015,7 @@ Version: 83.fb5c9aeb.0
 
 File: intel/iwlwifi/iwlwifi-ty-a0-gf-a0-89.ucode
 Link: iwlwifi-ty-a0-gf-a0-89.ucode -> intel/iwlwifi/iwlwifi-ty-a0-gf-a0-89.ucode
-Version: 86.460b5ccf.0
+Version: 86.5afa0ea1.0
 
 File: intel/iwlwifi/iwlwifi-so-a0-gf4-a0-77.ucode
 Link: iwlwifi-so-a0-gf4-a0-77.ucode -> intel/iwlwifi/iwlwifi-so-a0-gf4-a0-77.ucode
@@ -1047,7 +1047,7 @@ Version: 83.fb5c9aeb.0
 
 File: intel/iwlwifi/iwlwifi-so-a0-gf4-a0-89.ucode
 Link: iwlwifi-so-a0-gf4-a0-89.ucode -> intel/iwlwifi/iwlwifi-so-a0-gf4-a0-89.ucode
-Version: 86.460b5ccf.0
+Version: 86.5afa0ea1.0
 
 File: intel/iwlwifi/iwlwifi-so-a0-gf-a0-77.ucode
 Link: iwlwifi-so-a0-gf-a0-77.ucode -> intel/iwlwifi/iwlwifi-so-a0-gf-a0-77.ucode
@@ -1079,7 +1079,7 @@ Version: 83.fb5c9aeb.0
 
 File: intel/iwlwifi/iwlwifi-so-a0-gf-a0-89.ucode
 Link: iwlwifi-so-a0-gf-a0-89.ucode -> intel/iwlwifi/iwlwifi-so-a0-gf-a0-89.ucode
-Version: 86.460b5ccf.0
+Version: 86.5afa0ea1.0
 
 File: intel/iwlwifi/iwlwifi-so-a0-hr-b0-77.ucode
 Link: iwlwifi-so-a0-hr-b0-77.ucode -> intel/iwlwifi/iwlwifi-so-a0-hr-b0-77.ucode
@@ -1107,7 +1107,7 @@ Version: 83.fb5c9aeb.0
 
 File: intel/iwlwifi/iwlwifi-so-a0-hr-b0-89.ucode
 Link: iwlwifi-so-a0-hr-b0-89.ucode -> intel/iwlwifi/iwlwifi-so-a0-hr-b0-89.ucode
-Version: 86.460b5ccf.0
+Version: 86.5afa0ea1.0
 
 File: intel/iwlwifi/iwlwifi-so-a0-jf-b0-77.ucode
 Link: iwlwifi-so-a0-jf-b0-77.ucode -> intel/iwlwifi/iwlwifi-so-a0-jf-b0-77.ucode
@@ -1130,7 +1130,7 @@ Version: 95.d661c37c.0
 
 File: intel/iwlwifi/iwlwifi-bz-b0-hr-b0-100.ucode
 Link: iwlwifi-bz-b0-hr-b0-100.ucode -> intel/iwlwifi/iwlwifi-bz-b0-hr-b0-100.ucode
-Version: 97.25f6c331.0
+Version: 97.9fcd696f.0
 
 File: intel/iwlwifi/iwlwifi-bz-b0-hr-b0.pnvm
 Link: iwlwifi-bz-b0-hr-b0.pnvm -> intel/iwlwifi/iwlwifi-bz-b0-hr-b0.pnvm
@@ -1157,7 +1157,7 @@ Version: 95.d661c37c.0
 
 File: intel/iwlwifi/iwlwifi-bz-b0-gf-a0-100.ucode
 Link: iwlwifi-bz-b0-gf-a0-100.ucode -> intel/iwlwifi/iwlwifi-bz-b0-gf-a0-100.ucode
-Version: 97.25f6c331.0
+Version: 97.9fcd696f.0
 
 File: intel/iwlwifi/iwlwifi-bz-b0-gf-a0.pnvm
 Link: iwlwifi-bz-b0-gf-a0.pnvm -> intel/iwlwifi/iwlwifi-bz-b0-gf-a0.pnvm
@@ -1220,7 +1220,11 @@ Version: 108.45105872.0
 
 File: intel/iwlwifi/iwlwifi-gl-c0-fm-c0-c109.ucode
 Link: iwlwifi-gl-c0-fm-c0-c109.ucode -> intel/iwlwifi/iwlwifi-gl-c0-fm-c0-c109.ucode
-Version: 109.b165461c.0
+Version: 109.f89d7b0b.0
+
+File: intel/iwlwifi/iwlwifi-gl-c0-fm-c0-c110.ucode
+Link: iwlwifi-gl-c0-fm-c0-c110.ucode -> intel/iwlwifi/iwlwifi-gl-c0-fm-c0-c110.ucode
+Version: 110.46551b69.0
 
 File: intel/iwlwifi/iwlwifi-gl-c0-fm-c0-c101.ucode
 Link: iwlwifi-gl-c0-fm-c0-c101.ucode -> intel/iwlwifi/iwlwifi-gl-c0-fm-c0-c101.ucode
@@ -1298,7 +1302,7 @@ Version: 83.fb5c9aeb.0
 
 File: intel/iwlwifi/iwlwifi-ma-b0-gf-a0-89.ucode
 Link: iwlwifi-ma-b0-gf-a0-89.ucode -> intel/iwlwifi/iwlwifi-ma-b0-gf-a0-89.ucode
-Version: 86.460b5ccf.0
+Version: 86.5afa0ea1.0
 
 File: intel/iwlwifi/iwlwifi-ma-b0-gf-a0.pnvm
 Link: iwlwifi-ma-b0-gf-a0.pnvm -> intel/iwlwifi/iwlwifi-ma-b0-gf-a0.pnvm
@@ -1313,7 +1317,7 @@ Version: 83.fb5c9aeb.0
 
 File: intel/iwlwifi/iwlwifi-ma-b0-gf4-a0-89.ucode
 Link: iwlwifi-ma-b0-gf4-a0-89.ucode -> intel/iwlwifi/iwlwifi-ma-b0-gf4-a0-89.ucode
-Version: 86.460b5ccf.0
+Version: 86.5afa0ea1.0
 
 File: intel/iwlwifi/iwlwifi-ma-b0-gf4-a0.pnvm
 Link: iwlwifi-ma-b0-gf4-a0.pnvm -> intel/iwlwifi/iwlwifi-ma-b0-gf4-a0.pnvm
@@ -1328,7 +1332,7 @@ Version: 83.fb5c9aeb.0
 
 File: intel/iwlwifi/iwlwifi-ma-b0-hr-b0-89.ucode
 Link: iwlwifi-ma-b0-hr-b0-89.ucode -> intel/iwlwifi/iwlwifi-ma-b0-hr-b0-89.ucode
-Version: 86.460b5ccf.0
+Version: 86.5afa0ea1.0
 
 File: intel/iwlwifi/iwlwifi-sc-a0-wh-b0-101.ucode
 Link: iwlwifi-sc-a0-wh-b0-101.ucode -> intel/iwlwifi/iwlwifi-sc-a0-wh-b0-101.ucode
@@ -1352,7 +1356,11 @@ Version: 108.45105872.0
 
 File: intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c109.ucode
 Link: iwlwifi-sc-a0-wh-b0-c109.ucode -> intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c109.ucode
-Version: 109.b165461c.0
+Version: 109.f89d7b0b.0
+
+File: intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c110.ucode
+Link: iwlwifi-sc-a0-wh-b0-c110.ucode -> intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c110.ucode
+Version: 110.46551b69.0
 
 File: intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c101.ucode
 Link: iwlwifi-sc-a0-wh-b0-c101.ucode -> intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c101.ucode
@@ -1364,7 +1372,7 @@ Version: 102.651bbed6.0
 
 File: intel/iwlwifi/iwlwifi-sc-a0-gf-a0-100.ucode
 Link: iwlwifi-sc-a0-gf-a0-100.ucode -> intel/iwlwifi/iwlwifi-sc-a0-gf-a0-100.ucode
-Version: 97.25f6c331.0
+Version: 97.9fcd696f.0
 
 File: intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c101.ucode
 Link: iwlwifi-sc-a0-fm-c0-c101.ucode -> intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c101.ucode
@@ -1394,6 +1402,10 @@ File: intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c109.ucode
 Link: iwlwifi-sc-a0-fm-c0-c109.ucode -> intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c109.ucode
 Version: 109.b165461c.0
 
+File: intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c110.ucode
+Link: iwlwifi-sc-a0-fm-c0-c110.ucode -> intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c110.ucode
+Version: 110.46551b69.0
+
 File: intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c102.ucode
 Link: iwlwifi-bz-b0-wh-b0-c102.ucode -> intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c102.ucode
 Version: 102.07fca168.0
@@ -1420,7 +1432,11 @@ Version: 108.45105872.0
 
 File: intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c109.ucode
 Link: iwlwifi-bz-b0-wh-b0-c109.ucode -> intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c109.ucode
-Version: 109.b165461c.0
+Version: 109.f89d7b0b.0
+
+File: intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c110.ucode
+Link: iwlwifi-bz-b0-wh-b0-c110.ucode -> intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c110.ucode
+Version: 110.46551b69.0
 
 File: intel/iwlwifi/iwlwifi-sc2-a0-wh-b0-c108.ucode
 Link: iwlwifi-sc2-a0-wh-b0-c108.ucode -> intel/iwlwifi/iwlwifi-sc2-a0-wh-b0-c108.ucode
@@ -1429,6 +1445,10 @@ Version: 108.45105872.0
 File: intel/iwlwifi/iwlwifi-sc2-a0-wh-b0-c109.ucode
 Link: iwlwifi-sc2-a0-wh-b0-c109.ucode -> intel/iwlwifi/iwlwifi-sc2-a0-wh-b0-c109.ucode
 Version: 109.b165461c.0
+
+File: intel/iwlwifi/iwlwifi-sc2-a0-wh-b0-c110.ucode
+Link: iwlwifi-sc2-a0-wh-b0-c110.ucode -> intel/iwlwifi/iwlwifi-sc2-a0-wh-b0-c110.ucode
+Version: 110.46551b69.0
 
 Licence: Redistributable. See LICENCE.iwlwifi-firmware for details
 SPDX-License-Identifier: LicenseRef-LICENCE.iwlwifi-firmware
