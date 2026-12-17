@@ -8020,6 +8020,15 @@ SPDX-License-Identifier: LicenseRef-LICENSE.amlogic-vdec
 
 --------------------------------------------------------------------------
 
+Driver: aml-vdec-drv - Amlogic stateless video decoder
+
+File: amlogic/s4/video_ucode.bin
+
+Licence: Redistributable. See LICENSE.amlogic-vdec for details.
+SPDX-License-Identifier: LicenseRef-LICENSE.amlogic-vdec
+
+--------------------------------------------------------------------------
+
 Driver: ice - Intel(R) Ethernet Connection E800 Series
 
 File: intel/ice/ddp/ice-1.3.59.0.pkg
