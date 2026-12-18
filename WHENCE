@@ -7680,8 +7680,8 @@ File: qcom/maili/adsp.mbn
 File: qcom/maili/adsp_dtb.mbn
 Version: LPAIDSP.HT.1.6-00962.8-HAWI-1
 
-Licence: Redistributable. See LICENSE.qcom-2 and NOTICE.qcom for details
-SPDX-License-Identifier: LicenseRef-LICENSE.qcom-2
+Licence: Redistributable. See LICENSE.qcom-3 and NOTICE.qcom for details
+SPDX-License-Identifier: LicenseRef-LICENSE.qcom-3
 
 # qcom/qcs8300
 Link: qcom/qcs8300/adsp.mbn -> ../sa8775p/adsp.mbn
