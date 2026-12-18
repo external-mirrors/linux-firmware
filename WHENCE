@@ -6434,7 +6434,7 @@ SPDX-License-Identifier: LicenseRef-LICENCE.mediatek
 Driver: mt7920 - MediaTek MT7920 bluetooth chipset
 
 File: mediatek/BT_RAM_CODE_MT7961_1a_2_hdr.bin
-Version: 20260224111231
+Version: 20261207091145
 
 Licence: Redistributable. See LICENCE.mediatek for details.
 SPDX-License-Identifier: LicenseRef-LICENCE.mediatek
