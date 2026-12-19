@@ -4544,6 +4544,10 @@ Version: 10.23.00.8551
 Link: intel/dsp_fw_cnl.bin -> avs/cnl/dsp_basefw.bin
 File: intel/avs/lkf/dsp_basefw.bin
 Version: 10.28.00.12823
+File: intel/avs/adl/dsp_basefw.bin
+Version: 10.35.00.11681
+File: intel/avs/adl_n/dsp_basefw.bin
+Version: 10.35.00.11681
 
 License: Redistributable. See LICENCE.adsp-sst for details
 SPDX-License-Identifier: LicenseRef-LICENCE.adsp-sst
