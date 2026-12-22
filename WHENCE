@@ -10523,8 +10523,8 @@ Originates from https://github.com/nxp-imx/imx-firmware/tree/lf-6.1.22_2.0.0/nxp
 
 Driver: amlogic - Amlogic SoC Firmware
 File: amlogic/aml_w155s2_bt_uart.bin
-Version: 42.23
-Info: 0x2de8
+Version: 6b.10
+Info: 0x6789
 
 File: amlogic/aml_w265s1_bt_uart.bin
 Version: 43.13
