@@ -691,34 +691,6 @@ File: intel/iwlwifi/iwlwifi-9260-th-b0-jf-b0-46.ucode
 Link: iwlwifi-9260-th-b0-jf-b0-46.ucode -> intel/iwlwifi/iwlwifi-9260-th-b0-jf-b0-46.ucode
 Version: 46.7e3e4b69.0
 
-File: intel/iwlwifi/iwlwifi-cc-a0-50.ucode
-Link: iwlwifi-cc-a0-50.ucode -> intel/iwlwifi/iwlwifi-cc-a0-50.ucode
-Version: 50.3e391d3e.0
-
-File: intel/iwlwifi/iwlwifi-Qu-b0-hr-b0-50.ucode
-Link: iwlwifi-Qu-b0-hr-b0-50.ucode -> intel/iwlwifi/iwlwifi-Qu-b0-hr-b0-50.ucode
-Version: 50.3e391d3e.0
-
-File: intel/iwlwifi/iwlwifi-Qu-b0-jf-b0-50.ucode
-Link: iwlwifi-Qu-b0-jf-b0-50.ucode -> intel/iwlwifi/iwlwifi-Qu-b0-jf-b0-50.ucode
-Version: 50.3e391d3e.0
-
-File: intel/iwlwifi/iwlwifi-Qu-c0-hr-b0-50.ucode
-Link: iwlwifi-Qu-c0-hr-b0-50.ucode -> intel/iwlwifi/iwlwifi-Qu-c0-hr-b0-50.ucode
-Version: 50.3e391d3e.0
-
-File: intel/iwlwifi/iwlwifi-Qu-c0-jf-b0-50.ucode
-Link: iwlwifi-Qu-c0-jf-b0-50.ucode -> intel/iwlwifi/iwlwifi-Qu-c0-jf-b0-50.ucode
-Version: 50.3e391d3e.0
-
-File: intel/iwlwifi/iwlwifi-QuZ-a0-hr-b0-50.ucode
-Link: iwlwifi-QuZ-a0-hr-b0-50.ucode -> intel/iwlwifi/iwlwifi-QuZ-a0-hr-b0-50.ucode
-Version: 50.3e391d3e.0
-
-File: intel/iwlwifi/iwlwifi-QuZ-a0-jf-b0-50.ucode
-Link: iwlwifi-QuZ-a0-jf-b0-50.ucode -> intel/iwlwifi/iwlwifi-QuZ-a0-jf-b0-50.ucode
-Version: 50.3e391d3e.0
-
 File: intel/iwlwifi/iwlwifi-cc-a0-59.ucode
 Link: iwlwifi-cc-a0-59.ucode -> intel/iwlwifi/iwlwifi-cc-a0-59.ucode
 Version: 59.601f3a66.0
@@ -837,34 +809,6 @@ File: intel/iwlwifi/iwlwifi-so-a0-jf-b0-72.ucode
 Link: iwlwifi-so-a0-jf-b0-72.ucode -> intel/iwlwifi/iwlwifi-so-a0-jf-b0-72.ucode
 Version: 72.daa05125.0
 
-File: intel/iwlwifi/iwlwifi-cc-a0-73.ucode
-Link: iwlwifi-cc-a0-73.ucode -> intel/iwlwifi/iwlwifi-cc-a0-73.ucode
-Version: 73.35c0a2c6.0
-
-File: intel/iwlwifi/iwlwifi-Qu-b0-hr-b0-73.ucode
-Link: iwlwifi-Qu-b0-hr-b0-73.ucode -> intel/iwlwifi/iwlwifi-Qu-b0-hr-b0-73.ucode
-Version: 73.35c0a2c6.0
-
-File: intel/iwlwifi/iwlwifi-Qu-b0-jf-b0-73.ucode
-Link: iwlwifi-Qu-b0-jf-b0-73.ucode -> intel/iwlwifi/iwlwifi-Qu-b0-jf-b0-73.ucode
-Version: 73.35c0a2c6.0
-
-File: intel/iwlwifi/iwlwifi-Qu-c0-hr-b0-73.ucode
-Link: iwlwifi-Qu-c0-hr-b0-73.ucode -> intel/iwlwifi/iwlwifi-Qu-c0-hr-b0-73.ucode
-Version: 73.35c0a2c6.0
-
-File: intel/iwlwifi/iwlwifi-Qu-c0-jf-b0-73.ucode
-Link: iwlwifi-Qu-c0-jf-b0-73.ucode -> intel/iwlwifi/iwlwifi-Qu-c0-jf-b0-73.ucode
-Version: 73.35c0a2c6.0
-
-File: intel/iwlwifi/iwlwifi-QuZ-a0-hr-b0-73.ucode
-Link: iwlwifi-QuZ-a0-hr-b0-73.ucode -> intel/iwlwifi/iwlwifi-QuZ-a0-hr-b0-73.ucode
-Version: 73.35c0a2c6.0
-
-File: intel/iwlwifi/iwlwifi-QuZ-a0-jf-b0-73.ucode
-Link: iwlwifi-QuZ-a0-jf-b0-73.ucode -> intel/iwlwifi/iwlwifi-QuZ-a0-jf-b0-73.ucode
-Version: 73.35c0a2c6.0
-
 File: intel/iwlwifi/iwlwifi-ty-a0-gf-a0-73.ucode
 Link: iwlwifi-ty-a0-gf-a0-73.ucode -> intel/iwlwifi/iwlwifi-ty-a0-gf-a0-73.ucode
 Version: 73.35c0a2c6.0
@@ -884,34 +828,6 @@ Version: 73.35c0a2c6.0
 File: intel/iwlwifi/iwlwifi-so-a0-jf-b0-73.ucode
 Link: iwlwifi-so-a0-jf-b0-73.ucode -> intel/iwlwifi/iwlwifi-so-a0-jf-b0-73.ucode
 Version: 73.35c0a2c6.0
-
-File: intel/iwlwifi/iwlwifi-cc-a0-74.ucode
-Link: iwlwifi-cc-a0-74.ucode -> intel/iwlwifi/iwlwifi-cc-a0-74.ucode
-Version: 74.a5e9588b.0
-
-File: intel/iwlwifi/iwlwifi-Qu-b0-hr-b0-74.ucode
-Link: iwlwifi-Qu-b0-hr-b0-74.ucode -> intel/iwlwifi/iwlwifi-Qu-b0-hr-b0-74.ucode
-Version: 74.a5e9588b.0
-
-File: intel/iwlwifi/iwlwifi-Qu-b0-jf-b0-74.ucode
-Link: iwlwifi-Qu-b0-jf-b0-74.ucode -> intel/iwlwifi/iwlwifi-Qu-b0-jf-b0-74.ucode
-Version: 74.a5e9588b.0
-
-File: intel/iwlwifi/iwlwifi-Qu-c0-hr-b0-74.ucode
-Link: iwlwifi-Qu-c0-hr-b0-74.ucode -> intel/iwlwifi/iwlwifi-Qu-c0-hr-b0-74.ucode
-Version: 74.a5e9588b.0
-
-File: intel/iwlwifi/iwlwifi-Qu-c0-jf-b0-74.ucode
-Link: iwlwifi-Qu-c0-jf-b0-74.ucode -> intel/iwlwifi/iwlwifi-Qu-c0-jf-b0-74.ucode
-Version: 74.a5e9588b.0
-
-File: intel/iwlwifi/iwlwifi-QuZ-a0-hr-b0-74.ucode
-Link: iwlwifi-QuZ-a0-hr-b0-74.ucode -> intel/iwlwifi/iwlwifi-QuZ-a0-hr-b0-74.ucode
-Version: 74.a5e9588b.0
-
-File: intel/iwlwifi/iwlwifi-QuZ-a0-jf-b0-74.ucode
-Link: iwlwifi-QuZ-a0-jf-b0-74.ucode -> intel/iwlwifi/iwlwifi-QuZ-a0-jf-b0-74.ucode
-Version: 74.a5e9588b.0
 
 File: intel/iwlwifi/iwlwifi-ty-a0-gf-a0-74.ucode
 Link: iwlwifi-ty-a0-gf-a0-74.ucode -> intel/iwlwifi/iwlwifi-ty-a0-gf-a0-74.ucode
