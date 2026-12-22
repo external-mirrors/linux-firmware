@@ -974,21 +974,9 @@ File: intel/iwlwifi/iwlwifi-sc-a0-wh-b0-101.ucode
 Link: iwlwifi-sc-a0-wh-b0-101.ucode -> intel/iwlwifi/iwlwifi-sc-a0-wh-b0-101.ucode
 Version: 98.80584591.0
 
-File: intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c103.ucode
-Link: iwlwifi-sc-a0-wh-b0-c103.ucode -> intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c103.ucode
-Version: 103.1a5cc88d.0
-
-File: intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c106.ucode
-Link: iwlwifi-sc-a0-wh-b0-c106.ucode -> intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c106.ucode
-Version: 106.c88d33af.0
-
 File: intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c107.ucode
 Link: iwlwifi-sc-a0-wh-b0-c107.ucode -> intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c107.ucode
 Version: 107.1b444747.0
-
-File: intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c108.ucode
-Link: iwlwifi-sc-a0-wh-b0-c108.ucode -> intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c108.ucode
-Version: 108.45105872.0
 
 File: intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c109.ucode
 Link: iwlwifi-sc-a0-wh-b0-c109.ucode -> intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c109.ucode
@@ -998,41 +986,13 @@ File: intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c110.ucode
 Link: iwlwifi-sc-a0-wh-b0-c110.ucode -> intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c110.ucode
 Version: 110.46551b69.0
 
-File: intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c101.ucode
-Link: iwlwifi-sc-a0-wh-b0-c101.ucode -> intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c101.ucode
-Version: 101.6e695a70.0
-
-File: intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c102.ucode
-Link: iwlwifi-sc-a0-wh-b0-c102.ucode -> intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c102.ucode
-Version: 102.651bbed6.0
-
 File: intel/iwlwifi/iwlwifi-sc-a0-gf-a0-100.ucode
 Link: iwlwifi-sc-a0-gf-a0-100.ucode -> intel/iwlwifi/iwlwifi-sc-a0-gf-a0-100.ucode
 Version: 97.9fcd696f.0
 
-File: intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c101.ucode
-Link: iwlwifi-sc-a0-fm-c0-c101.ucode -> intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c101.ucode
-Version: 101.6e695a70.0
-
-File: intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c102.ucode
-Link: iwlwifi-sc-a0-fm-c0-c102.ucode -> intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c102.ucode
-Version: 102.07fca168.0
-
-File: intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c103.ucode
-Link: iwlwifi-sc-a0-fm-c0-c103.ucode -> intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c103.ucode
-Version: 103.1a5cc88d.0
-
-File: intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c106.ucode
-Link: iwlwifi-sc-a0-fm-c0-c106.ucode -> intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c106.ucode
-Version: 106.c88d33af.0
-
 File: intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c107.ucode
 Link: iwlwifi-sc-a0-fm-c0-c107.ucode -> intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c107.ucode
 Version: 107.1b444747.0
-
-File: intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c108.ucode
-Link: iwlwifi-sc-a0-fm-c0-c108.ucode -> intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c108.ucode
-Version: 108.45105872.0
 
 File: intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c109.ucode
 Link: iwlwifi-sc-a0-fm-c0-c109.ucode -> intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c109.ucode
@@ -1042,18 +1002,6 @@ File: intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c110.ucode
 Link: iwlwifi-sc-a0-fm-c0-c110.ucode -> intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c110.ucode
 Version: 110.46551b69.0
 
-File: intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c102.ucode
-Link: iwlwifi-bz-b0-wh-b0-c102.ucode -> intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c102.ucode
-Version: 102.07fca168.0
-
-File: intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c103.ucode
-Link: iwlwifi-bz-b0-wh-b0-c103.ucode -> intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c103.ucode
-Version: 103.1a5cc88d.0
-
-File: intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c106.ucode
-Link: iwlwifi-bz-b0-wh-b0-c106.ucode -> intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c106.ucode
-Version: 106.c88d33af.0
-
 File: intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c107.ucode
 Link: iwlwifi-bz-b0-wh-b0-c107.ucode -> intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c107.ucode
 Version: 107.1b444747.0
@@ -1062,10 +1010,6 @@ File: intel/iwlwifi/iwlwifi-sc2-a0-wh-b0-c107.ucode
 Link: iwlwifi-sc2-a0-wh-b0-c107.ucode -> intel/iwlwifi/iwlwifi-sc2-a0-wh-b0-c107.ucode
 Version: 107.b9e887a2.0
 
-File: intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c108.ucode
-Link: iwlwifi-bz-b0-wh-b0-c108.ucode -> intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c108.ucode
-Version: 108.45105872.0
-
 File: intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c109.ucode
 Link: iwlwifi-bz-b0-wh-b0-c109.ucode -> intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c109.ucode
 Version: 109.f89d7b0b.0
@@ -1073,10 +1017,6 @@ Version: 109.f89d7b0b.0
 File: intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c110.ucode
 Link: iwlwifi-bz-b0-wh-b0-c110.ucode -> intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c110.ucode
 Version: 110.46551b69.0
-
-File: intel/iwlwifi/iwlwifi-sc2-a0-wh-b0-c108.ucode
-Link: iwlwifi-sc2-a0-wh-b0-c108.ucode -> intel/iwlwifi/iwlwifi-sc2-a0-wh-b0-c108.ucode
-Version: 108.45105872.0
 
 File: intel/iwlwifi/iwlwifi-sc2-a0-wh-b0-c109.ucode
 Link: iwlwifi-sc2-a0-wh-b0-c109.ucode -> intel/iwlwifi/iwlwifi-sc2-a0-wh-b0-c109.ucode
