@@ -880,14 +880,6 @@ File: intel/iwlwifi/iwlwifi-bz-b0-hr-b0-93.ucode
 Link: iwlwifi-bz-b0-hr-b0-93.ucode -> intel/iwlwifi/iwlwifi-bz-b0-hr-b0-93.ucode
 Version: 90.26a2cb89.0
 
-File: intel/iwlwifi/iwlwifi-bz-b0-hr-b0-96.ucode
-Link: iwlwifi-bz-b0-hr-b0-96.ucode -> intel/iwlwifi/iwlwifi-bz-b0-hr-b0-96.ucode
-Version: 93.44729d4e.0
-
-File: intel/iwlwifi/iwlwifi-bz-b0-hr-b0-98.ucode
-Link: iwlwifi-bz-b0-hr-b0-98.ucode -> intel/iwlwifi/iwlwifi-bz-b0-hr-b0-98.ucode
-Version: 95.d661c37c.0
-
 File: intel/iwlwifi/iwlwifi-bz-b0-hr-b0-100.ucode
 Link: iwlwifi-bz-b0-hr-b0-100.ucode -> intel/iwlwifi/iwlwifi-bz-b0-hr-b0-100.ucode
 Version: 97.9fcd696f.0
@@ -898,22 +890,6 @@ Link: iwlwifi-bz-b0-hr-b0.pnvm -> intel/iwlwifi/iwlwifi-bz-b0-hr-b0.pnvm
 File: intel/iwlwifi/iwlwifi-bz-b0-gf-a0-92.ucode
 Link: iwlwifi-bz-b0-gf-a0-92.ucode -> intel/iwlwifi/iwlwifi-bz-b0-gf-a0-92.ucode
 Version: 89.7541f516.0
-
-File: intel/iwlwifi/iwlwifi-bz-b0-gf-a0-94.ucode
-Link: iwlwifi-bz-b0-gf-a0-94.ucode -> intel/iwlwifi/iwlwifi-bz-b0-gf-a0-94.ucode
-Version: 91.62990553.0
-
-File: intel/iwlwifi/iwlwifi-bz-b0-gf-a0-96.ucode
-Link: iwlwifi-bz-b0-gf-a0-96.ucode -> intel/iwlwifi/iwlwifi-bz-b0-gf-a0-96.ucode
-Version: 93.44729d4e.0
-
-File: intel/iwlwifi/iwlwifi-bz-b0-gf-a0-97.ucode
-Link: iwlwifi-bz-b0-gf-a0-97.ucode -> intel/iwlwifi/iwlwifi-bz-b0-gf-a0-97.ucode
-Version: 94.8049d69b.0
-
-File: intel/iwlwifi/iwlwifi-bz-b0-gf-a0-98.ucode
-Link: iwlwifi-bz-b0-gf-a0-98.ucode -> intel/iwlwifi/iwlwifi-bz-b0-gf-a0-98.ucode
-Version: 95.d661c37c.0
 
 File: intel/iwlwifi/iwlwifi-bz-b0-gf-a0-100.ucode
 Link: iwlwifi-bz-b0-gf-a0-100.ucode -> intel/iwlwifi/iwlwifi-bz-b0-gf-a0-100.ucode
