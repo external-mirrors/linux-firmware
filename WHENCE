@@ -1056,10 +1056,6 @@ File: intel/iwlwifi/iwlwifi-ma-b0-gf-a0-83.ucode
 Link: iwlwifi-ma-b0-gf-a0-83.ucode -> intel/iwlwifi/iwlwifi-ma-b0-gf-a0-83.ucode
 Version: 80.d24e06ed.0
 
-File: intel/iwlwifi/iwlwifi-ma-b0-gf-a0-86.ucode
-Link: iwlwifi-ma-b0-gf-a0-86.ucode -> intel/iwlwifi/iwlwifi-ma-b0-gf-a0-86.ucode
-Version: 83.fb5c9aeb.0
-
 File: intel/iwlwifi/iwlwifi-ma-b0-gf-a0-89.ucode
 Link: iwlwifi-ma-b0-gf-a0-89.ucode -> intel/iwlwifi/iwlwifi-ma-b0-gf-a0-89.ucode
 Version: 86.5afa0ea1.0
@@ -1071,10 +1067,6 @@ File: intel/iwlwifi/iwlwifi-ma-b0-gf4-a0-83.ucode
 Link: iwlwifi-ma-b0-gf4-a0-83.ucode -> intel/iwlwifi/iwlwifi-ma-b0-gf4-a0-83.ucode
 Version: 80.d24e06ed.0
 
-File: intel/iwlwifi/iwlwifi-ma-b0-gf4-a0-86.ucode
-Link: iwlwifi-ma-b0-gf4-a0-86.ucode -> intel/iwlwifi/iwlwifi-ma-b0-gf4-a0-86.ucode
-Version: 83.fb5c9aeb.0
-
 File: intel/iwlwifi/iwlwifi-ma-b0-gf4-a0-89.ucode
 Link: iwlwifi-ma-b0-gf4-a0-89.ucode -> intel/iwlwifi/iwlwifi-ma-b0-gf4-a0-89.ucode
 Version: 86.5afa0ea1.0
@@ -1085,10 +1077,6 @@ Link: iwlwifi-ma-b0-gf4-a0.pnvm -> intel/iwlwifi/iwlwifi-ma-b0-gf4-a0.pnvm
 File: intel/iwlwifi/iwlwifi-ma-b0-hr-b0-83.ucode
 Link: iwlwifi-ma-b0-hr-b0-83.ucode -> intel/iwlwifi/iwlwifi-ma-b0-hr-b0-83.ucode
 Version: 80.d24e06ed.0
-
-File: intel/iwlwifi/iwlwifi-ma-b0-hr-b0-86.ucode
-Link: iwlwifi-ma-b0-hr-b0-86.ucode -> intel/iwlwifi/iwlwifi-ma-b0-hr-b0-86.ucode
-Version: 83.fb5c9aeb.0
 
 File: intel/iwlwifi/iwlwifi-ma-b0-hr-b0-89.ucode
 Link: iwlwifi-ma-b0-hr-b0-89.ucode -> intel/iwlwifi/iwlwifi-ma-b0-hr-b0-89.ucode
