@@ -675,41 +675,17 @@ File: intel/iwlwifi/iwlwifi-3168-29.ucode
 Link: iwlwifi-3168-29.ucode -> intel/iwlwifi/iwlwifi-3168-29.ucode
 Version: 29.0bd893f3.0
 
-File: intel/iwlwifi/iwlwifi-8000C-34.ucode
-Link: iwlwifi-8000C-34.ucode -> intel/iwlwifi/iwlwifi-8000C-34.ucode
-Version: 34.610288.0
-
 File: intel/iwlwifi/iwlwifi-8000C-36.ucode
 Link: iwlwifi-8000C-36.ucode -> intel/iwlwifi/iwlwifi-8000C-36.ucode
 Version: 36.c8e8e144.0
-
-File: intel/iwlwifi/iwlwifi-8265-34.ucode
-Link: iwlwifi-8265-34.ucode -> intel/iwlwifi/iwlwifi-8265-34.ucode
-Version: 34.610288.0
 
 File: intel/iwlwifi/iwlwifi-8265-36.ucode
 Link: iwlwifi-8265-36.ucode -> intel/iwlwifi/iwlwifi-8265-36.ucode
 Version: 36.c8e8e144.0
 
-File: intel/iwlwifi/iwlwifi-9000-pu-b0-jf-b0-34.ucode
-Link: iwlwifi-9000-pu-b0-jf-b0-34.ucode -> intel/iwlwifi/iwlwifi-9000-pu-b0-jf-b0-34.ucode
-Version: 34.ba501b11.0
-
-File: intel/iwlwifi/iwlwifi-9000-pu-b0-jf-b0-38.ucode
-Link: iwlwifi-9000-pu-b0-jf-b0-38.ucode -> intel/iwlwifi/iwlwifi-9000-pu-b0-jf-b0-38.ucode
-Version: 38.755cfdd8.0
-
 File: intel/iwlwifi/iwlwifi-9000-pu-b0-jf-b0-46.ucode
 Link: iwlwifi-9000-pu-b0-jf-b0-46.ucode -> intel/iwlwifi/iwlwifi-9000-pu-b0-jf-b0-46.ucode
 Version: 46.7e3e4b69.0
-
-File: intel/iwlwifi/iwlwifi-9260-th-b0-jf-b0-34.ucode
-Link: iwlwifi-9260-th-b0-jf-b0-34.ucode -> intel/iwlwifi/iwlwifi-9260-th-b0-jf-b0-34.ucode
-Version: 34.ba501b11.0
-
-File: intel/iwlwifi/iwlwifi-9260-th-b0-jf-b0-38.ucode
-Link: iwlwifi-9260-th-b0-jf-b0-38.ucode -> intel/iwlwifi/iwlwifi-9260-th-b0-jf-b0-38.ucode
-Version: 38.755cfdd8.0
 
 File: intel/iwlwifi/iwlwifi-9260-th-b0-jf-b0-46.ucode
 Link: iwlwifi-9260-th-b0-jf-b0-46.ucode -> intel/iwlwifi/iwlwifi-9260-th-b0-jf-b0-46.ucode
