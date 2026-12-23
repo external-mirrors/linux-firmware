@@ -7386,7 +7386,6 @@ File: mellanox/mlxsw_spectrum3-30.2008.2406.mfa2
 File: mellanox/mlxsw_spectrum-13.2010.1006.mfa2
 File: mellanox/mlxsw_spectrum2-29.2010.1006.mfa2
 File: mellanox/mlxsw_spectrum3-30.2010.1006.mfa2
-File: mellanox/lc_ini_bundle_2010_1006.bin
 File: mellanox/mlxsw_spectrum-13.2010.1232.mfa2
 File: mellanox/mlxsw_spectrum2-29.2010.1232.mfa2
 File: mellanox/mlxsw_spectrum3-30.2010.1232.mfa2
@@ -7396,15 +7395,12 @@ File: mellanox/mlxsw_spectrum3-30.2010.1406.mfa2
 File: mellanox/mlxsw_spectrum-13.2010.1502.mfa2
 File: mellanox/mlxsw_spectrum2-29.2010.1502.mfa2
 File: mellanox/mlxsw_spectrum3-30.2010.1502.mfa2
-File: mellanox/lc_ini_bundle_2010_1502.bin
 File: mellanox/mlxsw_spectrum-13.2010.3020.mfa2
 File: mellanox/mlxsw_spectrum2-29.2010.3020.mfa2
 File: mellanox/mlxsw_spectrum3-30.2010.3020.mfa2
-File: mellanox/lc_ini_bundle_2010_3020.bin
 File: mellanox/mlxsw_spectrum-13.2010.3146.mfa2
 File: mellanox/mlxsw_spectrum2-29.2010.3146.mfa2
 File: mellanox/mlxsw_spectrum3-30.2010.3146.mfa2
-File: mellanox/lc_ini_bundle_2010_3146.bin
 File: mellanox/mlxsw_spectrum-13.2012.1012.mfa2
 File: mellanox/mlxsw_spectrum2-29.2012.1012.mfa2
 File: mellanox/mlxsw_spectrum3-30.2012.1012.mfa2
@@ -7417,6 +7413,10 @@ File: mellanox/mlxsw_spectrum-13.2016.3900.mfa2
 File: mellanox/mlxsw_spectrum2-29.2016.3900.mfa2
 File: mellanox/mlxsw_spectrum3-30.2016.3900.mfa2
 File: mellanox/mlxsw_spectrum4-34.2016.3900.mfa2
+File: mellanox/lc_ini_bundle_2010_1006.bin
+Link: mellanox/lc_ini_bundle_2010_1502.bin -> lc_ini_bundle_2010_1006.bin
+Link: mellanox/lc_ini_bundle_2010_3020.bin -> lc_ini_bundle_2010_1006.bin
+Link: mellanox/lc_ini_bundle_2010_3146.bin -> lc_ini_bundle_2010_1006.bin
 
 Licence: Redistributable. See LICENSE.mellanox for details.
 SPDX-License-Identifier: LicenseRef-LICENSE.mellanox
