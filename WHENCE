@@ -1845,6 +1845,7 @@ SPDX-License-Identifier: LicenseRef-LICENSE.airoha
 
 Driver: aw88399 - awinic SmartK AMP driver.
 
+File: awinic/aw88399_acf_17aa380a.bin
 File: awinic/aw88399_acf_17aa3906.bin
 File: awinic/aw88399_acf_17aa3907.bin
 File: awinic/aw88399_acf_17aa3927.bin
