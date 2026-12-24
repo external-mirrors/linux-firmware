@@ -7280,8 +7280,10 @@ Version: DSP.AT.1.0.1-00204-LEMANS-1
 # qcom/nord
 File: qcom/nord/adsp.mbn
 File: qcom/nord/adsp1.mbn
+File: qcom/nord/adsp2.mbn
 File: qcom/nord/adsp_dtb.mbn
 File: qcom/nord/adsp1_dtb.mbn
+File: qcom/nord/adsp2_dtb.mbn
 Version: HPASS.AT.1.0.1-00032-NORD-1
 File: qcom/nord/cdsp.mbn
 File: qcom/nord/cdsp_dtb.mbn
