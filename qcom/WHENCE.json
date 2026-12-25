@@ -211,28 +211,58 @@
         {
           "files": [
             {
-              "path": "qcom/leia_pfp_470.fw"
+              "path": "qcom/leia_pfp_470.fw",
+              "architectures": [
+                "arm"
+              ]
             },
             {
-              "path": "qcom/leia_pm4_470.fw"
+              "path": "qcom/leia_pm4_470.fw",
+              "architectures": [
+                "arm"
+              ]
             },
             {
-              "path": "qcom/a300_pfp.fw"
+              "path": "qcom/a300_pfp.fw",
+              "architectures": [
+                "arm",
+                "aarch64"
+              ]
             },
             {
-              "path": "qcom/a300_pm4.fw"
+              "path": "qcom/a300_pm4.fw",
+              "architectures": [
+                "arm",
+                "aarch64"
+              ]
             },
             {
-              "path": "qcom/a330_pfp.fw"
+              "path": "qcom/a330_pfp.fw",
+              "architectures": [
+                "arm",
+                "aarch64"
+              ]
             },
             {
-              "path": "qcom/a330_pm4.fw"
+              "path": "qcom/a330_pm4.fw",
+              "architectures": [
+                "arm",
+                "aarch64"
+              ]
             },
             {
-              "path": "qcom/a420_pfp.fw"
+              "path": "qcom/a420_pfp.fw",
+              "architectures": [
+                "arm",
+                "aarch64"
+              ]
             },
             {
-              "path": "qcom/a420_pm4.fw"
+              "path": "qcom/a420_pm4.fw",
+              "architectures": [
+                "arm",
+                "aarch64"
+              ]
             },
             {
               "path": "qcom/a530_pfp.fw",
@@ -335,10 +365,16 @@
         {
           "files": [
             {
-              "path": "qcom/a225_pfp.fw"
+              "path": "qcom/a225_pfp.fw",
+              "architectures": [
+                "arm"
+              ]
             },
             {
-              "path": "qcom/a225_pm4.fw"
+              "path": "qcom/a225_pm4.fw",
+              "architectures": [
+                "arm"
+              ]
             },
             {
               "path": "qcom/qcs615/a612_zap.mbn",
@@ -610,10 +646,16 @@
         {
           "files": [
             {
-              "path": "qcom/yamato_pfp.fw"
+              "path": "qcom/yamato_pfp.fw",
+              "architectures": [
+                "arm"
+              ]
             },
             {
-              "path": "qcom/yamato_pm4.fw"
+              "path": "qcom/yamato_pm4.fw",
+              "architectures": [
+                "arm"
+              ]
             }
           ],
           "license": {

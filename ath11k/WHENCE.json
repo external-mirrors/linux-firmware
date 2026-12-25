@@ -330,11 +330,17 @@
           "links": [
             {
               "path": "qcom/qcm6490/wpss.mbn",
-              "target": "../../ath11k/WCN6750/hw1.0/qcm6490/wpss.mbn"
+              "target": "../../ath11k/WCN6750/hw1.0/qcm6490/wpss.mbn",
+              "architectures": [
+                "aarch64"
+              ]
             },
             {
               "path": "qcom/qcs6490/wpss.mbn",
-              "target": "../../ath11k/WCN6750/hw1.0/qcm6490/wpss.mbn"
+              "target": "../../ath11k/WCN6750/hw1.0/qcm6490/wpss.mbn",
+              "architectures": [
+                "aarch64"
+              ]
             }
           ],
           "license": {
