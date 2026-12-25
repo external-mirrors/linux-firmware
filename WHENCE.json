@@ -16,11 +16,23 @@
       "whence": "HP/WHENCE.json",
       "subsystem": "hid"
     },
+    "HP/ish": {
+      "architectures": [
+        "x86_64"
+      ],
+      "subsystem": "hid"
+    },
     "LENOVO": {
       "architectures": [
         "all"
       ],
       "whence": "LENOVO/WHENCE.json",
+      "subsystem": "hid"
+    },
+    "LENOVO/ish": {
+      "architectures": [
+        "x86_64"
+      ],
       "subsystem": "hid"
     },
     "Lontium": {
@@ -66,13 +78,14 @@
     },
     "amd": {
       "architectures": [
-        "all"
+        "x86_64"
       ],
       "whence": "amd/WHENCE.json"
     },
     "amd-ucode": {
       "architectures": [
-        "all"
+        "i386",
+        "x86_64"
       ],
       "whence": "amd-ucode/WHENCE.json",
       "subsystem": "ucode"
@@ -85,14 +98,14 @@
     },
     "amdnpu": {
       "architectures": [
-        "all"
+        "x86_64"
       ],
       "whence": "amdnpu/WHENCE.json",
       "subsystem": "accel"
     },
     "amdtee": {
       "architectures": [
-        "all"
+        "x86_64"
       ],
       "whence": "amdtee/WHENCE.json",
       "subsystem": "platform"
@@ -103,9 +116,15 @@
       ],
       "whence": "amlogic/WHENCE.json"
     },
+    "amlogic/s4": {
+      "architectures": [
+        "aarch64"
+      ],
+      "subsystem": "media"
+    },
     "amphion": {
       "architectures": [
-        "all"
+        "aarch64"
       ],
       "whence": "amphion/WHENCE.json",
       "subsystem": "media"
@@ -119,7 +138,8 @@
     },
     "arm": {
       "architectures": [
-        "all"
+        "arm",
+        "aarch64"
       ],
       "whence": "arm/WHENCE.json"
     },
@@ -235,7 +255,7 @@
     },
     "cnm": {
       "architectures": [
-        "all"
+        "aarch64"
       ],
       "whence": "cnm/WHENCE.json",
       "subsystem": "media"
@@ -282,16 +302,22 @@
       "whence": "dell/WHENCE.json",
       "subsystem": "hid"
     },
+    "dell/ish": {
+      "architectures": [
+        "x86_64"
+      ],
+      "subsystem": "hid"
+    },
     "dpaa2": {
       "architectures": [
-        "all"
+        "aarch64"
       ],
       "whence": "dpaa2/WHENCE.json",
       "subsystem": "soc"
     },
     "dsp56k": {
       "architectures": [
-        "all"
+        "m68k"
       ],
       "whence": "dsp56k/WHENCE.json",
       "subsystem": "misc"
@@ -333,14 +359,15 @@
     },
     "i915": {
       "architectures": [
-        "all"
+        "i386",
+        "x86_64"
       ],
       "whence": "i915/WHENCE.json",
       "subsystem": "gpu"
     },
     "imx": {
       "architectures": [
-        "all"
+        "arm"
       ],
       "whence": "imx/WHENCE.json",
       "subsystem": "dma"
@@ -358,16 +385,56 @@
       ],
       "whence": "intel/WHENCE.json"
     },
+    "intel/avs": {
+      "architectures": [
+        "i386",
+        "x86_64"
+      ],
+      "subsystem": "audio"
+    },
+    "intel/catpt": {
+      "architectures": [
+        "i386",
+        "x86_64"
+      ],
+      "subsystem": "audio"
+    },
+    "intel/ipu": {
+      "architectures": [
+        "i386",
+        "x86_64"
+      ],
+      "subsystem": "media"
+    },
+    "intel/ish": {
+      "architectures": [
+        "x86_64"
+      ],
+      "subsystem": "hid"
+    },
+    "intel/vpu": {
+      "architectures": [
+        "x86_64"
+      ],
+      "subsystem": "accel"
+    },
+    "intel/vsc": {
+      "architectures": [
+        "x86_64"
+      ],
+      "subsystem": "media"
+    },
     "isci": {
       "architectures": [
-        "all"
+        "i386",
+        "x86_64"
       ],
       "whence": "isci/WHENCE.json",
       "subsystem": "storage"
     },
     "ixp4xx": {
       "architectures": [
-        "all"
+        "arm"
       ],
       "whence": "ixp4xx/WHENCE.json",
       "subsystem": "soc"
@@ -420,6 +487,66 @@
       ],
       "whence": "mediatek/WHENCE.json"
     },
+    "mediatek/mt8173": {
+      "architectures": [
+        "aarch64"
+      ],
+      "subsystem": "media"
+    },
+    "mediatek/mt8183": {
+      "architectures": [
+        "aarch64"
+      ],
+      "subsystem": "soc"
+    },
+    "mediatek/mt8186": {
+      "architectures": [
+        "aarch64"
+      ],
+      "subsystem": "soc"
+    },
+    "mediatek/mt8188": {
+      "architectures": [
+        "aarch64"
+      ],
+      "subsystem": "soc"
+    },
+    "mediatek/mt8189": {
+      "architectures": [
+        "aarch64"
+      ],
+      "subsystem": "soc"
+    },
+    "mediatek/mt8192": {
+      "architectures": [
+        "aarch64"
+      ],
+      "subsystem": "soc"
+    },
+    "mediatek/mt8195": {
+      "architectures": [
+        "aarch64"
+      ],
+      "subsystem": "soc"
+    },
+    "mediatek/mt8196": {
+      "architectures": [
+        "aarch64"
+      ],
+      "subsystem": "soc"
+    },
+    "mediatek/sof": {
+      "architectures": [
+        "aarch64"
+      ],
+      "subsystem": "audio"
+    },
+    "mediatek/sof-tplg": {
+      "architectures": [
+        "aarch64"
+      ],
+      "subsystem": "audio"
+    },
     "mellanox": {
       "architectures": [
         "all"
@@ -429,7 +556,7 @@
     },
     "meson": {
       "architectures": [
-        "all"
+        "aarch64"
       ],
       "whence": "meson/WHENCE.json",
       "subsystem": "media"
@@ -488,6 +615,62 @@
       ],
       "whence": "nvidia/WHENCE.json"
     },
+    "nvidia/gk20a": {
+      "architectures": [
+        "arm"
+      ],
+      "subsystem": "gpu"
+    },
+    "nvidia/gm20b": {
+      "architectures": [
+        "aarch64"
+      ],
+      "subsystem": "gpu"
+    },
+    "nvidia/gp10b": {
+      "architectures": [
+        "aarch64"
+      ],
+      "subsystem": "gpu"
+    },
+    "nvidia/gv11b": {
+      "architectures": [
+        "aarch64"
+      ],
+      "subsystem": "gpu"
+    },
+    "nvidia/tegra124": {
+      "architectures": [
+        "arm"
+      ]
+    },
+    "nvidia/tegra186": {
+      "architectures": [
+        "aarch64"
+      ]
+    },
+    "nvidia/tegra194": {
+      "architectures": [
+        "aarch64"
+      ]
+    },
+    "nvidia/tegra210": {
+      "architectures": [
+        "aarch64"
+      ]
+    },
+    "nvidia/tegra234": {
+      "architectures": [
+        "aarch64"
+      ],
+      "subsystem": "gpu"
+    },
+    "nvidia/tegra264": {
+      "architectures": [
+        "aarch64"
+      ],
+      "subsystem": "gpu"
+    },
     "nxp": {
       "architectures": [
         "all"
@@ -503,7 +686,8 @@
     },
     "powervr": {
       "architectures": [
-        "all"
+        "aarch64",
+        "riscv64"
       ],
       "whence": "powervr/WHENCE.json",
       "subsystem": "gpu"
@@ -517,9 +701,33 @@
     },
     "qcom": {
       "architectures": [
-        "all"
+        "aarch64"
       ],
       "whence": "qcom/WHENCE.json"
+    },
+    "qcom/aic100": {
+      "architectures": [
+        "all"
+      ],
+      "subsystem": "accel"
+    },
+    "qcom/qdu100": {
+      "architectures": [
+        "all"
+      ],
+      "subsystem": "wwan"
+    },
+    "qcom/sdx35": {
+      "architectures": [
+        "all"
+      ],
+      "subsystem": "wwan"
+    },
+    "qcom/sdx61": {
+      "architectures": [
+        "all"
+      ],
+      "subsystem": "wwan"
     },
     "qed": {
       "architectures": [
@@ -557,7 +765,7 @@
     },
     "rockchip": {
       "architectures": [
-        "all"
+        "aarch64"
       ],
       "whence": "rockchip/WHENCE.json"
     },
@@ -651,7 +859,7 @@
     },
     "ti-keystone": {
       "architectures": [
-        "all"
+        "arm"
       ],
       "whence": "ti-keystone/WHENCE.json",
       "subsystem": "soc"
@@ -1603,37 +1811,43 @@
             {
               "path": "s5p-mfc.fw",
               "architectures": [
-                "all"
+                "arm",
+                "aarch64"
               ]
             },
             {
               "path": "s5p-mfc-v6.fw",
               "architectures": [
-                "all"
+                "arm",
+                "aarch64"
               ]
             },
             {
               "path": "s5p-mfc-v6-v2.fw",
               "architectures": [
-                "all"
+                "arm",
+                "aarch64"
               ]
             },
             {
               "path": "s5p-mfc-v7.fw",
               "architectures": [
-                "all"
+                "arm",
+                "aarch64"
               ]
             },
             {
               "path": "s5p-mfc-v8.fw",
               "architectures": [
-                "all"
+                "arm",
+                "aarch64"
               ]
             },
             {
               "path": "s5p-mfc-v12.fw",
               "architectures": [
-                "all"
+                "arm",
+                "aarch64"
               ]
             }
           ],
@@ -1819,19 +2033,22 @@
             {
               "path": "r8a779x_usb3_v1.dlmem",
               "architectures": [
-                "all"
+                "arm",
+                "aarch64"
               ]
             },
             {
               "path": "r8a779x_usb3_v2.dlmem",
               "architectures": [
-                "all"
+                "arm",
+                "aarch64"
               ]
             },
             {
               "path": "r8a779x_usb3_v3.dlmem",
               "architectures": [
-                "all"
+                "arm",
+                "aarch64"
               ]
             }
           ],
@@ -2163,7 +2380,7 @@
             {
               "path": "rcar_gen4_pcie.bin",
               "architectures": [
-                "all"
+                "aarch64"
               ]
             }
           ],

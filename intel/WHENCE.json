@@ -1709,7 +1709,11 @@
         {
           "files": [
             {
-              "path": "intel/fw_sst_0f28.bin-48kHz_i2s_master"
+              "path": "intel/fw_sst_0f28.bin-48kHz_i2s_master",
+              "architectures": [
+                "i386",
+                "x86_64"
+              ]
             }
           ],
           "license": {
@@ -1890,10 +1894,18 @@
         {
           "files": [
             {
-              "path": "intel/fw_sst_0f28.bin"
+              "path": "intel/fw_sst_0f28.bin",
+              "architectures": [
+                "i386",
+                "x86_64"
+              ]
             },
             {
-              "path": "intel/fw_sst_0f28_ssp0.bin"
+              "path": "intel/fw_sst_0f28_ssp0.bin",
+              "architectures": [
+                "i386",
+                "x86_64"
+              ]
             }
           ],
           "license": {
@@ -1914,6 +1926,10 @@
           "files": [
             {
               "path": "intel/fw_sst_22a8.bin",
+              "architectures": [
+                "i386",
+                "x86_64"
+              ],
               "version": "01.0B.02.02"
             }
           ],
@@ -1935,10 +1951,18 @@
           "files": [
             {
               "path": "intel/dsp_fw_release_v969.bin",
+              "architectures": [
+                "i386",
+                "x86_64"
+              ],
               "version": "8.20.00.969"
             },
             {
               "path": "intel/dsp_fw_release_v3402.bin",
+              "architectures": [
+                "i386",
+                "x86_64"
+              ],
               "version": "9.21.00.3402_161"
             }
           ],
@@ -1954,10 +1978,18 @@
           "files": [
             {
               "path": "intel/dsp_fw_bxtn_v2219.bin",
+              "architectures": [
+                "i386",
+                "x86_64"
+              ],
               "version": "9.22.01.2219_64"
             },
             {
               "path": "intel/dsp_fw_bxtn_v3366.bin",
+              "architectures": [
+                "i386",
+                "x86_64"
+              ],
               "version": "9.22.01.3366_157"
             }
           ],
@@ -1973,30 +2005,58 @@
           "files": [
             {
               "path": "intel/dsp_fw_kbl_v701.bin",
+              "architectures": [
+                "i386",
+                "x86_64"
+              ],
               "version": "9.21.00.701"
             },
             {
               "path": "intel/dsp_fw_kbl_v1037.bin",
+              "architectures": [
+                "i386",
+                "x86_64"
+              ],
               "version": "09.21.00.1037"
             },
             {
               "path": "intel/dsp_fw_kbl_v2042.bin",
+              "architectures": [
+                "i386",
+                "x86_64"
+              ],
               "version": "9.21.00.2042_46"
             },
             {
               "path": "intel/dsp_fw_kbl_v2630.bin",
+              "architectures": [
+                "i386",
+                "x86_64"
+              ],
               "version": "9.21.00.2630_97"
             },
             {
               "path": "intel/dsp_fw_kbl_v3266.bin",
+              "architectures": [
+                "i386",
+                "x86_64"
+              ],
               "version": "9.21.00.3266_144"
             },
             {
               "path": "intel/dsp_fw_kbl_v3420.bin",
+              "architectures": [
+                "i386",
+                "x86_64"
+              ],
               "version": "9.21.00.3420_163"
             },
             {
               "path": "intel/dsp_fw_kbl_v3402.bin",
+              "architectures": [
+                "i386",
+                "x86_64"
+              ],
               "version": "9.21.00.3402_161"
             }
           ],
@@ -2012,26 +2072,50 @@
           "files": [
             {
               "path": "intel/dsp_fw_glk_v1814.bin",
+              "architectures": [
+                "i386",
+                "x86_64"
+              ],
               "version": "9.92.01.1814"
             },
             {
               "path": "intel/dsp_fw_glk_v2880.bin",
+              "architectures": [
+                "i386",
+                "x86_64"
+              ],
               "version": "9.22.00.2880"
             },
             {
               "path": "intel/dsp_fw_glk_v2768.bin",
+              "architectures": [
+                "i386",
+                "x86_64"
+              ],
               "version": "9.22.01.2768"
             },
             {
               "path": "intel/dsp_fw_glk_v3366.bin",
+              "architectures": [
+                "i386",
+                "x86_64"
+              ],
               "version": "9.22.01.3366_157"
             },
             {
               "path": "intel/dsp_fw_cnl_v1191.bin",
+              "architectures": [
+                "i386",
+                "x86_64"
+              ],
               "version": "10.00.00.1191"
             },
             {
               "path": "intel/dsp_fw_cnl_v1858.bin",
+              "architectures": [
+                "i386",
+                "x86_64"
+              ],
               "version": "10.23.00.1858"
             }
           ],

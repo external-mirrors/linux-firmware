@@ -170,15 +170,24 @@
           "links": [
             {
               "path": "qcom/sdm845/wlanmdsp.mbn",
-              "target": "../../ath10k/WCN3990/hw1.0/wlanmdsp.mbn"
+              "target": "../../ath10k/WCN3990/hw1.0/wlanmdsp.mbn",
+              "architectures": [
+                "aarch64"
+              ]
             },
             {
               "path": "qcom/sdm845/SHIFT/axolotl/wlanmdsp.mbn",
-              "target": "../../../../ath10k/WCN3990/hw1.0/wlanmdsp.mbn"
+              "target": "../../../../ath10k/WCN3990/hw1.0/wlanmdsp.mbn",
+              "architectures": [
+                "aarch64"
+              ]
             },
             {
               "path": "qcom/shikra/wlanmdsp.mbn",
-              "target": "../../ath10k/WCN3990/hw1.0/shikra/wlanmdsp.mbn"
+              "target": "../../ath10k/WCN3990/hw1.0/shikra/wlanmdsp.mbn",
+              "architectures": [
+                "aarch64"
+              ]
             }
           ],
           "license": {
@@ -206,11 +215,17 @@
             },
             {
               "path": "qcom/qcm2290/wlanmdsp.mbn",
-              "target": "../../ath10k/WCN3990/hw1.0/qcm2290/wlanmdsp.mbn"
+              "target": "../../ath10k/WCN3990/hw1.0/qcm2290/wlanmdsp.mbn",
+              "architectures": [
+                "aarch64"
+              ]
             },
             {
               "path": "qcom/qrb4210/wlanmdsp.mbn",
-              "target": "../../ath10k/WCN3990/hw1.0/qcm2290/wlanmdsp.mbn"
+              "target": "../../ath10k/WCN3990/hw1.0/qcm2290/wlanmdsp.mbn",
+              "architectures": [
+                "aarch64"
+              ]
             },
             {
               "path": "ath10k/WCN3990/hw1.0/qrb4210/firmware-5.bin",
