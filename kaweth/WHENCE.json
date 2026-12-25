@@ -5,6 +5,7 @@
     {
       "driver": "kaweth",
       "description": "USB KLSI KL5USB101-based Ethernet device",
+      "subsystem": "net",
       "sections": [
         {
           "files": [

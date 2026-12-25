@@ -5,6 +5,7 @@
     {
       "driver": "pcnet_cs",
       "description": "NE2000 compatible PCMCIA adapter",
+      "subsystem": "net",
       "sections": [
         {
           "files": [
@@ -44,6 +45,7 @@
     {
       "driver": "3c589_cs",
       "description": "3Com PCMCIA adapter",
+      "subsystem": "net",
       "sections": [
         {
           "files": [
@@ -65,6 +67,7 @@
     {
       "driver": "3c574_cs",
       "description": "3Com PCMCIA adapter",
+      "subsystem": "net",
       "sections": [
         {
           "files": [
@@ -86,6 +89,7 @@
     {
       "driver": "serial_cs",
       "description": "Serial PCMCIA adapter",
+      "subsystem": "serial",
       "sections": [
         {
           "files": [
@@ -119,6 +123,7 @@
     {
       "driver": "serial_cs",
       "description": "Serial PCMCIA adapter",
+      "subsystem": "serial",
       "sections": [
         {
           "files": [

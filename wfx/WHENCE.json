@@ -5,6 +5,7 @@
     {
       "driver": "wfx",
       "description": "Silicon Labs Wi-Fi Transceiver",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [

@@ -5,6 +5,7 @@
     {
       "driver": "xe",
       "description": "Intel Graphics driver",
+      "subsystem": "gpu",
       "sections": [
         {
           "files": [

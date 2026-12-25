@@ -5,6 +5,7 @@
     {
       "driver": "isci",
       "description": "Intel C600 SAS controller driver",
+      "subsystem": "storage",
       "sections": [
         {
           "files": [

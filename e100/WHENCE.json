@@ -5,6 +5,7 @@
     {
       "driver": "e100",
       "description": "Intel PRO/100 Ethernet NIC",
+      "subsystem": "net",
       "sections": [
         {
           "files": [

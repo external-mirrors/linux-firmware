@@ -5,6 +5,7 @@
     {
       "driver": "amdgpu",
       "description": "AMD Radeon",
+      "subsystem": "gpu",
       "sections": [
         {
           "files": [
@@ -2254,6 +2255,7 @@
     {
       "driver": "isp",
       "description": "Image Signal Processor (ISP) device",
+      "subsystem": "media",
       "sections": [
         {
           "files": [

@@ -5,6 +5,7 @@
     {
       "driver": "en8811h",
       "description": "Airoha 2.5G Ethernet Phy",
+      "subsystem": "net",
       "sections": [
         {
           "files": [
@@ -28,6 +29,7 @@
     {
       "driver": "an8811hb",
       "description": "Airoha 2.5G Ethernet Phy",
+      "subsystem": "net",
       "sections": [
         {
           "files": [
@@ -52,6 +54,7 @@
     {
       "driver": "airoha-npu-7581",
       "description": "Airoha Network Processor Unit driver for EN7581 SoC",
+      "subsystem": "net",
       "sections": [
         {
           "files": [
@@ -75,6 +78,7 @@
     {
       "driver": "airoha-npu-7581-mt7996",
       "description": "Airoha Network Processor Unit driver for EN7581 SoC used for MT7990 offloading",
+      "subsystem": "net",
       "sections": [
         {
           "files": [
@@ -98,6 +102,7 @@
     {
       "driver": "airoha-npu-7583",
       "description": "Airoha Network Processor Unit driver for AN7583 SoC",
+      "subsystem": "net",
       "sections": [
         {
           "files": [

@@ -5,6 +5,7 @@
     {
       "driver": "qla1280",
       "description": "Qlogic QLA 1240/1x80/1x160 SCSI support",
+      "subsystem": "storage",
       "sections": [
         {
           "files": [
@@ -31,6 +32,7 @@
     {
       "driver": "ib_qib",
       "description": "QLogic Infiniband",
+      "subsystem": "infiniband",
       "sections": [
         {
           "files": [

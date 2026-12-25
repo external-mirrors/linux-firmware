@@ -5,6 +5,7 @@
     {
       "driver": "cs35l41",
       "description": "CS35L41 ALSA audio driver (includes cs35l41_hda)",
+      "subsystem": "audio",
       "sections": [
         {
           "files": [
@@ -3742,6 +3743,7 @@
     {
       "driver": "cs35l56",
       "description": "CS35L56 ALSA audio driver family (includes cs35l54, cs35l57 and cs35l63)",
+      "subsystem": "audio",
       "sections": [
         {
           "files": [

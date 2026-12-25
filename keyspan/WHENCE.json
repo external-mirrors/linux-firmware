@@ -5,6 +5,7 @@
     {
       "driver": "keyspan",
       "description": "USB Keyspan USA-xxx serial device",
+      "subsystem": "serial",
       "sections": [
         {
           "files": [

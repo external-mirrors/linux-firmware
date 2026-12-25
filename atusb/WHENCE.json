@@ -5,6 +5,7 @@
     {
       "driver": "atusb",
       "description": "ATUSB IEEE 802.15.4 transceiver driver",
+      "subsystem": "ieee802154",
       "sections": [
         {
           "files": [

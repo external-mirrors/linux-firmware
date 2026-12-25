@@ -5,6 +5,7 @@
     {
       "driver": "ene-ub6250",
       "description": "ENE UB6250 SD card reader driver",
+      "subsystem": "storage",
       "sections": [
         {
           "files": [

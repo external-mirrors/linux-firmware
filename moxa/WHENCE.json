@@ -5,6 +5,7 @@
     {
       "driver": "mxu11x0",
       "description": "MOXA UPort 11x0 USB Serial hub driver",
+      "subsystem": "serial",
       "sections": [
         {
           "files": [
@@ -37,6 +38,7 @@
     {
       "driver": "mxuport",
       "description": "MOXA UPort USB Serial hub driver",
+      "subsystem": "serial",
       "sections": [
         {
           "files": [

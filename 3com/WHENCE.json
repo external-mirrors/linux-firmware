@@ -5,6 +5,7 @@
     {
       "driver": "typhoon",
       "description": "3cr990 series Typhoon",
+      "subsystem": "net",
       "sections": [
         {
           "files": [

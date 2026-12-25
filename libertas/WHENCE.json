@@ -5,6 +5,7 @@
     {
       "driver": "libertas",
       "description": "Marvell Libertas fullmac-type 802.11b/g cards",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -102,6 +103,7 @@
     {
       "driver": "libertas",
       "description": "Marvell Libertas 802.11b/g cards, OLPC firmware",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [

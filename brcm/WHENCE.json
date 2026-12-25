@@ -5,6 +5,7 @@
     {
       "driver": "BCM-0bb4-0306",
       "description": "Cypress Bluetooth firmware for HTC Vive",
+      "subsystem": "bluetooth",
       "sections": [
         {
           "files": [
@@ -31,6 +32,7 @@
     {
       "driver": "brcmsmac",
       "description": "Broadcom 802.11n softmac wireless LAN driver.",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -55,6 +57,7 @@
     {
       "driver": "brcmfmac",
       "description": "Broadcom 802.11n fullmac wireless LAN driver.",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [

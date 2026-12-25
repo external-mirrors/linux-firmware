@@ -5,6 +5,7 @@
     {
       "driver": "io_edgeport",
       "description": "USB Inside Out Edgeport Serial Driver",
+      "subsystem": "serial",
       "sections": [
         {
           "files": [
@@ -32,6 +33,7 @@
     {
       "driver": "io_ti",
       "description": "USB Inside Out Edgeport Serial Driver (TI Devices)",
+      "subsystem": "serial",
       "sections": [
         {
           "files": [

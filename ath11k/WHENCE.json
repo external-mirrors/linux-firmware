@@ -5,6 +5,7 @@
     {
       "driver": "ath11k",
       "description": "Qualcomm Technologies 802.11ax chipset support",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [

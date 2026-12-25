@@ -5,6 +5,7 @@
     {
       "driver": "ti-vpe",
       "description": "Texas Instruments V4L2 driver for Video Processing Engine",
+      "subsystem": "media",
       "sections": [
         {
           "files": [
@@ -25,6 +26,7 @@
     {
       "driver": "ti-tac5xx2",
       "description": "tac5572 firmware",
+      "subsystem": "audio",
       "sections": [
         {
           "files": [
@@ -73,6 +75,7 @@
     {
       "driver": "ti-tas257x",
       "description": "tas257x firmware",
+      "subsystem": "audio",
       "sections": [
         {
           "files": [
@@ -131,6 +134,7 @@
     {
       "driver": "ti-tas2781",
       "description": "tas2781 firmware",
+      "subsystem": "audio",
       "sections": [
         {
           "files": [
@@ -923,6 +927,7 @@
     {
       "driver": "ti-tas2783",
       "description": "tas2783 firmware",
+      "subsystem": "audio",
       "sections": [
         {
           "files": [
@@ -2316,6 +2321,7 @@
     {
       "driver": "ti-tas2563",
       "description": "tas2563 firmware",
+      "subsystem": "audio",
       "sections": [
         {
           "files": [
@@ -2347,6 +2353,7 @@
     {
       "driver": "PCM6240",
       "description": "Texas Instruments PCM6240 Family Audio ADC/DAC Device",
+      "subsystem": "audio",
       "sections": [
         {
           "files": [

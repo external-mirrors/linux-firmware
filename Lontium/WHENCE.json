@@ -5,6 +5,7 @@
     {
       "driver": "lt7911exc",
       "description": "Lontium EDP to MIPI DSI bridge",
+      "subsystem": "gpu",
       "sections": [
         {
           "files": [
@@ -25,6 +26,7 @@
     {
       "driver": "lt8713sx",
       "description": "Lontium DP Hub",
+      "subsystem": "gpu",
       "sections": [
         {
           "files": [
@@ -51,6 +53,7 @@
     {
       "driver": "lt9611c",
       "description": "Lontium MIPI DSI to HDMI bridge",
+      "subsystem": "gpu",
       "sections": [
         {
           "files": [
@@ -71,6 +74,7 @@
     {
       "driver": "lt9611uxc",
       "description": "Lontium DSI to HDMI bridge",
+      "subsystem": "gpu",
       "sections": [
         {
           "files": [

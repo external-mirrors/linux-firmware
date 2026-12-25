@@ -5,6 +5,7 @@
     {
       "driver": "r128",
       "description": "ATI Rage 128",
+      "subsystem": "gpu",
       "sections": [
         {
           "files": [

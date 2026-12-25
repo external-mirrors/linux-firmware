@@ -5,6 +5,7 @@
     {
       "driver": "fsl-mc bus",
       "description": "NXP Management Complex Bus Driver",
+      "subsystem": "soc",
       "sections": [
         {
           "files": [

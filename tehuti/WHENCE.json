@@ -5,6 +5,7 @@
     {
       "driver": "tehuti",
       "description": "Tehuti Networks 10G Ethernet",
+      "subsystem": "net",
       "sections": [
         {
           "files": [

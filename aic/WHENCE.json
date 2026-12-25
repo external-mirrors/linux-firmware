@@ -5,6 +5,7 @@
     {
       "driver": "btaic",
       "description": "AIC8800D80 Bluetooth support",
+      "subsystem": "bluetooth",
       "sections": [
         {
           "files": [
@@ -34,6 +35,7 @@
     {
       "driver": "aic",
       "description": "AIC8800D80 U02 and AIC8800D80N U02/U02C SDIO Wi-Fi support",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [

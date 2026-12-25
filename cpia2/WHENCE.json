@@ -5,6 +5,7 @@
     {
       "driver": "cpia2",
       "description": "cameras based on Vision's CPiA2",
+      "subsystem": "media",
       "sections": [
         {
           "files": [

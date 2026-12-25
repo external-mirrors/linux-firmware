@@ -5,6 +5,7 @@
     {
       "driver": "xhci-tegra",
       "description": "NVIDIA Tegra XHCI driver",
+      "subsystem": "usb",
       "sections": [
         {
           "files": [
@@ -38,6 +39,7 @@
     {
       "driver": "tegra-vic",
       "description": "NVIDIA Tegra VIC driver",
+      "subsystem": "gpu",
       "sections": [
         {
           "files": [
@@ -96,6 +98,7 @@
     {
       "driver": "tegra-nvenc",
       "description": "NVIDIA Tegra NVENC driver",
+      "subsystem": "gpu",
       "sections": [
         {
           "files": [
@@ -133,6 +136,7 @@
     {
       "driver": "tegra-nvdec",
       "description": "NVIDIA Tegra NVDEC driver",
+      "subsystem": "gpu",
       "sections": [
         {
           "files": [
@@ -162,6 +166,7 @@
     {
       "driver": "tegra-nvjpg",
       "description": "NVIDIA Tegra NVJPG driver",
+      "subsystem": "gpu",
       "sections": [
         {
           "files": [
@@ -195,6 +200,7 @@
     {
       "driver": "tegra-ofa",
       "description": "NVIDIA Tegra OFA driver",
+      "subsystem": "gpu",
       "sections": [
         {
           "files": [
@@ -216,6 +222,7 @@
     {
       "driver": "nouveau",
       "description": "NVIDIA GPU driver",
+      "subsystem": "gpu",
       "sections": [
         {
           "files": [

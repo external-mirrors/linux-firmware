@@ -5,6 +5,7 @@
     {
       "driver": "ueagle-atm",
       "description": "Driver for USB ADSL Modems based on Eagle IV Chipset",
+      "subsystem": "net",
       "sections": [
         {
           "files": [

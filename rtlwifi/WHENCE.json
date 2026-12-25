@@ -5,6 +5,7 @@
     {
       "driver": "r8712u",
       "description": "Realtek 802.11n WLAN driver for RTL8712U",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -26,6 +27,7 @@
     {
       "driver": "rtl8192ce",
       "description": "Realtek 802.11n WLAN driver for RTL8192CE",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -53,6 +55,7 @@
     {
       "driver": "rtl8192cu",
       "description": "Realtek 802.11n WLAN driver for RTL8192CU",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -83,6 +86,7 @@
     {
       "driver": "rtl8192se",
       "description": "Realtek 802.11n WLAN driver for RTL8192SE",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -104,6 +108,7 @@
     {
       "driver": "rtl8192de",
       "description": "Realtek 802.11n WLAN driver for RTL8192DE",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -125,6 +130,7 @@
     {
       "driver": "rtl8192du",
       "description": "Realtek 802.11an WLAN driver for RTL8192DU",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -147,6 +153,7 @@
     {
       "driver": "rtl8723e",
       "description": "Realtek 802.11n WLAN driver for RTL8723E",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -171,6 +178,7 @@
     {
       "driver": "rtl8723be",
       "description": "Realtek 802.11n WLAN driver for RTL8723BE",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -196,6 +204,7 @@
     {
       "driver": "rtl8723de",
       "description": "Realtek 802.11ac WLAN driver for RTL8723DE",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -217,6 +226,7 @@
     {
       "driver": "rtl8188ee",
       "description": "Realtek 802.11n WLAN driver for RTL8188EE",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -238,6 +248,7 @@
     {
       "driver": "rtl8821ae",
       "description": "Realtek 802.11n WLAN driver for RTL8812AE",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -262,6 +273,7 @@
     {
       "driver": "rtl8821ae",
       "description": "Realtek 802.11n WLAN driver for RTL8821AE",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -290,6 +302,7 @@
     {
       "driver": "rtl8822be",
       "description": "Realtek 802.11n WLAN driver for RTL8822BE",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -311,6 +324,7 @@
     {
       "driver": "rtl8723bs",
       "description": "Realtek 802.11n WLAN driver for RTL8723BS",
+      "subsystem": "bluetooth",
       "sections": [
         {
           "files": [
@@ -346,6 +360,7 @@
     {
       "driver": "rtl8xxxu",
       "description": "Realtek 802.11n WLAN driver for RTL8XXX USB devices",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [

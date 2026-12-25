@@ -5,6 +5,7 @@
     {
       "driver": "ath6kl",
       "description": "Atheros support for AR6003",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -109,6 +110,7 @@
     {
       "driver": "ath6kl",
       "description": "Atheros support for AR6003 WiFi-Bluetooth combo module",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [

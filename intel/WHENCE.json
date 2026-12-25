@@ -5,6 +5,7 @@
     {
       "driver": "iwlwifi",
       "description": "Intel Wireless Wifi",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -888,6 +889,7 @@
     {
       "driver": "atomisp",
       "description": "Intel IPU2 (Image Processing Unit 2) driver",
+      "subsystem": "media",
       "sections": [
         {
           "files": [
@@ -913,6 +915,7 @@
     {
       "driver": "ipu3-imgu",
       "description": "Intel IPU3 (3rd Gen Image Processing Unit) driver",
+      "subsystem": "media",
       "sections": [
         {
           "files": [
@@ -945,6 +948,7 @@
     {
       "driver": "intel-ipu6",
       "description": "Intel IPU6 (Image Processing Unit 6) driver",
+      "subsystem": "media",
       "sections": [
         {
           "files": [
@@ -1002,6 +1006,7 @@
     {
       "driver": "mei-vsc-hw",
       "description": "Intel Visual Sensing Controller",
+      "subsystem": "media",
       "sections": [
         {
           "files": [
@@ -1115,6 +1120,7 @@
     {
       "driver": "btusb",
       "description": "Bluetooth USB driver",
+      "subsystem": "bluetooth",
       "sections": [
         {
           "files": [
@@ -1584,6 +1590,7 @@
     {
       "driver": "qat",
       "description": "Intel(R) QAT crypto accelerator",
+      "subsystem": "crypto",
       "sections": [
         {
           "files": [
@@ -1697,6 +1704,7 @@
     },
     {
       "driver": "snd_soc_sst_acpi",
+      "subsystem": "audio",
       "sections": [
         {
           "files": [
@@ -1717,6 +1725,7 @@
     {
       "driver": "snd_soc_catpt",
       "description": "Intel AudioDSP driver for HSW/BDW platforms",
+      "subsystem": "audio",
       "sections": [
         {
           "files": [
@@ -1744,6 +1753,7 @@
     {
       "driver": "snd_soc_avs",
       "description": "Intel AudioDSP driver for cAVS platforms",
+      "subsystem": "audio",
       "sections": [
         {
           "files": [
@@ -1875,6 +1885,7 @@
     },
     {
       "driver": "snd_intel_sst_core",
+      "subsystem": "audio",
       "sections": [
         {
           "files": [
@@ -1897,6 +1908,7 @@
     },
     {
       "driver": "snd_intel_sst_core",
+      "subsystem": "audio",
       "sections": [
         {
           "files": [
@@ -1917,6 +1929,7 @@
     },
     {
       "driver": "snd-soc-skl",
+      "subsystem": "audio",
       "sections": [
         {
           "files": [
@@ -2035,6 +2048,7 @@
     {
       "driver": "ice",
       "description": "Intel(R) Ethernet Connection E800 Series",
+      "subsystem": "net",
       "sections": [
         {
           "files": [
@@ -2081,6 +2095,7 @@
     {
       "driver": "ish",
       "description": "Intel Integrated Sensor Hub",
+      "subsystem": "hid",
       "sections": [
         {
           "files": [
@@ -2118,6 +2133,7 @@
     {
       "driver": "intel_vpu",
       "description": "Intel NPU driver",
+      "subsystem": "accel",
       "sections": [
         {
           "files": [

@@ -5,6 +5,7 @@
     {
       "driver": "amdxdna",
       "description": "AMD Inference processor",
+      "subsystem": "accel",
       "sections": [
         {
           "files": [

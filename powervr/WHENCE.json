@@ -5,6 +5,7 @@
     {
       "driver": "powervr",
       "description": "Imagination Technologies PowerVR graphics driver",
+      "subsystem": "gpu",
       "sections": [
         {
           "files": [

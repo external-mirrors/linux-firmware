@@ -5,6 +5,7 @@
     {
       "driver": "mwlwifi",
       "description": "Marvell mac80211 driver for 80211ac cards.",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [

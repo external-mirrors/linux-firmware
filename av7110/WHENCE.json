@@ -5,6 +5,7 @@
     {
       "driver": "dvb-ttpci",
       "description": "AV7110 cards",
+      "subsystem": "media",
       "sections": [
         {
           "files": [

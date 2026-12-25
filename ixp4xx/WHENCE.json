@@ -5,6 +5,7 @@
     {
       "driver": "ixp4xx-npe",
       "description": "Intel IXP4xx XScale Network Processing Engine (NPE) Firmware",
+      "subsystem": "soc",
       "sections": [
         {
           "files": [

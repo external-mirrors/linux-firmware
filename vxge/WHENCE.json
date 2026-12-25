@@ -5,6 +5,7 @@
     {
       "driver": "vxge",
       "description": "Exar X3100 Series 10GbE PCIe I/O Virtualized Server Adapter",
+      "subsystem": "net",
       "sections": [
         {
           "files": [

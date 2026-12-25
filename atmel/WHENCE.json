@@ -5,6 +5,7 @@
     {
       "driver": "wilc1000",
       "description": "Atmel 802.11n WLAN driver for WILC1000 & WILC3000",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [

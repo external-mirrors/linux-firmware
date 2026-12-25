@@ -5,6 +5,7 @@
     {
       "driver": "rtw89",
       "description": "Realtek 802.11ax and 802.11be WLAN driver",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [

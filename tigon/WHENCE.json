@@ -5,6 +5,7 @@
     {
       "driver": "tg3",
       "description": "Broadcom Tigon3 based gigabit Ethernet cards",
+      "subsystem": "net",
       "sections": [
         {
           "files": [

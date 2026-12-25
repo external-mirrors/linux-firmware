@@ -5,6 +5,7 @@
     {
       "driver": "as21xxx",
       "description": "Aeonsemi AS21x1x 1G/2.5G/5G/10G Ethernet Phy",
+      "subsystem": "net",
       "sections": [
         {
           "files": [

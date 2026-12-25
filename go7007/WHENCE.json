@@ -4,6 +4,7 @@
   "entries": [
     {
       "driver": "go7007",
+      "subsystem": "media",
       "sections": [
         {
           "files": [

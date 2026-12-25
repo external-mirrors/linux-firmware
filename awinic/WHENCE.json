@@ -5,6 +5,7 @@
     {
       "driver": "aw88399",
       "description": "awinic SmartK AMP driver.",
+      "subsystem": "audio",
       "sections": [
         {
           "files": [
