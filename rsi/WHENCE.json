@@ -5,6 +5,7 @@
     {
       "driver": "rsi",
       "description": "Redpine Signals Inc 91x driver",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [

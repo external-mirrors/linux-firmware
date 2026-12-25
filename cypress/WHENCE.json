@@ -5,6 +5,7 @@
     {
       "driver": "brcmfmac",
       "description": "Broadcom 802.11n fullmac wireless LAN driver.",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [

@@ -5,6 +5,7 @@
     {
       "driver": "dsp56k",
       "description": "Atari DSP56k support",
+      "subsystem": "misc",
       "sections": [
         {
           "files": [

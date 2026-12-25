@@ -5,6 +5,7 @@
     {
       "driver": "dabusb",
       "description": "Digital Audio Broadcasting (DAB) Receiver for USB and Linux",
+      "subsystem": "media",
       "sections": [
         {
           "files": [

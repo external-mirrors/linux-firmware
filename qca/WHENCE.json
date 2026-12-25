@@ -5,6 +5,7 @@
     {
       "driver": "btqca",
       "description": "Qualcomm Atheros Bluetooth support for QCA61x4 USB chips",
+      "subsystem": "bluetooth",
       "sections": [
         {
           "files": [
@@ -173,6 +174,7 @@
     {
       "driver": "btusb",
       "description": "Bluetooth USB driver for Qualcomm controllers",
+      "subsystem": "bluetooth",
       "sections": [
         {
           "files": [
@@ -333,6 +335,7 @@
     {
       "driver": "btqca",
       "description": "Qualcomm Atheros Bluetooth support for QCA61x4 serial chips",
+      "subsystem": "bluetooth",
       "sections": [
         {
           "files": [
@@ -385,6 +388,7 @@
     {
       "driver": "qca",
       "description": "Qualcomm Atheros Bluetooth support for WCN7750 chips",
+      "subsystem": "bluetooth",
       "sections": [
         {
           "files": [
@@ -415,6 +419,7 @@
     {
       "driver": "btqca",
       "description": "Qualcomm Atheros Bluetooth support for QCA_QCC2072 chip",
+      "subsystem": "bluetooth",
       "sections": [
         {
           "files": [
@@ -449,6 +454,7 @@
     {
       "driver": "qca",
       "description": "Qualcomm Atheros Bluetooth support for WCN3950 chips",
+      "subsystem": "bluetooth",
       "sections": [
         {
           "files": [
@@ -487,6 +493,7 @@
     {
       "driver": "qca",
       "description": "Qualcomm Atheros Bluetooth support for WCN3988 chips",
+      "subsystem": "bluetooth",
       "sections": [
         {
           "files": [
@@ -519,6 +526,7 @@
     {
       "driver": "qca",
       "description": "Qualcomm Atheros Bluetooth support for WCN399x chips",
+      "subsystem": "bluetooth",
       "sections": [
         {
           "files": [
@@ -554,6 +562,7 @@
     {
       "driver": "qca",
       "description": "Qualcomm Atheros Bluetooth support for WCN6750 chips",
+      "subsystem": "bluetooth",
       "sections": [
         {
           "files": [
@@ -589,6 +598,7 @@
     {
       "driver": "qca",
       "description": "Qualcomm Atheros Bluetooth support for WCN685x uart interface chips",
+      "subsystem": "bluetooth",
       "sections": [
         {
           "files": [
@@ -693,6 +703,7 @@
     {
       "driver": "qca",
       "description": "Qualcomm Atheros Bluetooth support for QCA2066 chips",
+      "subsystem": "bluetooth",
       "sections": [
         {
           "files": [
@@ -814,6 +825,7 @@
     {
       "driver": "qca",
       "description": "Qualcomm Atheros Bluetooth support for QCA6390 chips",
+      "subsystem": "bluetooth",
       "sections": [
         {
           "files": [
@@ -839,6 +851,7 @@
     {
       "driver": "qca",
       "description": "Qualcomm Atheros Bluetooth support for WCN7850 chips",
+      "subsystem": "bluetooth",
       "sections": [
         {
           "files": [
@@ -876,6 +889,7 @@
     {
       "driver": "qca",
       "description": "Qualcomm Atheros Bluetooth support for QCA6698AQ chips",
+      "subsystem": "bluetooth",
       "sections": [
         {
           "files": [

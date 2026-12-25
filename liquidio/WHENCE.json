@@ -5,6 +5,7 @@
     {
       "driver": "liquidio",
       "description": "Cavium LiquidIO driver",
+      "subsystem": "net",
       "sections": [
         {
           "files": [

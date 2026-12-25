@@ -5,6 +5,7 @@
     {
       "driver": "smc91c92_cs",
       "description": "SMC 91Cxx PCMCIA",
+      "subsystem": "net",
       "sections": [
         {
           "files": [

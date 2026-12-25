@@ -5,6 +5,7 @@
     {
       "driver": "mt7601u",
       "description": "MediaTek MT7601U Wireless MACs",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -33,6 +34,7 @@
     {
       "driver": "btmtk_usb",
       "description": "Bluetooth USB driver",
+      "subsystem": "bluetooth",
       "sections": [
         {
           "files": [
@@ -59,6 +61,7 @@
     {
       "driver": "mtk-vpu",
       "description": "MediaTek VPU video processing unit driver",
+      "subsystem": "media",
       "sections": [
         {
           "files": [
@@ -82,6 +85,7 @@
     {
       "driver": "mt8196",
       "description": "MediaTek MT8196 Video Controller Processor",
+      "subsystem": "soc",
       "sections": [
         {
           "files": [
@@ -103,6 +107,7 @@
     {
       "driver": "mtk_scp",
       "description": "MediaTek SCP System Control Processing Driver",
+      "subsystem": "soc",
       "sections": [
         {
           "files": [
@@ -150,6 +155,7 @@
     {
       "driver": "btmtk",
       "description": "MediaTek Bluetooth Driver",
+      "subsystem": "bluetooth",
       "sections": [
         {
           "files": [
@@ -176,6 +182,7 @@
     {
       "driver": "mt76x0",
       "description": "MediaTek MT76x0 Wireless MACs",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -204,6 +211,7 @@
     {
       "driver": "mt76x2e",
       "description": "MediaTek MT76x2 Wireless MACs",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -239,6 +247,7 @@
     {
       "driver": "mt76x2u",
       "description": "MediaTek MT76x2u Wireless MACs",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -264,6 +273,7 @@
     {
       "driver": "mt7615e",
       "description": "MediaTek MT7615e Wireless MACs",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -293,6 +303,7 @@
     {
       "driver": "mt7622",
       "description": "MediaTek MT7622 Wireless MACs",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -318,6 +329,7 @@
     {
       "driver": "mt7663",
       "description": "MediaTek MT7663 Wireless MACs",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -351,6 +363,7 @@
     {
       "driver": "mt7915e",
       "description": "MediaTek Wireless MACs for MT7915/MT7916/MT7986/MT7981",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -456,6 +469,7 @@
     {
       "driver": "mt7902",
       "description": "MediaTek MT7902 Wireless MACs",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -481,6 +495,7 @@
     {
       "driver": "mt7902",
       "description": "MediaTek MT7902 bluetooth chipset",
+      "subsystem": "bluetooth",
       "sections": [
         {
           "files": [
@@ -502,6 +517,7 @@
     {
       "driver": "mt7920",
       "description": "MediaTek MT7920 Wireless MACs",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -527,6 +543,7 @@
     {
       "driver": "mt7920",
       "description": "MediaTek MT7920 bluetooth chipset",
+      "subsystem": "bluetooth",
       "sections": [
         {
           "files": [
@@ -548,6 +565,7 @@
     {
       "driver": "mt7921",
       "description": "MediaTek MT7921 Wireless MACs",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -573,6 +591,7 @@
     {
       "driver": "mt7921",
       "description": "MediaTek MT7921 bluetooth chipset",
+      "subsystem": "bluetooth",
       "sections": [
         {
           "files": [
@@ -594,6 +613,7 @@
     {
       "driver": "mt7922",
       "description": "MediaTek MT7922 Wireless MACs",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -619,6 +639,7 @@
     {
       "driver": "mt7922",
       "description": "MediaTek MT7922 bluetooth chipset",
+      "subsystem": "bluetooth",
       "sections": [
         {
           "files": [
@@ -640,6 +661,7 @@
     {
       "driver": "mt7925",
       "description": "MediaTek MT7925 Wireless MACs",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -665,6 +687,7 @@
     {
       "driver": "mt7925",
       "description": "MediaTek MT7925 bluetooth chipset",
+      "subsystem": "bluetooth",
       "sections": [
         {
           "files": [
@@ -686,6 +709,7 @@
     {
       "driver": "mt7927",
       "description": "MediaTek MT7927 Wireless MACs",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -711,6 +735,7 @@
     {
       "driver": "mt7928",
       "description": "MediaTek MT7928 Wireless MACs",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -744,6 +769,7 @@
     {
       "driver": "mt7928",
       "description": "MediaTek MT7928 bluetooth chipset",
+      "subsystem": "bluetooth",
       "sections": [
         {
           "files": [
@@ -765,6 +791,7 @@
     {
       "driver": "mtk-2p5ge",
       "description": "MediaTek MT798x Internal 2.5G Ethernet Phy",
+      "subsystem": "net",
       "sections": [
         {
           "files": [
@@ -794,6 +821,7 @@
     {
       "driver": "mt7996e",
       "description": "MediaTek Wireless MACs for MT7996/MT7992/MT7990",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -943,6 +971,7 @@
     {
       "driver": "mtk_wed",
       "description": "MediaTek Wireless Ethernet Dispatcher",
+      "subsystem": "net",
       "sections": [
         {
           "files": [
@@ -980,6 +1009,7 @@
     {
       "driver": "mtk-sof",
       "description": "MediaTek Sound Open Firmware driver",
+      "subsystem": "audio",
       "sections": [
         {
           "files": [

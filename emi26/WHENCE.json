@@ -5,6 +5,7 @@
     {
       "driver": "emi26",
       "description": "EMI 2|6 USB Audio interface",
+      "subsystem": "usb",
       "sections": [
         {
           "files": [

@@ -5,6 +5,7 @@
     {
       "driver": "rtw88",
       "description": "Realtek 802.11ac WLAN driver for RTL8822BE and RTL8822CE",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [

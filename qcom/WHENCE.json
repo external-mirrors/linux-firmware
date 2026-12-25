@@ -5,6 +5,7 @@
     {
       "driver": "venus",
       "description": "Qualcomm Venus video codec accelerator",
+      "subsystem": "media",
       "sections": [
         {
           "files": [
@@ -96,6 +97,7 @@
     {
       "driver": "iris",
       "description": "Qualcomm Iris video codec accelerator",
+      "subsystem": "media",
       "sections": [
         {
           "files": [
@@ -204,6 +206,7 @@
     {
       "driver": "adreno",
       "description": "Qualcomm Adreno GPU firmware",
+      "subsystem": "gpu",
       "sections": [
         {
           "files": [
@@ -602,6 +605,7 @@
     {
       "driver": "adreno",
       "description": "Qualcomm Adreno GPU firmware",
+      "subsystem": "gpu",
       "sections": [
         {
           "files": [
@@ -626,6 +630,7 @@
     {
       "driver": "qcom_q6v5_pas",
       "description": "Qualcomm remoteproc firmware",
+      "subsystem": "soc",
       "sections": [
         {
           "files": [
@@ -1152,6 +1157,7 @@
     {
       "driver": "qcom_q6v5_mss",
       "description": "Qualcomm modem subsystem firmware",
+      "subsystem": "soc",
       "sections": [
         {
           "files": [
@@ -1187,6 +1193,7 @@
     },
     {
       "driver": "Qualcomm ASoC tplg Firmware",
+      "subsystem": "audio",
       "sections": [
         {
           "files": [
@@ -1495,6 +1502,7 @@
     {
       "driver": "qaic",
       "description": "Qualcomm Cloud AI accelerators",
+      "subsystem": "accel",
       "sections": [
         {
           "files": [
@@ -1534,6 +1542,7 @@
     {
       "driver": "qdu100",
       "description": "Qualcomm DU firmware image files",
+      "subsystem": "wwan",
       "sections": [
         {
           "files": [
@@ -1624,6 +1633,7 @@
     {
       "driver": "qcom-geni-se",
       "description": "Qualcomm QUPv3 firmware image file",
+      "subsystem": "soc",
       "sections": [
         {
           "files": [
@@ -1672,6 +1682,7 @@
     {
       "driver": "sdx61",
       "description": "Qualcomm SDX61 firmware image file for Foxconn vendor",
+      "subsystem": "wwan",
       "sections": [
         {
           "files": [
@@ -1694,6 +1705,7 @@
     {
       "driver": "sdx35",
       "description": "Qualcomm SDX35 firmware image file for Foxconn vendor",
+      "subsystem": "wwan",
       "sections": [
         {
           "files": [
@@ -1716,6 +1728,7 @@
     {
       "driver": "qcusb4",
       "description": "Qualcomm USB4 Router firmware",
+      "subsystem": "usb",
       "sections": [
         {
           "files": [

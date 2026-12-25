@@ -5,6 +5,7 @@
     {
       "driver": "keyspan_pda",
       "description": "USB Keyspan PDA single-port serial device",
+      "subsystem": "serial",
       "sections": [
         {
           "files": [

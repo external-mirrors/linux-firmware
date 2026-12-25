@@ -5,6 +5,7 @@
     {
       "driver": "starfire",
       "description": "Adaptec Starfire/DuraLAN support",
+      "subsystem": "net",
       "sections": [
         {
           "files": [

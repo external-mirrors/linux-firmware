@@ -5,6 +5,7 @@
     {
       "driver": "panthor",
       "description": "Arm Mali CSF firmware",
+      "subsystem": "gpu",
       "sections": [
         {
           "files": [
@@ -58,6 +59,7 @@
     {
       "driver": "mali-vpu",
       "description": "Arm Mali video codec accelerator",
+      "subsystem": "media",
       "sections": [
         {
           "files": [

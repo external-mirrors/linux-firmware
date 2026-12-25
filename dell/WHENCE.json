@@ -5,6 +5,7 @@
     {
       "driver": "ish",
       "description": "Intel Integrated Sensor Hub",
+      "subsystem": "hid",
       "sections": [
         {
           "files": [

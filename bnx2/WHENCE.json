@@ -5,6 +5,7 @@
     {
       "driver": "bnx2",
       "description": "Broadcom NetXtremeII",
+      "subsystem": "net",
       "sections": [
         {
           "files": [

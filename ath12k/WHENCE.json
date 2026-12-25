@@ -5,6 +5,7 @@
     {
       "driver": "ath12k",
       "description": "Qualcomm Technologies Wi-Fi 7 chipset support",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [

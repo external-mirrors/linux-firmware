@@ -5,6 +5,7 @@
     {
       "driver": "i915",
       "description": "Intel Graphics driver",
+      "subsystem": "gpu",
       "sections": [
         {
           "files": [

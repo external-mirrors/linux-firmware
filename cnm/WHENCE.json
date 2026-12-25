@@ -5,6 +5,7 @@
     {
       "driver": "wave5",
       "description": "Chips&Media, Inc. Wave5 video codec driver",
+      "subsystem": "media",
       "sections": [
         {
           "files": [
@@ -25,6 +26,7 @@
     {
       "driver": "wave6",
       "description": "Chips&Media, Inc. Wave6 video codec driver",
+      "subsystem": "media",
       "sections": [
         {
           "files": [

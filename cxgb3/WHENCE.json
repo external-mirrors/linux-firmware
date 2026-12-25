@@ -5,6 +5,7 @@
     {
       "driver": "cxgb3",
       "description": "Chelsio Terminator 3 1G/10G Ethernet adapter",
+      "subsystem": "net",
       "sections": [
         {
           "files": [
@@ -40,6 +41,7 @@
     {
       "driver": "cxgb3",
       "description": "Chelsio Terminator 3 1G/10G Ethernet adapter",
+      "subsystem": "net",
       "sections": [
         {
           "files": [

@@ -5,6 +5,7 @@
     {
       "driver": "nitrox",
       "description": "Cavium CNN55XX crypto driver",
+      "subsystem": "crypto",
       "sections": [
         {
           "files": [

@@ -5,6 +5,7 @@
     {
       "driver": "sxg",
       "description": "Alacritech IS-NIC products",
+      "subsystem": "net",
       "sections": [
         {
           "files": [

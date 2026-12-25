@@ -5,6 +5,7 @@
     {
       "driver": "amd-sof",
       "description": "AMD ACP 7.F Sound Open Firmware",
+      "subsystem": "audio",
       "sections": [
         {
           "files": [
@@ -120,6 +121,7 @@
     {
       "driver": "ccp",
       "description": "Platform Security Processor (PSP) device",
+      "subsystem": "crypto",
       "sections": [
         {
           "files": [

@@ -5,6 +5,7 @@
     {
       "driver": "mwifiex",
       "description": "Marvell Wi-Fi fullmac-type 802.11n/ac cards",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -91,6 +92,7 @@
     {
       "driver": "prestera",
       "description": "Marvell driver for Prestera family ASIC devices",
+      "subsystem": "net",
       "sections": [
         {
           "files": [
@@ -123,6 +125,7 @@
     {
       "driver": "rvu_cptpf",
       "description": "Marvell CPT driver",
+      "subsystem": "crypto",
       "sections": [
         {
           "files": [

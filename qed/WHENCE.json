@@ -5,6 +5,7 @@
     {
       "driver": "qed",
       "description": "QLogic 4xxxx Ethernet Driver Core Module.",
+      "subsystem": "net",
       "sections": [
         {
           "files": [

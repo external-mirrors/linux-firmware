@@ -5,6 +5,7 @@
     {
       "driver": "amd_pmf",
       "description": "AMD Platform Management Framework TA",
+      "subsystem": "platform",
       "sections": [
         {
           "files": [

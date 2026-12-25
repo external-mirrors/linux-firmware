@@ -5,6 +5,7 @@
     {
       "driver": "microcode_amd",
       "description": "AMD CPU Microcode Update Driver for Linux",
+      "subsystem": "ucode",
       "sections": [
         {
           "files": [

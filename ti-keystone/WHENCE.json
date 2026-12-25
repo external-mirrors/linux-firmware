@@ -5,6 +5,7 @@
     {
       "driver": "knav_qmss_queue",
       "description": "TI Keystone 2 QMSS driver",
+      "subsystem": "soc",
       "sections": [
         {
           "files": [

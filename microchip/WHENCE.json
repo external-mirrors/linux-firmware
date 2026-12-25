@@ -5,6 +5,7 @@
     {
       "driver": "mscc-phy",
       "description": "Microchip PHY drivers",
+      "subsystem": "net",
       "sections": [
         {
           "files": [

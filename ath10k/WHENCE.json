@@ -5,6 +5,7 @@
     {
       "driver": "ath10k",
       "description": "Qualcomm Atheros support for QCA988x family of chips",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [

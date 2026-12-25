@@ -5,6 +5,7 @@
     {
       "driver": "imx-sdma",
       "description": "support for i.MX SDMA driver",
+      "subsystem": "dma",
       "sections": [
         {
           "files": [

@@ -5,6 +5,7 @@
     {
       "driver": "mwl8k",
       "description": "Marvell Libertas softmac-type 802.11b/g/n cards",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [

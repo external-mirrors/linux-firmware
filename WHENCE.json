@@ -6,43 +6,50 @@
       "architectures": [
         "all"
       ],
-      "whence": "3com/WHENCE.json"
+      "whence": "3com/WHENCE.json",
+      "subsystem": "net"
     },
     "HP": {
       "architectures": [
         "all"
       ],
-      "whence": "HP/WHENCE.json"
+      "whence": "HP/WHENCE.json",
+      "subsystem": "hid"
     },
     "LENOVO": {
       "architectures": [
         "all"
       ],
-      "whence": "LENOVO/WHENCE.json"
+      "whence": "LENOVO/WHENCE.json",
+      "subsystem": "hid"
     },
     "Lontium": {
       "architectures": [
         "all"
       ],
-      "whence": "Lontium/WHENCE.json"
+      "whence": "Lontium/WHENCE.json",
+      "subsystem": "gpu"
     },
     "adaptec": {
       "architectures": [
         "all"
       ],
-      "whence": "adaptec/WHENCE.json"
+      "whence": "adaptec/WHENCE.json",
+      "subsystem": "net"
     },
     "advansys": {
       "architectures": [
         "all"
       ],
-      "whence": "advansys/WHENCE.json"
+      "whence": "advansys/WHENCE.json",
+      "subsystem": "storage"
     },
     "aeonsemi": {
       "architectures": [
         "all"
       ],
-      "whence": "aeonsemi/WHENCE.json"
+      "whence": "aeonsemi/WHENCE.json",
+      "subsystem": "net"
     },
     "aic": {
       "architectures": [
@@ -54,7 +61,8 @@
       "architectures": [
         "all"
       ],
-      "whence": "airoha/WHENCE.json"
+      "whence": "airoha/WHENCE.json",
+      "subsystem": "net"
     },
     "amd": {
       "architectures": [
@@ -66,7 +74,8 @@
       "architectures": [
         "all"
       ],
-      "whence": "amd-ucode/WHENCE.json"
+      "whence": "amd-ucode/WHENCE.json",
+      "subsystem": "ucode"
     },
     "amdgpu": {
       "architectures": [
@@ -78,13 +87,15 @@
       "architectures": [
         "all"
       ],
-      "whence": "amdnpu/WHENCE.json"
+      "whence": "amdnpu/WHENCE.json",
+      "subsystem": "accel"
     },
     "amdtee": {
       "architectures": [
         "all"
       ],
-      "whence": "amdtee/WHENCE.json"
+      "whence": "amdtee/WHENCE.json",
+      "subsystem": "platform"
     },
     "amlogic": {
       "architectures": [
@@ -96,13 +107,15 @@
       "architectures": [
         "all"
       ],
-      "whence": "amphion/WHENCE.json"
+      "whence": "amphion/WHENCE.json",
+      "subsystem": "media"
     },
     "ar3k": {
       "architectures": [
         "all"
       ],
-      "whence": "ar3k/WHENCE.json"
+      "whence": "ar3k/WHENCE.json",
+      "subsystem": "bluetooth"
     },
     "arm": {
       "architectures": [
@@ -114,67 +127,78 @@
       "architectures": [
         "all"
       ],
-      "whence": "ath10k/WHENCE.json"
+      "whence": "ath10k/WHENCE.json",
+      "subsystem": "wireless"
     },
     "ath11k": {
       "architectures": [
         "all"
       ],
-      "whence": "ath11k/WHENCE.json"
+      "whence": "ath11k/WHENCE.json",
+      "subsystem": "wireless"
     },
     "ath12k": {
       "architectures": [
         "all"
       ],
-      "whence": "ath12k/WHENCE.json"
+      "whence": "ath12k/WHENCE.json",
+      "subsystem": "wireless"
     },
     "ath6k": {
       "architectures": [
         "all"
       ],
-      "whence": "ath6k/WHENCE.json"
+      "whence": "ath6k/WHENCE.json",
+      "subsystem": "wireless"
     },
     "ath9k_htc": {
       "architectures": [
         "all"
       ],
-      "whence": "ath9k_htc/WHENCE.json"
+      "whence": "ath9k_htc/WHENCE.json",
+      "subsystem": "wireless"
     },
     "atmel": {
       "architectures": [
         "all"
       ],
-      "whence": "atmel/WHENCE.json"
+      "whence": "atmel/WHENCE.json",
+      "subsystem": "wireless"
     },
     "atusb": {
       "architectures": [
         "all"
       ],
-      "whence": "atusb/WHENCE.json"
+      "whence": "atusb/WHENCE.json",
+      "subsystem": "ieee802154"
     },
     "av7110": {
       "architectures": [
         "all"
       ],
-      "whence": "av7110/WHENCE.json"
+      "whence": "av7110/WHENCE.json",
+      "subsystem": "media"
     },
     "awinic": {
       "architectures": [
         "all"
       ],
-      "whence": "awinic/WHENCE.json"
+      "whence": "awinic/WHENCE.json",
+      "subsystem": "audio"
     },
     "bnx2": {
       "architectures": [
         "all"
       ],
-      "whence": "bnx2/WHENCE.json"
+      "whence": "bnx2/WHENCE.json",
+      "subsystem": "net"
     },
     "bnx2x": {
       "architectures": [
         "all"
       ],
-      "whence": "bnx2x/WHENCE.json"
+      "whence": "bnx2x/WHENCE.json",
+      "subsystem": "net"
     },
     "brcm": {
       "architectures": [
@@ -186,19 +210,22 @@
       "architectures": [
         "all"
       ],
-      "whence": "cadence/WHENCE.json"
+      "whence": "cadence/WHENCE.json",
+      "subsystem": "gpu"
     },
     "cavium": {
       "architectures": [
         "all"
       ],
-      "whence": "cavium/WHENCE.json"
+      "whence": "cavium/WHENCE.json",
+      "subsystem": "crypto"
     },
     "cirrus": {
       "architectures": [
         "all"
       ],
-      "whence": "cirrus/WHENCE.json"
+      "whence": "cirrus/WHENCE.json",
+      "subsystem": "audio"
     },
     "cis": {
       "architectures": [
@@ -210,103 +237,120 @@
       "architectures": [
         "all"
       ],
-      "whence": "cnm/WHENCE.json"
+      "whence": "cnm/WHENCE.json",
+      "subsystem": "media"
     },
     "cpia2": {
       "architectures": [
         "all"
       ],
-      "whence": "cpia2/WHENCE.json"
+      "whence": "cpia2/WHENCE.json",
+      "subsystem": "media"
     },
     "cxgb3": {
       "architectures": [
         "all"
       ],
-      "whence": "cxgb3/WHENCE.json"
+      "whence": "cxgb3/WHENCE.json",
+      "subsystem": "net"
     },
     "cxgb4": {
       "architectures": [
         "all"
       ],
-      "whence": "cxgb4/WHENCE.json"
+      "whence": "cxgb4/WHENCE.json",
+      "subsystem": "net"
     },
     "cypress": {
       "architectures": [
         "all"
       ],
-      "whence": "cypress/WHENCE.json"
+      "whence": "cypress/WHENCE.json",
+      "subsystem": "wireless"
     },
     "dabusb": {
       "architectures": [
         "all"
       ],
-      "whence": "dabusb/WHENCE.json"
+      "whence": "dabusb/WHENCE.json",
+      "subsystem": "media"
     },
     "dell": {
       "architectures": [
         "all"
       ],
-      "whence": "dell/WHENCE.json"
+      "whence": "dell/WHENCE.json",
+      "subsystem": "hid"
     },
     "dpaa2": {
       "architectures": [
         "all"
       ],
-      "whence": "dpaa2/WHENCE.json"
+      "whence": "dpaa2/WHENCE.json",
+      "subsystem": "soc"
     },
     "dsp56k": {
       "architectures": [
         "all"
       ],
-      "whence": "dsp56k/WHENCE.json"
+      "whence": "dsp56k/WHENCE.json",
+      "subsystem": "misc"
     },
     "e100": {
       "architectures": [
         "all"
       ],
-      "whence": "e100/WHENCE.json"
+      "whence": "e100/WHENCE.json",
+      "subsystem": "net"
     },
     "edgeport": {
       "architectures": [
         "all"
       ],
-      "whence": "edgeport/WHENCE.json"
+      "whence": "edgeport/WHENCE.json",
+      "subsystem": "serial"
     },
     "emi26": {
       "architectures": [
         "all"
       ],
-      "whence": "emi26/WHENCE.json"
+      "whence": "emi26/WHENCE.json",
+      "subsystem": "usb"
     },
     "ene-ub6250": {
       "architectures": [
         "all"
       ],
-      "whence": "ene-ub6250/WHENCE.json"
+      "whence": "ene-ub6250/WHENCE.json",
+      "subsystem": "storage"
     },
     "go7007": {
       "architectures": [
         "all"
       ],
-      "whence": "go7007/WHENCE.json"
+      "whence": "go7007/WHENCE.json",
+      "subsystem": "media"
     },
     "i915": {
       "architectures": [
         "all"
       ],
-      "whence": "i915/WHENCE.json"
+      "whence": "i915/WHENCE.json",
+      "subsystem": "gpu"
     },
     "imx": {
       "architectures": [
         "all"
       ],
-      "whence": "imx/WHENCE.json"
+      "whence": "imx/WHENCE.json",
+      "subsystem": "dma"
     },
     "inside-secure": {
       "architectures": [
         "all"
       ],
-      "whence": "inside-secure/WHENCE.json"
+      "whence": "inside-secure/WHENCE.json",
+      "subsystem": "crypto"
     },
     "intel": {
       "architectures": [
@@ -318,49 +362,57 @@
       "architectures": [
         "all"
       ],
-      "whence": "isci/WHENCE.json"
+      "whence": "isci/WHENCE.json",
+      "subsystem": "storage"
     },
     "ixp4xx": {
       "architectures": [
         "all"
       ],
-      "whence": "ixp4xx/WHENCE.json"
+      "whence": "ixp4xx/WHENCE.json",
+      "subsystem": "soc"
     },
     "kaweth": {
       "architectures": [
         "all"
       ],
-      "whence": "kaweth/WHENCE.json"
+      "whence": "kaweth/WHENCE.json",
+      "subsystem": "net"
     },
     "keyspan": {
       "architectures": [
         "all"
       ],
-      "whence": "keyspan/WHENCE.json"
+      "whence": "keyspan/WHENCE.json",
+      "subsystem": "serial"
     },
     "keyspan_pda": {
       "architectures": [
         "all"
       ],
-      "whence": "keyspan_pda/WHENCE.json"
+      "whence": "keyspan_pda/WHENCE.json",
+      "subsystem": "serial"
     },
     "libertas": {
       "architectures": [
         "all"
       ],
-      "whence": "libertas/WHENCE.json"
+      "whence": "libertas/WHENCE.json",
+      "subsystem": "wireless"
     },
     "liquidio": {
       "architectures": [
         "all"
       ],
-      "whence": "liquidio/WHENCE.json"
+      "whence": "liquidio/WHENCE.json",
+      "subsystem": "net"
     },
     "matrox": {
       "architectures": [
         "all"
       ],
-      "whence": "matrox/WHENCE.json"
+      "whence": "matrox/WHENCE.json",
+      "subsystem": "gpu"
     },
     "mediatek": {
       "architectures": [
@@ -372,31 +424,36 @@
       "architectures": [
         "all"
       ],
-      "whence": "mellanox/WHENCE.json"
+      "whence": "mellanox/WHENCE.json",
+      "subsystem": "net"
     },
     "meson": {
       "architectures": [
         "all"
       ],
-      "whence": "meson/WHENCE.json"
+      "whence": "meson/WHENCE.json",
+      "subsystem": "media"
     },
     "microchip": {
       "architectures": [
         "all"
       ],
-      "whence": "microchip/WHENCE.json"
+      "whence": "microchip/WHENCE.json",
+      "subsystem": "net"
     },
     "morsemicro": {
       "architectures": [
         "all"
       ],
-      "whence": "morsemicro/WHENCE.json"
+      "whence": "morsemicro/WHENCE.json",
+      "subsystem": "wireless"
     },
     "moxa": {
       "architectures": [
         "all"
       ],
-      "whence": "moxa/WHENCE.json"
+      "whence": "moxa/WHENCE.json",
+      "subsystem": "serial"
     },
     "mrvl": {
       "architectures": [
@@ -408,19 +465,22 @@
       "architectures": [
         "all"
       ],
-      "whence": "mwl8k/WHENCE.json"
+      "whence": "mwl8k/WHENCE.json",
+      "subsystem": "wireless"
     },
     "mwlwifi": {
       "architectures": [
         "all"
       ],
-      "whence": "mwlwifi/WHENCE.json"
+      "whence": "mwlwifi/WHENCE.json",
+      "subsystem": "wireless"
     },
     "netronome": {
       "architectures": [
         "all"
       ],
-      "whence": "netronome/WHENCE.json"
+      "whence": "netronome/WHENCE.json",
+      "subsystem": "net"
     },
     "nvidia": {
       "architectures": [
@@ -438,19 +498,22 @@
       "architectures": [
         "all"
       ],
-      "whence": "ositech/WHENCE.json"
+      "whence": "ositech/WHENCE.json",
+      "subsystem": "net"
     },
     "powervr": {
       "architectures": [
         "all"
       ],
-      "whence": "powervr/WHENCE.json"
+      "whence": "powervr/WHENCE.json",
+      "subsystem": "gpu"
     },
     "qca": {
       "architectures": [
         "all"
       ],
-      "whence": "qca/WHENCE.json"
+      "whence": "qca/WHENCE.json",
+      "subsystem": "bluetooth"
     },
     "qcom": {
       "architectures": [
@@ -462,7 +525,8 @@
       "architectures": [
         "all"
       ],
-      "whence": "qed/WHENCE.json"
+      "whence": "qed/WHENCE.json",
+      "subsystem": "net"
     },
     "qlogic": {
       "architectures": [
@@ -474,19 +538,22 @@
       "architectures": [
         "all"
       ],
-      "whence": "r128/WHENCE.json"
+      "whence": "r128/WHENCE.json",
+      "subsystem": "gpu"
     },
     "radeon": {
       "architectures": [
         "all"
       ],
-      "whence": "radeon/WHENCE.json"
+      "whence": "radeon/WHENCE.json",
+      "subsystem": "gpu"
     },
     "realtek": {
       "architectures": [
         "all"
       ],
-      "whence": "realtek/WHENCE.json"
+      "whence": "realtek/WHENCE.json",
+      "subsystem": "audio"
     },
     "rockchip": {
       "architectures": [
@@ -498,19 +565,22 @@
       "architectures": [
         "all"
       ],
-      "whence": "rsi/WHENCE.json"
+      "whence": "rsi/WHENCE.json",
+      "subsystem": "wireless"
     },
     "rtl_bt": {
       "architectures": [
         "all"
       ],
-      "whence": "rtl_bt/WHENCE.json"
+      "whence": "rtl_bt/WHENCE.json",
+      "subsystem": "bluetooth"
     },
     "rtl_nic": {
       "architectures": [
         "all"
       ],
-      "whence": "rtl_nic/WHENCE.json"
+      "whence": "rtl_nic/WHENCE.json",
+      "subsystem": "net"
     },
     "rtlwifi": {
       "architectures": [
@@ -522,43 +592,50 @@
       "architectures": [
         "all"
       ],
-      "whence": "rtw88/WHENCE.json"
+      "whence": "rtw88/WHENCE.json",
+      "subsystem": "wireless"
     },
     "rtw89": {
       "architectures": [
         "all"
       ],
-      "whence": "rtw89/WHENCE.json"
+      "whence": "rtw89/WHENCE.json",
+      "subsystem": "wireless"
     },
     "sb16": {
       "architectures": [
         "all"
       ],
-      "whence": "sb16/WHENCE.json"
+      "whence": "sb16/WHENCE.json",
+      "subsystem": "audio"
     },
     "sdca": {
       "architectures": [
         "all"
       ],
-      "whence": "sdca/WHENCE.json"
+      "whence": "sdca/WHENCE.json",
+      "subsystem": "audio"
     },
     "slicoss": {
       "architectures": [
         "all"
       ],
-      "whence": "slicoss/WHENCE.json"
+      "whence": "slicoss/WHENCE.json",
+      "subsystem": "net"
     },
     "sxg": {
       "architectures": [
         "all"
       ],
-      "whence": "sxg/WHENCE.json"
+      "whence": "sxg/WHENCE.json",
+      "subsystem": "net"
     },
     "tehuti": {
       "architectures": [
         "all"
       ],
-      "whence": "tehuti/WHENCE.json"
+      "whence": "tehuti/WHENCE.json",
+      "subsystem": "net"
     },
     "ti": {
       "architectures": [
@@ -576,49 +653,57 @@
       "architectures": [
         "all"
       ],
-      "whence": "ti-keystone/WHENCE.json"
+      "whence": "ti-keystone/WHENCE.json",
+      "subsystem": "soc"
     },
     "tigon": {
       "architectures": [
         "all"
       ],
-      "whence": "tigon/WHENCE.json"
+      "whence": "tigon/WHENCE.json",
+      "subsystem": "net"
     },
     "ueagle-atm": {
       "architectures": [
         "all"
       ],
-      "whence": "ueagle-atm/WHENCE.json"
+      "whence": "ueagle-atm/WHENCE.json",
+      "subsystem": "net"
     },
     "vxge": {
       "architectures": [
         "all"
       ],
-      "whence": "vxge/WHENCE.json"
+      "whence": "vxge/WHENCE.json",
+      "subsystem": "net"
     },
     "wfx": {
       "architectures": [
         "all"
       ],
-      "whence": "wfx/WHENCE.json"
+      "whence": "wfx/WHENCE.json",
+      "subsystem": "wireless"
     },
     "xe": {
       "architectures": [
         "all"
       ],
-      "whence": "xe/WHENCE.json"
+      "whence": "xe/WHENCE.json",
+      "subsystem": "gpu"
     },
     "yamaha": {
       "architectures": [
         "all"
       ],
-      "whence": "yamaha/WHENCE.json"
+      "whence": "yamaha/WHENCE.json",
+      "subsystem": "audio"
     }
   },
   "entries": [
     {
       "driver": "ti_usb_3410_5052",
       "description": "USB TI 3410/5052 serial device",
+      "subsystem": "serial",
       "sections": [
         {
           "files": [
@@ -648,6 +733,7 @@
     {
       "driver": "ti_usb_3410_5052",
       "description": "Multi-Tech USB cell modems",
+      "subsystem": "serial",
       "sections": [
         {
           "files": [
@@ -684,6 +770,7 @@
     {
       "driver": "whiteheat",
       "description": "USB ConnectTech WhiteHEAT serial device",
+      "subsystem": "serial",
       "sections": [
         {
           "files": [
@@ -712,6 +799,7 @@
     {
       "driver": "qla2xxx",
       "description": "QLogic QLA2XXX Fibre Channel",
+      "subsystem": "storage",
       "sections": [
         {
           "files": [
@@ -779,6 +867,7 @@
     {
       "driver": "orinoco",
       "description": "Agere/Prism/Symbol Orinoco support",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -810,6 +899,7 @@
     {
       "driver": "ar9170",
       "description": "Atheros 802.11n \"otus\" USB",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -839,6 +929,7 @@
     {
       "driver": "cx231xx",
       "description": "Conexant Cx23100/101/102 USB broadcast A/V decoder",
+      "subsystem": "media",
       "sections": [
         {
           "files": [
@@ -862,6 +953,7 @@
     {
       "driver": "cx23418",
       "description": "Conexant PCI Broadcast A/V with MPEG encoder",
+      "subsystem": "media",
       "sections": [
         {
           "files": [
@@ -897,6 +989,7 @@
     {
       "driver": "cx23885",
       "description": "Conexant PCI Express Broadcast A/V decoder",
+      "subsystem": "media",
       "sections": [
         {
           "files": [
@@ -920,6 +1013,7 @@
     {
       "driver": "cx23840",
       "description": "Conexant sideport Broadcast A/V decoder",
+      "subsystem": "media",
       "sections": [
         {
           "files": [
@@ -943,6 +1037,7 @@
     {
       "driver": "netxen_nic",
       "description": "NetXen Multi port (1/10) Gigabit Ethernet NIC",
+      "subsystem": "net",
       "sections": [
         {
           "files": [
@@ -968,6 +1063,7 @@
     {
       "driver": "rt61pci",
       "description": "Ralink RT2561, RT2561S, RT2661 wireless MACs",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -1004,6 +1100,7 @@
     {
       "driver": "rt73usb",
       "description": "Ralink RT2571W, RT2671 wireless MACs",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -1028,6 +1125,7 @@
     {
       "driver": "rt2800pci",
       "description": "Ralink RT2860, RT2890, RT3090, RT3290, RT5390 wireless MACs",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -1060,6 +1158,7 @@
     {
       "driver": "rt2860sta",
       "description": "Ralink RT3090 wireless MACs",
+      "subsystem": "wireless",
       "sections": [
         {
           "links": [
@@ -1081,6 +1180,7 @@
     {
       "driver": "rt2800usb",
       "description": "Ralink RT2870, RT3070, RT3071, RT3072, RT5370 wireless MACs",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -1106,6 +1206,7 @@
     {
       "driver": "rt2870sta",
       "description": "Ralink RT2870, RT3070, RT3071 wireless MACs",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -1136,6 +1237,7 @@
     {
       "driver": "usbdux/usbduxfast/usbduxsigma",
       "description": "usbdux data acquisition cards",
+      "subsystem": "comedi",
       "sections": [
         {
           "files": [
@@ -1175,6 +1277,7 @@
     {
       "driver": "xc4000",
       "description": "Xceive 4000 Tuner driver",
+      "subsystem": "media",
       "sections": [
         {
           "files": [
@@ -1199,6 +1302,7 @@
     {
       "driver": "xc5000",
       "description": "Xceive 5000 Tuner driver",
+      "subsystem": "media",
       "sections": [
         {
           "files": [
@@ -1231,6 +1335,7 @@
     {
       "driver": "dib0700",
       "description": "DiBcom dib0700 USB DVB bridge driver",
+      "subsystem": "media",
       "sections": [
         {
           "files": [
@@ -1255,6 +1360,7 @@
     {
       "driver": "ath3k",
       "description": "DFU Driver for Atheros bluetooth chipset AR3011",
+      "subsystem": "bluetooth",
       "sections": [
         {
           "files": [
@@ -1279,6 +1385,7 @@
     },
     {
       "driver": "s2255drv",
+      "subsystem": "media",
       "sections": [
         {
           "files": [
@@ -1303,6 +1410,7 @@
     {
       "driver": "tlg2300",
       "description": "Telgent 2300 V4L/DVB driver.",
+      "subsystem": "media",
       "sections": [
         {
           "files": [
@@ -1326,6 +1434,7 @@
     {
       "driver": "rtl8192ee",
       "description": "Realtek 802.11n WLAN driver for RTL8192EE",
+      "subsystem": "wireless",
       "sections": [
         {
           "links": [
@@ -1348,6 +1457,7 @@
     {
       "driver": "vt6656",
       "description": "VIA VT6656 USB wireless driver",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -1371,6 +1481,7 @@
     {
       "driver": "myri10ge",
       "description": "Myri10GE 10GbE NIC driver",
+      "subsystem": "net",
       "sections": [
         {
           "files": [
@@ -1437,6 +1548,7 @@
     {
       "driver": "drxk",
       "description": "Micronas DRX-K demodulator driver",
+      "subsystem": "media",
       "sections": [
         {
           "files": [
@@ -1460,6 +1572,7 @@
     {
       "driver": "ar5523",
       "description": "Atheros AR5523 based USB Wifi dongles",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -1483,6 +1596,7 @@
     {
       "driver": "s5p-mfc",
       "description": "Samsung MFC video encoder/decoder driver",
+      "subsystem": "media",
       "sections": [
         {
           "files": [
@@ -1536,6 +1650,7 @@
     {
       "driver": "carl9170",
       "description": "Atheros AR9170 802.11 draft-n USB driver",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -1564,6 +1679,7 @@
     {
       "driver": "snd-hda-codec-ca0132",
       "description": "Creative Sound Core3D codec",
+      "subsystem": "audio",
       "sections": [
         {
           "files": [
@@ -1594,6 +1710,7 @@
     {
       "driver": "rp2",
       "description": "Comtrol RocketPort 2 serial driver",
+      "subsystem": "serial",
       "sections": [
         {
           "files": [
@@ -1617,6 +1734,7 @@
     {
       "driver": "cw1200",
       "description": "ST-E CW1100/CW1200 WLAN driver",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -1658,6 +1776,7 @@
     {
       "driver": "BFA/BNA",
       "description": "QLogic BR-series Adapter FC/FCOE drivers",
+      "subsystem": "storage",
       "sections": [
         {
           "files": [
@@ -1693,6 +1812,7 @@
     {
       "driver": "xhci-rcar",
       "description": "Renesas R-Car Gen2/3 USB 3.0 host controller driver",
+      "subsystem": "usb",
       "sections": [
         {
           "files": [
@@ -1728,6 +1848,7 @@
     {
       "driver": "as102",
       "description": "Abilis Systems Single DVB-T Receiver",
+      "subsystem": "media",
       "sections": [
         {
           "files": [
@@ -1757,6 +1878,7 @@
     {
       "driver": "it9135",
       "description": "ITEtech IT913x DVB-T USB driver",
+      "subsystem": "media",
       "sections": [
         {
           "files": [
@@ -1786,6 +1908,7 @@
     {
       "driver": "smsmdtv",
       "description": "Siano MDTV Core module",
+      "subsystem": "media",
       "sections": [
         {
           "files": [
@@ -1881,6 +2004,7 @@
     {
       "driver": "hfi1",
       "description": "Intel OPA Gen 1 adapter",
+      "subsystem": "infiniband",
       "sections": [
         {
           "files": [
@@ -1926,6 +2050,7 @@
     {
       "driver": "wil6210",
       "description": "Qualcomm Atheros support for 11ad family of chips",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -1956,6 +2081,7 @@
     {
       "driver": "cs42l43",
       "description": "CS42L43 ALSA audio driver",
+      "subsystem": "audio",
       "sections": [
         {
           "files": [
@@ -1980,6 +2106,7 @@
     {
       "driver": "Mont-TSSE",
       "description": "Mont-TSSE(TM) Crypto Algorithm Accelerator Driver",
+      "subsystem": "crypto",
       "sections": [
         {
           "files": [
@@ -2004,6 +2131,7 @@
     {
       "driver": "bmi260",
       "description": "Bosch BMI260 IMU configuration data",
+      "subsystem": "iio",
       "sections": [
         {
           "files": [
@@ -2028,6 +2156,7 @@
     {
       "driver": "pcie-rcar-gen4",
       "description": "Renesas R-Car Gen4 PCIe controller",
+      "subsystem": "pci",
       "sections": [
         {
           "files": [

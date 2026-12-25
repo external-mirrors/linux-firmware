@@ -4,6 +4,7 @@
   "entries": [
     {
       "driver": "DFU Driver for Atheros bluetooth chipset AR3012",
+      "subsystem": "bluetooth",
       "sections": [
         {
           "files": [
@@ -71,6 +72,7 @@
     },
     {
       "driver": "DFU Driver for Atheros bluetooth chipset AR3012",
+      "subsystem": "bluetooth",
       "sections": [
         {
           "files": [
@@ -93,6 +95,7 @@
     },
     {
       "driver": "Atheros AR300x UART HCI Bluetooth Chip driver",
+      "subsystem": "bluetooth",
       "sections": [
         {
           "files": [
@@ -143,6 +146,7 @@
     {
       "driver": "ath6kl",
       "description": "Atheros support for AR3001 WiFi-Bluetooth combo module",
+      "subsystem": "bluetooth",
       "sections": [
         {
           "files": [

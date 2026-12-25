@@ -5,6 +5,7 @@
     {
       "driver": "snd-sb16-csp",
       "description": "Sound Blaster 16/AWE CSP support",
+      "subsystem": "audio",
       "sections": [
         {
           "files": [

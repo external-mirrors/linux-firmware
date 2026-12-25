@@ -5,6 +5,7 @@
     {
       "driver": "nxp-sr1xx",
       "description": "NXP Ultra Wide Band driver",
+      "subsystem": "misc",
       "sections": [
         {
           "files": [
@@ -27,6 +28,7 @@
     {
       "driver": "nxpwifi",
       "description": "NXP wireless LAN driver.",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -53,6 +55,7 @@
     {
       "driver": "btnxpuart",
       "description": "NXP BT UART driver",
+      "subsystem": "bluetooth",
       "sections": [
         {
           "files": [

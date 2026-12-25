@@ -5,6 +5,7 @@
     {
       "driver": "inside-secure",
       "description": "Inside Secure EIP197 crypto driver",
+      "subsystem": "crypto",
       "sections": [
         {
           "files": [

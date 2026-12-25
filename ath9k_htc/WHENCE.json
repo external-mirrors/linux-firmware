@@ -5,6 +5,7 @@
     {
       "driver": "ath9k_htc",
       "description": "Atheros HTC devices (USB)",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [

@@ -5,6 +5,7 @@
     {
       "driver": "rk3399-dptx",
       "description": "ROCKCHIP rk3399 dptx firmware",
+      "subsystem": "gpu",
       "sections": [
         {
           "files": [
@@ -26,6 +27,7 @@
     {
       "driver": "phy-rockchip-snps-pcie3",
       "description": "ROCKCHIP PCIe3 PHY firmware",
+      "subsystem": "phy",
       "sections": [
         {
           "files": [

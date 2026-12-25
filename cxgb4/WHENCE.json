@@ -5,6 +5,7 @@
     {
       "driver": "cxgb4",
       "description": "Chelsio Terminator 4/5/6 1/10/25/40/100G Ethernet adapter",
+      "subsystem": "net",
       "sections": [
         {
           "files": [

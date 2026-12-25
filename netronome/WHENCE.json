@@ -5,6 +5,7 @@
     {
       "driver": "nfp",
       "description": "Netronome Flow Processor",
+      "subsystem": "net",
       "sections": [
         {
           "files": [

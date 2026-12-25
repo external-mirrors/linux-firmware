@@ -5,6 +5,7 @@
     {
       "driver": "btusb",
       "description": "Bluetooth USB driver",
+      "subsystem": "bluetooth",
       "sections": [
         {
           "files": [

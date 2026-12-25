@@ -5,6 +5,7 @@
     {
       "driver": "bnx2x",
       "description": "Broadcom Everest",
+      "subsystem": "net",
       "sections": [
         {
           "files": [

@@ -5,6 +5,7 @@
     {
       "driver": "meson-vdec",
       "description": "Amlogic video decoder",
+      "subsystem": "media",
       "sections": [
         {
           "files": [

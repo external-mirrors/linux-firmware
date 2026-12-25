@@ -5,6 +5,7 @@
     {
       "driver": "rt1320",
       "description": "Realtek rt1320 ASoC audio driver.",
+      "subsystem": "audio",
       "sections": [
         {
           "files": [

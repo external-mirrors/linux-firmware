@@ -5,6 +5,7 @@
     {
       "driver": "mga",
       "description": "Matrox G200/G400/G550",
+      "subsystem": "gpu",
       "sections": [
         {
           "files": [

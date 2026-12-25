@@ -5,6 +5,7 @@
     {
       "driver": "advansys",
       "description": "AdvanSys SCSI",
+      "subsystem": "storage",
       "sections": [
         {
           "files": [

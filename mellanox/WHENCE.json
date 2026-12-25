@@ -5,6 +5,7 @@
     {
       "driver": "mlxsw_spectrum",
       "description": "Mellanox Spectrum switch",
+      "subsystem": "net",
       "sections": [
         {
           "files": [

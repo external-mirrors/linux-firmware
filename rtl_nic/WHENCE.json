@@ -5,6 +5,7 @@
     {
       "driver": "r8169",
       "description": "RealTek 8169/8168/8101 ethernet driver.",
+      "subsystem": "net",
       "sections": [
         {
           "files": [
@@ -157,6 +158,7 @@
     {
       "driver": "r8152",
       "description": "Realtek RTL8152/RTL8153 Based USB Ethernet Adapters",
+      "subsystem": "net",
       "sections": [
         {
           "files": [

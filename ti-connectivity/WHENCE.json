@@ -5,6 +5,7 @@
     {
       "driver": "wl1251",
       "description": "Texas Instruments 802.11 WLAN driver for WiLink4 chips",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -30,6 +31,7 @@
     {
       "driver": "wl12xx",
       "description": "Texas Instruments 802.11 WLAN driver for WiLink6/7 chips",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -148,6 +150,7 @@
     {
       "driver": "wl18xx",
       "description": "Texas Instruments 802.11 WLAN driver for WiLink8 chips",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -182,6 +185,7 @@
     {
       "driver": "cc33xx",
       "description": "Texas Instruments 802.11 WLAN driver for CC33xx chips",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
@@ -212,6 +216,7 @@
     {
       "driver": "TI_ST",
       "description": "Texas Instruments bluetooth driver",
+      "subsystem": "bluetooth",
       "sections": [
         {
           "files": [

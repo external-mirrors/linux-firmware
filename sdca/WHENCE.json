@@ -5,6 +5,7 @@
     {
       "driver": "cs42l45",
       "description": "CS42L45 SDCA audio driver family (includes cs42l49)",
+      "subsystem": "audio",
       "sections": [
         {
           "files": [

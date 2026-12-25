@@ -5,6 +5,7 @@
     {
       "driver": "snd-wavefront",
       "description": "ISA WaveFront sound card",
+      "subsystem": "audio",
       "sections": [
         {
           "files": [

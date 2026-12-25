@@ -5,6 +5,7 @@
     {
       "driver": "cdns-mhdp",
       "description": "Cadence MHDP8546 DP bridge",
+      "subsystem": "gpu",
       "sections": [
         {
           "files": [

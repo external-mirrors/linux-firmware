@@ -5,6 +5,7 @@
     {
       "driver": "mm81x",
       "description": "Morse Micro mm81x Wi-Fi HaLow driver.",
+      "subsystem": "wireless",
       "sections": [
         {
           "files": [
