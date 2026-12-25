@@ -1,0 +1,31 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "nitrox",
+      "description": "Cavium CNN55XX crypto driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "cavium/cnn55xx_ae.fw",
+              "version": "v01"
+            },
+            {
+              "path": "cavium/cnn55xx_se.fw",
+              "version": "v10"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.cavium for details",
+            "files": [
+              "LICENCE.cavium"
+            ],
+            "spdx": "LicenseRef-LICENCE.cavium"
+          }
+        }
+      ]
+    }
+  ]
+}

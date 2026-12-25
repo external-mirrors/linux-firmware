@@ -1,0 +1,149 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "mlxsw_spectrum",
+      "description": "Mellanox Spectrum switch",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mellanox/mlxsw_spectrum-13.2008.1310.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum2-29.2008.1310.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum3-30.2008.1310.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum-13.2008.2406.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum2-29.2008.2406.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum3-30.2008.2406.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum-13.2010.1006.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum2-29.2010.1006.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum3-30.2010.1006.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum-13.2010.1232.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum2-29.2010.1232.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum3-30.2010.1232.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum-13.2010.1406.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum2-29.2010.1406.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum3-30.2010.1406.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum-13.2010.1502.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum2-29.2010.1502.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum3-30.2010.1502.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum-13.2010.3020.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum2-29.2010.3020.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum3-30.2010.3020.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum-13.2010.3146.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum2-29.2010.3146.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum3-30.2010.3146.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum-13.2012.1012.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum2-29.2012.1012.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum3-30.2012.1012.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum4-34.2012.1012.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum-13.2014.4012.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum2-29.2014.4012.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum3-30.2014.4012.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum4-34.2014.4012.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum-13.2016.3900.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum2-29.2016.3900.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum3-30.2016.3900.mfa2"
+            },
+            {
+              "path": "mellanox/mlxsw_spectrum4-34.2016.3900.mfa2"
+            },
+            {
+              "path": "mellanox/lc_ini_bundle_2010_1006.bin"
+            }
+          ],
+          "links": [
+            {
+              "path": "mellanox/lc_ini_bundle_2010_1502.bin",
+              "target": "lc_ini_bundle_2010_1006.bin"
+            },
+            {
+              "path": "mellanox/lc_ini_bundle_2010_3020.bin",
+              "target": "lc_ini_bundle_2010_1006.bin"
+            },
+            {
+              "path": "mellanox/lc_ini_bundle_2010_3146.bin",
+              "target": "lc_ini_bundle_2010_1006.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.mellanox for details.",
+            "files": [
+              "LICENSE.mellanox"
+            ],
+            "spdx": "LicenseRef-LICENSE.mellanox"
+          },
+          "notes": "Copyright (c) 2017-2020 Mellanox Technologies, Ltd. All rights reserved.\n\nSPDX-License-Identifier: GPL-2.0-only OR BSD-3-Clause"
+        }
+      ]
+    }
+  ]
+}

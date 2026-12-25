@@ -1,0 +1,68 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "meson-vdec",
+      "description": "Amlogic video decoder",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "meson/vdec/g12a_h264.bin"
+            },
+            {
+              "path": "meson/vdec/g12a_hevc_mmu.bin"
+            },
+            {
+              "path": "meson/vdec/g12a_vp9.bin"
+            },
+            {
+              "path": "meson/vdec/gxbb_h264.bin"
+            },
+            {
+              "path": "meson/vdec/gxl_h263.bin"
+            },
+            {
+              "path": "meson/vdec/gxl_h264.bin"
+            },
+            {
+              "path": "meson/vdec/gxl_hevc.bin"
+            },
+            {
+              "path": "meson/vdec/gxl_hevc_mmu.bin"
+            },
+            {
+              "path": "meson/vdec/gxl_mjpeg.bin"
+            },
+            {
+              "path": "meson/vdec/gxl_mpeg12.bin"
+            },
+            {
+              "path": "meson/vdec/gxl_mpeg4_5.bin"
+            },
+            {
+              "path": "meson/vdec/gxl_vp9.bin"
+            },
+            {
+              "path": "meson/vdec/gxm_h264.bin"
+            },
+            {
+              "path": "meson/vdec/sm1_hevc_mmu.bin"
+            },
+            {
+              "path": "meson/vdec/sm1_vp9_mmu.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.amlogic-vdec for details.",
+            "files": [
+              "LICENSE.amlogic-vdec"
+            ],
+            "spdx": "LicenseRef-LICENSE.amlogic-vdec"
+          }
+        }
+      ]
+    }
+  ]
+}

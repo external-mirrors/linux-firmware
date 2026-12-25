@@ -1,0 +1,50 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "mwl8k",
+      "description": "Marvell Libertas softmac-type 802.11b/g/n cards",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mwl8k/fmimage_8687.fw"
+            },
+            {
+              "path": "mwl8k/helper_8687.fw"
+            },
+            {
+              "path": "mwl8k/fmimage_8366.fw"
+            },
+            {
+              "path": "mwl8k/fmimage_8366_ap-1.fw"
+            },
+            {
+              "path": "mwl8k/fmimage_8366_ap-2.fw"
+            },
+            {
+              "path": "mwl8k/fmimage_8366_ap-3.fw",
+              "version": "5.2.8.16"
+            },
+            {
+              "path": "mwl8k/helper_8366.fw"
+            },
+            {
+              "path": "mwl8k/fmimage_8764_ap-1.fw",
+              "version": "7.4.0.9"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.Marvell for details.",
+            "files": [
+              "LICENCE.Marvell"
+            ],
+            "spdx": "LicenseRef-LICENCE.Marvell"
+          },
+          "notes": "8687 images downloaded from Marvell's \"Extranet\" with permission.\n8366 images contributed directly by Marvell."
+        }
+      ]
+    }
+  ]
+}

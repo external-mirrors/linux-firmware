@@ -1,0 +1,36 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "ixp4xx-npe",
+      "description": "Intel IXP4xx XScale Network Processing Engine (NPE) Firmware",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "ixp4xx/NPE-A"
+            },
+            {
+              "path": "ixp4xx/NPE-A-HSS"
+            },
+            {
+              "path": "ixp4xx/NPE-B"
+            },
+            {
+              "path": "ixp4xx/NPE-C",
+              "version": "date = February 26, 2007"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.ixp4xx for details",
+            "files": [
+              "LICENSE.ixp4xx"
+            ],
+            "spdx": "LicenseRef-LICENSE.ixp4xx"
+          }
+        }
+      ]
+    }
+  ]
+}

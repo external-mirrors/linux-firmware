@@ -1,0 +1,58 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "aml-vdec-drv",
+      "description": "Amlogic stateless video decoder",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "amlogic/s4/video_ucode.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.amlogic-vdec for details.",
+            "files": [
+              "LICENSE.amlogic-vdec"
+            ],
+            "spdx": "LicenseRef-LICENSE.amlogic-vdec"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "amlogic",
+      "description": "Amlogic SoC Firmware",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "amlogic/aml_w155s2_bt_uart.bin",
+              "version": "6b.10",
+              "info": "0x6789"
+            },
+            {
+              "path": "amlogic/aml_w265s1_bt_uart.bin",
+              "version": "43.13",
+              "info": "0xc1c2"
+            },
+            {
+              "path": "amlogic/aml_w265s2_bt_uart.bin",
+              "version": "51.06",
+              "info": "0xe863"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.amlogic for details",
+            "files": [
+              "LICENSE.amlogic"
+            ],
+            "spdx": "LicenseRef-LICENSE.amlogic"
+          }
+        }
+      ]
+    }
+  ]
+}

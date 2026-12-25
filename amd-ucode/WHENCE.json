@@ -1,0 +1,56 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "microcode_amd",
+      "description": "AMD CPU Microcode Update Driver for Linux",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "amd-ucode/microcode_amd.bin",
+              "raw": true,
+              "version": "2013-07-10"
+            },
+            {
+              "path": "amd-ucode/microcode_amd_fam15h.bin",
+              "raw": true,
+              "version": "2018-05-24"
+            },
+            {
+              "path": "amd-ucode/microcode_amd_fam16h.bin",
+              "raw": true,
+              "version": "2014-10-28"
+            },
+            {
+              "path": "amd-ucode/microcode_amd_fam17h.bin",
+              "raw": true,
+              "version": "2024-11-21"
+            },
+            {
+              "path": "amd-ucode/microcode_amd_fam19h.bin",
+              "raw": true,
+              "version": "2025-10-27"
+            },
+            {
+              "path": "amd-ucode/microcode_amd_fam1ah.bin",
+              "raw": true,
+              "version": "2026-04-16"
+            },
+            {
+              "path": "amd-ucode/README"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.amd-ucode for details",
+            "files": [
+              "LICENSE.amd-ucode"
+            ],
+            "spdx": "LicenseRef-LICENSE.amd-ucode"
+          }
+        }
+      ]
+    }
+  ]
+}

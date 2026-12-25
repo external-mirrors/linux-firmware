@@ -1,0 +1,78 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "ish",
+      "description": "Intel Integrated Sensor Hub",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "LENOVO/ish/ish_lnlm_lenovo_X9-14_2025_5.8.36.09092.bin",
+              "version": "5.8.36.09092",
+              "info": "product_family - \"ThinkPad X9-14 Gen 1\""
+            },
+            {
+              "path": "LENOVO/ish/ish_lnlm_lenovo_x9-15_2025_5.8.0.7720.bin",
+              "version": "5.8.0.7720",
+              "info": "product_family - \"ThinkPad X9-15 Gen 1\""
+            },
+            {
+              "path": "LENOVO/ish/ish_ptl_lenovo_X1_2026_5.8.1.7782.bin",
+              "version": "5.8.1.7782",
+              "info": "product_family - \"ThinkPad X1 2-in-1 Gen 11\"\nproduct_family - \"ThinkPad X1 Carbon Gen 14\""
+            },
+            {
+              "path": "LENOVO/ish/ish_lnlm_lenovo_X1_2025_5.8.4.7720.bin",
+              "version": "5.8.4.7720",
+              "info": "product_family - \"ThinkPad X1 2-in-1 Gen 10\"\nproduct_family - \"ThinkPad X1 Carbon Gen 13\""
+            },
+            {
+              "path": "LENOVO/ish/ish_ptl_t14s-2-in-1_gen2_5.8.1.7782.bin",
+              "version": "5.8.1.7782",
+              "info": "product_family - \"ThinkPad T14s 2-in-1 Gen 2\""
+            }
+          ],
+          "links": [
+            {
+              "path": "intel/ish/ish_lnlm_53c4ffad_a672a235.bin",
+              "target": "../../LENOVO/ish/ish_lnlm_lenovo_X9-14_2025_5.8.36.09092.bin"
+            },
+            {
+              "path": "intel/ish/ish_lnlm_53c4ffad_90ef58cf.bin",
+              "target": "../../LENOVO/ish/ish_lnlm_lenovo_x9-15_2025_5.8.0.7720.bin"
+            },
+            {
+              "path": "intel/ish/ish_ptl_53c4ffad_bc3e29f7.bin",
+              "target": "../../LENOVO/ish/ish_ptl_lenovo_X1_2026_5.8.1.7782.bin"
+            },
+            {
+              "path": "intel/ish/ish_ptl_53c4ffad_75d6ebe2.bin",
+              "target": "../../LENOVO/ish/ish_ptl_lenovo_X1_2026_5.8.1.7782.bin"
+            },
+            {
+              "path": "intel/ish/ish_lnlm_53c4ffad_cb391961.bin",
+              "target": "../../LENOVO/ish/ish_lnlm_lenovo_X1_2025_5.8.4.7720.bin"
+            },
+            {
+              "path": "intel/ish/ish_lnlm_53c4ffad_ebb27e41.bin",
+              "target": "../../LENOVO/ish/ish_lnlm_lenovo_X1_2025_5.8.4.7720.bin"
+            },
+            {
+              "path": "intel/ish/ish_ptl_53c4ffad_dedf6f76.bin",
+              "target": "../../LENOVO/ish/ish_ptl_t14s-2-in-1_gen2_5.8.1.7782.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.lenovo for details",
+            "files": [
+              "LICENCE.lenovo"
+            ],
+            "spdx": "LicenseRef-LICENCE.lenovo"
+          }
+        }
+      ]
+    }
+  ]
+}

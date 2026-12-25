@@ -233,7 +233,7 @@ def dump_versions():
     """Print the versions of all firmware files."""
     for d in FW_DIRS:
         for f in sorted(Path(d).rglob("*")):
-            if f.is_symlink() or not f.is_file():
+            if f.is_symlink() or not f.is_file() or f.name == "WHENCE.json":
                 continue
             versions = get_versions(f.read_bytes(), str(f))
             if versions:

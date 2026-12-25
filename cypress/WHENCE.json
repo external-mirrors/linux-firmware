@@ -1,0 +1,172 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "brcmfmac",
+      "description": "Broadcom 802.11n fullmac wireless LAN driver.",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "cypress/cyfmac43012-sdio.bin"
+            },
+            {
+              "path": "cypress/cyfmac43012-sdio.clm_blob"
+            },
+            {
+              "path": "cypress/cyfmac43340-sdio.bin"
+            },
+            {
+              "path": "cypress/cyfmac43362-sdio.bin"
+            },
+            {
+              "path": "cypress/cyfmac4339-sdio.bin"
+            },
+            {
+              "path": "cypress/cyfmac43430-sdio.bin"
+            },
+            {
+              "path": "cypress/cyfmac43430-sdio.clm_blob"
+            },
+            {
+              "path": "cypress/cyfmac43455-sdio.bin"
+            },
+            {
+              "path": "cypress/cyfmac43455-sdio.clm_blob"
+            },
+            {
+              "path": "cypress/cyfmac4354-sdio.bin"
+            },
+            {
+              "path": "cypress/cyfmac4354-sdio.clm_blob"
+            },
+            {
+              "path": "cypress/cyfmac4356-pcie.bin"
+            },
+            {
+              "path": "cypress/cyfmac4356-pcie.clm_blob"
+            },
+            {
+              "path": "cypress/cyfmac4356-sdio.bin"
+            },
+            {
+              "path": "cypress/cyfmac4356-sdio.clm_blob"
+            },
+            {
+              "path": "cypress/cyfmac43570-pcie.bin"
+            },
+            {
+              "path": "cypress/cyfmac43570-pcie.clm_blob"
+            },
+            {
+              "path": "cypress/cyfmac4373-sdio.bin"
+            },
+            {
+              "path": "cypress/cyfmac4373-sdio.clm_blob"
+            },
+            {
+              "path": "cypress/cyfmac54591-pcie.bin"
+            },
+            {
+              "path": "cypress/cyfmac54591-pcie.clm_blob"
+            }
+          ],
+          "links": [
+            {
+              "path": "brcm/brcmfmac43012-sdio.bin",
+              "target": "../cypress/cyfmac43012-sdio.bin"
+            },
+            {
+              "path": "brcm/brcmfmac43012-sdio.clm_blob",
+              "target": "../cypress/cyfmac43012-sdio.clm_blob"
+            },
+            {
+              "path": "brcm/brcmfmac43340-sdio.bin",
+              "target": "../cypress/cyfmac43340-sdio.bin"
+            },
+            {
+              "path": "brcm/brcmfmac43362-sdio.bin",
+              "target": "../cypress/cyfmac43362-sdio.bin"
+            },
+            {
+              "path": "brcm/brcmfmac4339-sdio.bin",
+              "target": "../cypress/cyfmac4339-sdio.bin"
+            },
+            {
+              "path": "brcm/brcmfmac43430-sdio.bin",
+              "target": "../cypress/cyfmac43430-sdio.bin"
+            },
+            {
+              "path": "brcm/brcmfmac43430-sdio.clm_blob",
+              "target": "../cypress/cyfmac43430-sdio.clm_blob"
+            },
+            {
+              "path": "brcm/brcmfmac43455-sdio.bin",
+              "target": "../cypress/cyfmac43455-sdio.bin"
+            },
+            {
+              "path": "brcm/brcmfmac43455-sdio.clm_blob",
+              "target": "../cypress/cyfmac43455-sdio.clm_blob"
+            },
+            {
+              "path": "brcm/brcmfmac4354-sdio.bin",
+              "target": "../cypress/cyfmac4354-sdio.bin"
+            },
+            {
+              "path": "brcm/brcmfmac4354-sdio.clm_blob",
+              "target": "../cypress/cyfmac4354-sdio.clm_blob"
+            },
+            {
+              "path": "brcm/brcmfmac4356-pcie.bin",
+              "target": "../cypress/cyfmac4356-pcie.bin"
+            },
+            {
+              "path": "brcm/brcmfmac4356-pcie.clm_blob",
+              "target": "../cypress/cyfmac4356-pcie.clm_blob"
+            },
+            {
+              "path": "brcm/brcmfmac4356-sdio.bin",
+              "target": "../cypress/cyfmac4356-sdio.bin"
+            },
+            {
+              "path": "brcm/brcmfmac4356-sdio.clm_blob",
+              "target": "../cypress/cyfmac4356-sdio.clm_blob"
+            },
+            {
+              "path": "brcm/brcmfmac43570-pcie.bin",
+              "target": "../cypress/cyfmac43570-pcie.bin"
+            },
+            {
+              "path": "brcm/brcmfmac43570-pcie.clm_blob",
+              "target": "../cypress/cyfmac43570-pcie.clm_blob"
+            },
+            {
+              "path": "brcm/brcmfmac4373-sdio.bin",
+              "target": "../cypress/cyfmac4373-sdio.bin"
+            },
+            {
+              "path": "brcm/brcmfmac4373-sdio.clm_blob",
+              "target": "../cypress/cyfmac4373-sdio.clm_blob"
+            },
+            {
+              "path": "brcm/brcmfmac54591-pcie.bin",
+              "target": "../cypress/cyfmac54591-pcie.bin"
+            },
+            {
+              "path": "brcm/brcmfmac54591-pcie.clm_blob",
+              "target": "../cypress/cyfmac54591-pcie.clm_blob"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.cypress for details.",
+            "files": [
+              "LICENCE.cypress"
+            ],
+            "spdx": "LicenseRef-LICENCE.cypress"
+          }
+        }
+      ]
+    }
+  ]
+}

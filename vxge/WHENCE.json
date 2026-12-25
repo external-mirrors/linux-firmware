@@ -1,0 +1,30 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "vxge",
+      "description": "Exar X3100 Series 10GbE PCIe I/O Virtualized Server Adapter",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "vxge/X3fw.ncf"
+            },
+            {
+              "path": "vxge/X3fw-pxe.ncf",
+              "version": "1.8.1"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.vxge for details.",
+            "files": [
+              "LICENSE.vxge"
+            ],
+            "spdx": "LicenseRef-LICENSE.vxge"
+          }
+        }
+      ]
+    }
+  ]
+}

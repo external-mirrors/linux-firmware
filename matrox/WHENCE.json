@@ -1,0 +1,30 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "mga",
+      "description": "Matrox G200/G400/G550",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "matrox/g200_warp.fw"
+            },
+            {
+              "path": "matrox/g400_warp.fw"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.mga for details.",
+            "files": [
+              "LICENSE.mga"
+            ],
+            "spdx": "MIT"
+          },
+          "notes": "Found in hex form in kernel source."
+        }
+      ]
+    }
+  ]
+}

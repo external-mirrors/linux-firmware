@@ -51,7 +51,7 @@ and vendor-specific redistributable firmware licenses (`LICENCE.<vendor>` /
 
 **If your company already has a license file in `LICENSES/`, reuse it.** New
 firmware files from the same vendor should reference the existing license in
-their `WHENCE` entry. Do not submit per-product or per-file license variants;
+their `WHENCE.json` entry. Do not submit per-product or per-file license variants;
 proliferation of near-identical texts multiplies review burden for everyone
 who has to evaluate them.
 
@@ -156,26 +156,42 @@ A license containing any of the following will not be accepted:
 Every submission must encode its licensing in the repository's standard
 structures so that automated tooling and downstream packagers can consume it.
 
-**The `WHENCE` file.** Every firmware file in the tree has an entry in
-`WHENCE` documenting its origin and licensing. A typical entry:
+**The `WHENCE.json` file.** Every firmware file in the tree has an entry in
+`WHENCE.json` (validated against `whence.schema.json`) documenting its origin,
+host architecture compatibility, and licensing. A typical entry:
 
-```text
-Driver: foo -- FooCorp FOO-1234 Wireless Adapter
-
-File: foocorp/foo1234.bin
-Version: 2.7.1
-
-Licence: Redistributable. See LICENSE.foocorp for details.
+```json
+{
+  "driver": "foo",
+  "description": "FooCorp FOO-1234 Wireless Adapter",
+  "sections": [
+    {
+      "files": [
+        {
+          "path": "foocorp/foo1234.bin",
+          "version": "2.7.1"
+        }
+      ],
+      "license": {
+        "text": "Redistributable. See LICENSE.foocorp for details.",
+        "files": ["LICENSE.foocorp"],
+        "spdx": "LicenseRef-LICENSE.foocorp"
+      }
+    }
+  ]
+}
 ```
 
-The `Licence:` line must clearly state the license and that the firmware is
-redistributable. For standard licenses, name the license (e.g.
-`Licence: GPL-2.0`, with source files listed). Optional `Version:` and `Info:`
-lines, and `Link:` entries for symlinks, complete the entry.
+The `license.text` field must clearly state the license and that the firmware
+is redistributable, and `license.files` / `license.spdx` carry the structured
+references to `LICENSES/` files and SPDX expressions. Optional `version`,
+`info`, `origin`, and `architectures` fields, plus `links` entries for
+symlinks, complete the entry.
 
 **The `LICENSES/` directory.** If the license text is more than a short
 statement, it must be placed as a separate file in `LICENSES/` and referenced
-from `WHENCE` (e.g. "See LICENSE.foocorp for details"). The preferred naming
+from `WHENCE.json` (in `license.files` and `license.text`, e.g. "See
+LICENSE.foocorp for details"). The preferred naming
 convention for new vendor license files is `LICENSE.<vendor>`; both
 `LICENSE.<vendor>` and `LICENCE.<vendor>` spellings exist in the tree and are
 accepted, but new files should use `LICENSE.<vendor>`. Standard licenses use
@@ -198,7 +214,8 @@ vendor involvement will not be accepted: either the commit must carry a
 submission and acknowledge it.
 
 **Validation.** Run `make check` before submitting; `check_whence.py` verifies
-that `WHENCE` and the tree agree. CI runs the same checks on merge requests.
+that `WHENCE.json`, `whence.schema.json`, and the tree agree. CI runs the same
+checks on merge requests.
 
 **Commit message.** Where possible, include a changelog of what changed in the
 firmware itself. For binary files, the commit message is usually the only
@@ -218,7 +235,7 @@ present in `LICENSES/`, or modifies an existing one.
    the submission introduces a new license text. Unflagged new licenses delay
    review for the whole series.
 2. **Submit the complete text** as a `LICENSES/LICENSE.<vendor>` file in the
-   same MR as the firmware it covers, referenced from the `WHENCE` entries.
+   same MR as the firmware it covers, referenced from the `WHENCE.json` entries.
    The text must unambiguously identify the copyright holder and licensor.
 3. **Maintainer review.** Maintainers review the text against section 3. They
    are applying project policy, not giving your company legal advice; the
@@ -245,7 +262,7 @@ present in `LICENSES/`, or modifies an existing one.
      so editing that file changes the terms for *all* of it at once. To place
      new firmware under different terms while leaving existing firmware as-is,
      add a distinct license file for the new terms and point only the new
-     firmware's `WHENCE` entry at it.
+     firmware's `WHENCE.json` entry at it.
    - **Copies already distributed keep their original terms.** This follows
      from copyright, not project policy: a grant made under the prior
      license — which the criteria require to be irrevocable for distributed

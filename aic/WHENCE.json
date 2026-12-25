@@ -1,0 +1,86 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "btaic",
+      "description": "AIC8800D80 Bluetooth support",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "aic/aic8800d80/fw_adid_8800d80_u02.bin",
+              "version": "v6.9.1.1"
+            },
+            {
+              "path": "aic/aic8800d80/fw_patch_8800d80_u02.bin",
+              "version": "v6.9.1.1"
+            },
+            {
+              "path": "aic/aic8800d80/fw_patch_table_8800d80_u02.bin",
+              "version": "v6.9.1.1"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.aic for details.",
+            "files": [
+              "LICENSE.aic"
+            ],
+            "spdx": "LicenseRef-LICENSE.aic"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "aic",
+      "description": "AIC8800D80 U02 and AIC8800D80N U02/U02C SDIO Wi-Fi support",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "aic/aic8800d80/fmacfw_8800d80_u02.bin",
+              "version": "v6.9.1.1"
+            },
+            {
+              "path": "aic/aic8800d80/aic_userconfig_8800d80.txt"
+            },
+            {
+              "path": "aic/aic8800d80n/aic_userconfig_8800d80n.txt"
+            },
+            {
+              "path": "aic/aic8800d80n/fmacfw_calib_8800d80n_u02.bin"
+            },
+            {
+              "path": "aic/aic8800d80n/fmacfw_cinit_8800d80n_u02.bin"
+            },
+            {
+              "path": "aic/aic8800d80n/fmacfw_patch_8800d80n_u02.bin"
+            },
+            {
+              "path": "aic/aic8800d80n/fmacfw_patch_tbl_8800d80n_u02.bin"
+            },
+            {
+              "path": "aic/aic8800d80n/fmacfw_calib_8800d80n_u02c.bin"
+            },
+            {
+              "path": "aic/aic8800d80n/fmacfw_cinit_8800d80n_u02c.bin"
+            },
+            {
+              "path": "aic/aic8800d80n/fmacfw_patch_8800d80n_u02c.bin"
+            },
+            {
+              "path": "aic/aic8800d80n/fmacfw_patch_tbl_8800d80n_u02c.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.aic for details.",
+            "files": [
+              "LICENSE.aic"
+            ],
+            "spdx": "LicenseRef-LICENSE.aic"
+          }
+        }
+      ]
+    }
+  ]
+}

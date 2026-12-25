@@ -1,0 +1,32 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "dsp56k",
+      "description": "Atari DSP56k support",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "dsp56k/bootstrap.bin"
+            }
+          ],
+          "sources": [
+            "dsp56k/bootstrap.asm",
+            "dsp56k/Makefile",
+            "dsp56k/concat-bootstrap.pl"
+          ],
+          "license": {
+            "text": "GPLv2 or later. See GPL-2.0 for details.",
+            "files": [
+              "GPL-2.0"
+            ],
+            "spdx": "GPL-2.0-or-later"
+          },
+          "notes": "DSP56001 assembler, buildable with a56 from\nhttp://www.zdomain.com/a56.html"
+        }
+      ]
+    }
+  ]
+}

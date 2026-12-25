@@ -1,0 +1,27 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "cdns-mhdp",
+      "description": "Cadence MHDP8546 DP bridge",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "cadence/mhdp8546.bin",
+              "version": "2.1.0"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.cadence for details",
+            "files": [
+              "LICENCE.cadence"
+            ],
+            "spdx": "LicenseRef-LICENCE.cadence"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "wl1251",
+      "description": "Texas Instruments 802.11 WLAN driver for WiLink4 chips",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "ti-connectivity/wl1251-fw.bin",
+              "version": "4.0.4.3.7"
+            },
+            {
+              "path": "ti-connectivity/wl1251-nvs.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.wl1251 for details.",
+            "files": [
+              "LICENCE.wl1251"
+            ],
+            "spdx": "LicenseRef-LICENCE.wl1251"
+          },
+          "notes": "The published NVS files are for testing only.  Every device needs to\nhave a unique NVS which is properly calibrated for best results.\n\nThe driver expects to find the firmwares under a ti-connectivity subdirectory.\nSo if your system looks for firmwares in /lib/firmware, the firmwares for\nwl12xx chips must be located in /lib/firmware/ti-connectivity/."
+        }
+      ]
+    },
+    {
+      "driver": "wl12xx",
+      "description": "Texas Instruments 802.11 WLAN driver for WiLink6/7 chips",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "ti-connectivity/wl1271-fw.bin",
+              "version": "6.1.0.50.350 (STA-only)"
+            },
+            {
+              "path": "ti-connectivity/wl1271-fw-2.bin",
+              "version": "6.1.5.50.74 (STA-only)"
+            },
+            {
+              "path": "ti-connectivity/wl1271-fw-ap.bin",
+              "version": "6.2.1.0.54 (AP-only)"
+            },
+            {
+              "path": "ti-connectivity/wl127x-fw-3.bin",
+              "version": "6.3.0.0.77"
+            },
+            {
+              "path": "ti-connectivity/wl127x-fw-plt-3.bin",
+              "version": "6.3.0.0.77 (PLT-only)"
+            },
+            {
+              "path": "ti-connectivity/wl127x-fw-4-sr.bin",
+              "version": "6.3.5.0.98 (Single-role)"
+            },
+            {
+              "path": "ti-connectivity/wl127x-fw-4-mr.bin",
+              "version": "6.5.2.0.15 (Multi-role)"
+            },
+            {
+              "path": "ti-connectivity/wl127x-fw-4-plt.bin",
+              "version": "6.3.5.0.98 (PLT-only)"
+            },
+            {
+              "path": "ti-connectivity/wl127x-fw-5-sr.bin",
+              "version": "6.3.10.0.142 (Single-role)"
+            },
+            {
+              "path": "ti-connectivity/wl127x-fw-5-mr.bin",
+              "version": "6.5.7.0.50 (Multi-role)"
+            },
+            {
+              "path": "ti-connectivity/wl127x-fw-5-plt.bin",
+              "version": "6.3.10.0.142 (PLT-only)"
+            },
+            {
+              "path": "ti-connectivity/wl128x-fw.bin",
+              "version": "7.1.5.50.74 (STA-only)"
+            },
+            {
+              "path": "ti-connectivity/wl128x-fw-ap.bin",
+              "version": "7.2.1.0.54 (AP-only)"
+            },
+            {
+              "path": "ti-connectivity/wl128x-fw-3.bin",
+              "version": "7.3.0.0.77"
+            },
+            {
+              "path": "ti-connectivity/wl128x-fw-plt-3.bin",
+              "version": "7.3.0.0.77"
+            },
+            {
+              "path": "ti-connectivity/wl128x-fw-4-sr.bin",
+              "version": "7.3.5.0.98 (Single-role)"
+            },
+            {
+              "path": "ti-connectivity/wl128x-fw-4-mr.bin",
+              "version": "7.5.2.0.15 (Multi-role)"
+            },
+            {
+              "path": "ti-connectivity/wl128x-fw-4-plt.bin",
+              "version": "7.3.5.0.98 (PLT)"
+            },
+            {
+              "path": "ti-connectivity/wl128x-fw-5-sr.bin",
+              "version": "7.3.10.0.142 (Single-role)"
+            },
+            {
+              "path": "ti-connectivity/wl128x-fw-5-mr.bin",
+              "version": "7.5.7.0.50 (Multi-role)"
+            },
+            {
+              "path": "ti-connectivity/wl128x-fw-5-plt.bin",
+              "version": "7.3.10.2.142 (PLT-only)"
+            },
+            {
+              "path": "ti-connectivity/wl127x-nvs.bin"
+            },
+            {
+              "path": "ti-connectivity/wl128x-nvs.bin"
+            }
+          ],
+          "links": [
+            {
+              "path": "ti-connectivity/wl12xx-nvs.bin",
+              "target": "wl127x-nvs.bin"
+            },
+            {
+              "path": "ti-connectivity/wl1271-nvs.bin",
+              "target": "wl127x-nvs.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.ti-connectivity for details.",
+            "files": [
+              "LICENCE.ti-connectivity"
+            ],
+            "spdx": "LicenseRef-LICENCE.ti-connectivity"
+          },
+          "notes": "The NVS file includes two parts:\n\t - radio calibration\n\t - HW configuration parameters (aka. INI values)\n\nThe published NVS files are for testing only.  Every device needs to\nhava a unique NVS which is properly calibrated for best results.  You\ncan find more information about NVS generation for your device here:\n\nhttp://wireless.kernel.org/en/users/Drivers/wl12xx/calibrator\n\nIf you're using a wl127x based device, use a symbolic link called\nwl1271-nvs.bin that links to the wl127x-nvs.bin file.  If you are\nusing wl128x, link to wl128x-nvs.bin instead.\n\nThe driver expects to find the firmwares under a ti-connectivity\nsubdirectory.  So if your system looks for firmwares in /lib/firmware,\nthe firmwares for wl12xx chips must be located in\n/lib/firmware/ti-connectivity/."
+        }
+      ]
+    },
+    {
+      "driver": "wl18xx",
+      "description": "Texas Instruments 802.11 WLAN driver for WiLink8 chips",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "ti-connectivity/wl18xx-fw.bin",
+              "version": "8.2.0.0.100"
+            },
+            {
+              "path": "ti-connectivity/wl18xx-fw-2.bin",
+              "version": "8.5.0.0.55"
+            },
+            {
+              "path": "ti-connectivity/wl18xx-fw-3.bin",
+              "version": "8.8.0.0.13"
+            },
+            {
+              "path": "ti-connectivity/wl18xx-fw-4.bin",
+              "version": "8.9.0.0.79"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.ti-connectivity for details.",
+            "files": [
+              "LICENCE.ti-connectivity"
+            ],
+            "spdx": "LicenseRef-LICENCE.ti-connectivity"
+          },
+          "notes": "The driver expects to find the firmwares under a ti-connectivity\nsubdirectory.  So if your system looks for firmwares in /lib/firmware,\nthe firmwares for wl18xx chips must be located in\n/lib/firmware/ti-connectivity/."
+        }
+      ]
+    },
+    {
+      "driver": "cc33xx",
+      "description": "Texas Instruments 802.11 WLAN driver for CC33xx chips",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "ti-connectivity/cc33xx_2nd_loader.bin",
+              "version": "1.0.0.23"
+            },
+            {
+              "path": "ti-connectivity/cc33xx_fw.bin",
+              "version": "1.7.0.120"
+            },
+            {
+              "path": "ti-connectivity/cc33xx-conf.bin",
+              "version": "1.7.0.120"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.ti-connectivity for details.",
+            "files": [
+              "LICENCE.ti-connectivity"
+            ],
+            "spdx": "LicenseRef-LICENCE.ti-connectivity"
+          },
+          "notes": "The cc33xx-conf.bin is a binary containing two parts: radio calibration\nand hardware configuration. The binary can be modified using the tool\ncc33conf which can be found in the CC33XX Linux SDK here:\n\nhttps://www.ti.com/tool/CC33XX-SOFTWARE\n\nThe driver expects to find the firmwares under a ti-connectivity\nsubdirectory.  So if your system looks for firmwares in /lib/firmware,\nthe firmwares for cc33xx chips must be located in\n/lib/firmware/ti-connectivity/."
+        }
+      ]
+    },
+    {
+      "driver": "TI_ST",
+      "description": "Texas Instruments bluetooth driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "ti-connectivity/TIInit_6.2.31.bts",
+              "version": "2.44 (TI_P31.123)"
+            },
+            {
+              "path": "ti-connectivity/TIInit_6.6.15.bts",
+              "version": "2.14 (TI_P6_15.93)"
+            },
+            {
+              "path": "ti-connectivity/TIInit_7.2.31.bts"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.ti-connectivity for details.",
+            "files": [
+              "LICENCE.ti-connectivity"
+            ],
+            "spdx": "LicenseRef-LICENCE.ti-connectivity"
+          },
+          "notes": "TIInit_7.2.31.bts version 7.2.31\n\nIn order to use that file copy it to /lib/firmware/ti-connectivity."
+        }
+      ]
+    }
+  ]
+}

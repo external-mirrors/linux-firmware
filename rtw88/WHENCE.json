@@ -1,0 +1,66 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "rtw88",
+      "description": "Realtek 802.11ac WLAN driver for RTL8822BE and RTL8822CE",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "rtw88/rtw8821a_fw.bin"
+            },
+            {
+              "path": "rtw88/rtw8822b_fw.bin"
+            },
+            {
+              "path": "rtw88/rtw8822c_fw.bin"
+            },
+            {
+              "path": "rtw88/rtw8822c_wow_fw.bin"
+            },
+            {
+              "path": "rtw88/README"
+            },
+            {
+              "path": "rtw88/rtw8723b_fw.bin"
+            },
+            {
+              "path": "rtw88/rtw8723d_fw.bin"
+            },
+            {
+              "path": "rtw88/rtw8821c_fw.bin"
+            },
+            {
+              "path": "rtw88/rtw8703b_fw.bin"
+            },
+            {
+              "path": "rtw88/rtw8703b_wow_fw.bin"
+            },
+            {
+              "path": "rtw88/rtw8812a_fw.bin"
+            },
+            {
+              "path": "rtw88/rtw8814a_fw.bin"
+            }
+          ],
+          "links": [
+            {
+              "path": "rtw88/rtw8189e_fw.bin",
+              "target": "../rtlwifi/rtl8188eufw.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.rtlwifi-firmware.txt for details.",
+            "files": [
+              "LICENCE.rtlwifi-firmware.txt"
+            ],
+            "spdx": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          },
+          "notes": "Sent to Larry Finger by Realtek engineer Yan-Hsuan Chuang <yhchuang@realtek.com>\n\nThese firmware should be put under /lib/firmware/rtw88/\n    And note that the rtw88 driver is able to support wake-on-wireless LAN\n    for RTL8822C devices, after kernel v5.6+. So, make sure the firmware\n    rtw88/rtw8822c_wow_fw.bin is also packed, otherwise the firmware load\n    fail could be a problem.\n    Although RTL8723D and RTL8703B devices are 802.11n devices, they\n    are also supported by rtw88 because the hardware arch is similar."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "mwifiex",
+      "description": "Marvell Wi-Fi fullmac-type 802.11n/ac cards",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mrvl/sd8787_uapsta.bin",
+              "version": "W14.68.35.p66"
+            },
+            {
+              "path": "mrvl/usb8766_uapsta.bin",
+              "version": "14.68.22.p16"
+            },
+            {
+              "path": "mrvl/sd8797_uapsta.bin",
+              "version": "W14.68.29.p59"
+            },
+            {
+              "path": "mrvl/usb8797_uapsta.bin",
+              "version": "W14.68.29.p60"
+            },
+            {
+              "path": "mrvl/sd8897_uapsta.bin",
+              "version": "W15.68.19.17"
+            },
+            {
+              "path": "mrvl/usb8897_uapsta.bin",
+              "version": "15.68.4.p103"
+            },
+            {
+              "path": "mrvl/pcie8897_uapsta.bin",
+              "version": "W15.68.19.p21"
+            },
+            {
+              "path": "mrvl/sd8887_uapsta.bin",
+              "version": "W15.68.7.p189"
+            },
+            {
+              "path": "mrvl/sd8801_uapsta.bin",
+              "version": "W14.68.36.p204"
+            },
+            {
+              "path": "mrvl/usb8801_uapsta.bin",
+              "version": "W14.68.36.p138"
+            },
+            {
+              "path": "mrvl/pcieuart8997_combo_v4.bin",
+              "version": "W16.68.1.p179"
+            },
+            {
+              "path": "mrvl/pcieusb8997_combo_v4.bin",
+              "version": "W16.68.10.p159.1"
+            },
+            {
+              "path": "mrvl/pcie8997_wlan_v4.bin",
+              "version": "W16.68.10.p159.1"
+            },
+            {
+              "path": "mrvl/usbusb8997_combo_v4.bin",
+              "version": "W16.68.1.p183"
+            },
+            {
+              "path": "mrvl/sdsd8997_combo_v4.bin",
+              "version": "W16.68.1.p197.1"
+            },
+            {
+              "path": "mrvl/sdsd8977_combo_v2.bin",
+              "version": "W16.68.1.p195"
+            },
+            {
+              "path": "mrvl/sdiouartiw416_combo_v0.bin",
+              "version": "W16.92.21.p151.4"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.NXP for details.",
+            "files": [
+              "LICENCE.NXP"
+            ],
+            "spdx": "LicenseRef-LICENCE.NXP"
+          },
+          "notes": "Originates from https://github.com/NXP/mwifiex-firmware.git"
+        }
+      ]
+    },
+    {
+      "driver": "prestera",
+      "description": "Marvell driver for Prestera family ASIC devices",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mrvl/prestera/mvsw_prestera_fw-v2.0.img"
+            },
+            {
+              "path": "mrvl/prestera/mvsw_prestera_fw-v3.0.img"
+            },
+            {
+              "path": "mrvl/prestera/mvsw_prestera_fw-v4.0.img"
+            },
+            {
+              "path": "mrvl/prestera/mvsw_prestera_fw-v4.1.img"
+            },
+            {
+              "path": "mrvl/prestera/mvsw_prestera_fw_arm64-v4.1.img"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.Marvell for details.",
+            "files": [
+              "LICENCE.Marvell"
+            ],
+            "spdx": "LicenseRef-LICENCE.Marvell"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "rvu_cptpf",
+      "description": "Marvell CPT driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mrvl/cpt01/ae.out"
+            },
+            {
+              "path": "mrvl/cpt01/se.out"
+            },
+            {
+              "path": "mrvl/cpt01/ie.out"
+            },
+            {
+              "path": "mrvl/cpt02/ae.out"
+            },
+            {
+              "path": "mrvl/cpt02/se.out"
+            },
+            {
+              "path": "mrvl/cpt02/ie.out"
+            },
+            {
+              "path": "mrvl/cpt03/ae.out"
+            },
+            {
+              "path": "mrvl/cpt03/se.out"
+            },
+            {
+              "path": "mrvl/cpt03/ie.out"
+            },
+            {
+              "path": "mrvl/cpt04/ae.out"
+            },
+            {
+              "path": "mrvl/cpt04/se.out"
+            },
+            {
+              "path": "mrvl/cpt04/ie.out",
+              "version": "v1.21"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.Marvell for details.",
+            "files": [
+              "LICENCE.Marvell"
+            ],
+            "spdx": "LicenseRef-LICENCE.Marvell"
+          }
+        }
+      ]
+    }
+  ]
+}

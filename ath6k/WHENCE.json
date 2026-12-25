@@ -1,0 +1,148 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "ath6kl",
+      "description": "Atheros support for AR6003",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "ath6k/AR6004/hw1.3/fw-3.bin"
+            },
+            {
+              "path": "ath6k/AR6004/hw1.3/bdata.bin"
+            },
+            {
+              "path": "ath6k/AR6004/hw1.2/fw-2.bin"
+            },
+            {
+              "path": "ath6k/AR6004/hw1.2/bdata.bin"
+            },
+            {
+              "path": "ath6k/AR6003/hw1.0/otp.bin.z77"
+            },
+            {
+              "path": "ath6k/AR6003/hw1.0/bdata.SD31.bin"
+            },
+            {
+              "path": "ath6k/AR6003/hw1.0/bdata.SD32.bin"
+            },
+            {
+              "path": "ath6k/AR6003/hw1.0/data.patch.bin"
+            },
+            {
+              "path": "ath6k/AR6003/hw1.0/bdata.WB31.bin"
+            },
+            {
+              "path": "ath6k/AR6003/hw1.0/athwlan.bin.z77"
+            },
+            {
+              "path": "ath6k/AR6003/hw2.1.1/fw-2.bin"
+            },
+            {
+              "path": "ath6k/AR6003/hw2.1.1/fw-3.bin"
+            },
+            {
+              "path": "ath6k/AR6003/hw2.1.1/otp.bin"
+            },
+            {
+              "path": "ath6k/AR6003/hw2.1.1/athwlan.bin"
+            },
+            {
+              "path": "ath6k/AR6003/hw2.1.1/endpointping.bin"
+            },
+            {
+              "path": "ath6k/AR6003/hw2.1.1/bdata.SD31.bin"
+            },
+            {
+              "path": "ath6k/AR6003/hw2.1.1/bdata.SD32.bin"
+            },
+            {
+              "path": "ath6k/AR6003/hw2.1.1/data.patch.bin"
+            },
+            {
+              "path": "ath6k/AR6003/hw2.1.1/bdata.WB31.bin"
+            },
+            {
+              "path": "ath6k/AR6003/hw2.0/otp.bin.z77"
+            },
+            {
+              "path": "ath6k/AR6003/hw2.0/bdata.SD31.bin"
+            },
+            {
+              "path": "ath6k/AR6003/hw2.0/bdata.SD32.bin"
+            },
+            {
+              "path": "ath6k/AR6003/hw2.0/data.patch.bin"
+            },
+            {
+              "path": "ath6k/AR6003/hw2.0/bdata.WB31.bin"
+            },
+            {
+              "path": "ath6k/AR6003/hw2.0/athwlan.bin.z77"
+            },
+            {
+              "path": "ath6k/AR6002/eeprom.data"
+            },
+            {
+              "path": "ath6k/AR6002/eeprom.bin"
+            },
+            {
+              "path": "ath6k/AR6002/athwlan.bin.z77"
+            },
+            {
+              "path": "ath6k/AR6002/data.patch.hw2_0.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.atheros-firmware for details",
+            "files": [
+              "LICENCE.atheros-firmware"
+            ],
+            "spdx": "LicenseRef-LICENCE.atheros-firmware"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "ath6kl",
+      "description": "Atheros support for AR6003 WiFi-Bluetooth combo module",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "ath6k/AR6003.1/hw2.1.1/athwlan.bin"
+            },
+            {
+              "path": "ath6k/AR6003.1/hw2.1.1/bdata.SD31.bin"
+            },
+            {
+              "path": "ath6k/AR6003.1/hw2.1.1/bdata.SD32.bin"
+            },
+            {
+              "path": "ath6k/AR6003.1/hw2.1.1/bdata.WB31.bin"
+            },
+            {
+              "path": "ath6k/AR6003.1/hw2.1.1/data.patch.bin"
+            },
+            {
+              "path": "ath6k/AR6003.1/hw2.1.1/endpointping.bin"
+            },
+            {
+              "path": "ath6k/AR6003.1/hw2.1.1/otp.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.atheros-firmware for details",
+            "files": [
+              "LICENCE.atheros-firmware"
+            ],
+            "spdx": "LicenseRef-LICENCE.atheros-firmware"
+          }
+        }
+      ]
+    }
+  ]
+}

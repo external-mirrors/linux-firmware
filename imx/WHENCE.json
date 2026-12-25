@@ -1,0 +1,31 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "imx-sdma",
+      "description": "support for i.MX SDMA driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "imx/sdma/sdma-imx6q.bin",
+              "version": "3.3"
+            },
+            {
+              "path": "imx/sdma/sdma-imx7d.bin",
+              "version": "4.2"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.sdma-firmware for details",
+            "files": [
+              "LICENSE.sdma-firmware"
+            ],
+            "spdx": "LicenseRef-LICENSE.sdma-firmware"
+          }
+        }
+      ]
+    }
+  ]
+}

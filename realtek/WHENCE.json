@@ -1,0 +1,39 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "rt1320",
+      "description": "Realtek rt1320 ASoC audio driver.",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "realtek/rt1320/rt1320-patch-code-vab.bin",
+              "version": "0.0.1"
+            },
+            {
+              "path": "realtek/rt1320/rt1320-patch-code-vc.bin",
+              "version": "1.0.0"
+            },
+            {
+              "path": "realtek/rt1320/rt1321-patch-code-va.bin",
+              "version": "1.10.0"
+            },
+            {
+              "path": "realtek/rt1320/rt1321-patch-code-va2.bin",
+              "version": "2.1.0"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.rt1320 for details.",
+            "files": [
+              "LICENSE.rt1320"
+            ],
+            "spdx": "LicenseRef-LICENSE.rt1320"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "keyspan",
+      "description": "USB Keyspan USA-xxx serial device",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "keyspan/mpr.fw"
+            },
+            {
+              "path": "keyspan/usa18x.fw"
+            },
+            {
+              "path": "keyspan/usa19.fw"
+            },
+            {
+              "path": "keyspan/usa19qi.fw"
+            },
+            {
+              "path": "keyspan/usa19qw.fw"
+            },
+            {
+              "path": "keyspan/usa19w.fw"
+            },
+            {
+              "path": "keyspan/usa28.fw"
+            },
+            {
+              "path": "keyspan/usa28xa.fw"
+            },
+            {
+              "path": "keyspan/usa28xb.fw"
+            },
+            {
+              "path": "keyspan/usa28x.fw"
+            },
+            {
+              "path": "keyspan/usa49w.fw"
+            },
+            {
+              "path": "keyspan/usa49wlc.fw"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.keyspan for details",
+            "files": [
+              "LICENCE.keyspan"
+            ],
+            "spdx": "LicenseRef-LICENCE.keyspan"
+          },
+          "notes": "Converted from Intel HEX files, used in our binary representation of ihex."
+        }
+      ]
+    }
+  ]
+}

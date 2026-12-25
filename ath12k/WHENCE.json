@@ -1,0 +1,85 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "ath12k",
+      "description": "Qualcomm Technologies Wi-Fi 7 chipset support",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "ath12k/WCN7850/hw2.0/board-2.bin"
+            },
+            {
+              "path": "ath12k/WCN7850/hw2.0/amss.bin"
+            },
+            {
+              "path": "ath12k/WCN7850/hw2.0/m3.bin",
+              "version": "WLAN.HMT.1.1.c7-00108-QCAHMTSWPL_V1.0_V2.0_SILICONZ_UPSTREAM-3"
+            },
+            {
+              "path": "ath12k/WCN7850/hw2.0/Notice.txt"
+            },
+            {
+              "path": "ath12k/WCN7850/hw2.0/ncm865/amss.bin"
+            },
+            {
+              "path": "ath12k/WCN7850/hw2.0/ncm865/m3.bin",
+              "version": "WLAN.IOE_HMT.1.1-00018-QCAHMTSWPL_V1.0_V2.0_SILICONZ-1"
+            },
+            {
+              "path": "ath12k/WCN7850/hw2.0/ncm865/Notice.txt"
+            },
+            {
+              "path": "ath12k/QCN9274/hw2.0/board-2.bin"
+            },
+            {
+              "path": "ath12k/QCN9274/hw2.0/firmware-2.bin",
+              "version": "WLAN.WBE.1.6-01243-QCAHKSWPL_SILICONZ-1"
+            },
+            {
+              "path": "ath12k/QCN9274/hw2.0/Notice.txt"
+            },
+            {
+              "path": "ath12k/IPQ5424/hw1.0/board-2.bin"
+            },
+            {
+              "path": "ath12k/IPQ5424/hw1.0/iu_fw.mbn"
+            },
+            {
+              "path": "ath12k/IPQ5424/hw1.0/q6_fw0.mbn"
+            },
+            {
+              "path": "ath12k/IPQ5424/hw1.0/q6_fw1.mbn"
+            },
+            {
+              "path": "ath12k/IPQ5424/hw1.0/qdsp6sw_dtb.mbn",
+              "version": "WLAN.WBE.1.6-01275-QCAHKSWPL_SILICONZ-1"
+            },
+            {
+              "path": "ath12k/IPQ5424/hw1.0/Notice.txt"
+            },
+            {
+              "path": "ath12k/QCC2072/hw1.0/board-2.bin"
+            },
+            {
+              "path": "ath12k/QCC2072/hw1.0/firmware-2.bin",
+              "version": "WLAN.COL.1.0.c2-00277-QCACOLSWPL_V1_TO_SILICONZ-1"
+            },
+            {
+              "path": "ath12k/QCC2072/hw1.0/Notice.txt"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.QualcommAtheros-ath10k for details",
+            "files": [
+              "LICENSE.QualcommAtheros-ath10k"
+            ],
+            "spdx": "LicenseRef-LICENSE.QualcommAtheros-ath10k"
+          }
+        }
+      ]
+    }
+  ]
+}

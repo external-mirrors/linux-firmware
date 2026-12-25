@@ -1,0 +1,90 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "mxu11x0",
+      "description": "MOXA UPort 11x0 USB Serial hub driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "moxa/moxa-1110.fw"
+            },
+            {
+              "path": "moxa/moxa-1130.fw"
+            },
+            {
+              "path": "moxa/moxa-1131.fw"
+            },
+            {
+              "path": "moxa/moxa-1150.fw"
+            },
+            {
+              "path": "moxa/moxa-1151.fw"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.moxa for details",
+            "files": [
+              "LICENCE.moxa"
+            ],
+            "spdx": "LicenseRef-LICENCE.moxa"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "mxuport",
+      "description": "MOXA UPort USB Serial hub driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "moxa/moxa-1250.fw"
+            },
+            {
+              "path": "moxa/moxa-1251.fw"
+            },
+            {
+              "path": "moxa/moxa-1410.fw"
+            },
+            {
+              "path": "moxa/moxa-1450.fw"
+            },
+            {
+              "path": "moxa/moxa-1451.fw"
+            },
+            {
+              "path": "moxa/moxa-1613.fw"
+            },
+            {
+              "path": "moxa/moxa-1618.fw"
+            },
+            {
+              "path": "moxa/moxa-1653.fw"
+            },
+            {
+              "path": "moxa/moxa-1658.fw"
+            },
+            {
+              "path": "moxa/moxa-pf-mux50u.fw",
+              "version": "v2.0.9"
+            },
+            {
+              "path": "moxa/moxa-up-mux50u.fw",
+              "version": "v2.0.3"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.moxa for details",
+            "files": [
+              "LICENCE.moxa"
+            ],
+            "spdx": "LicenseRef-LICENCE.moxa"
+          }
+        }
+      ]
+    }
+  ]
+}

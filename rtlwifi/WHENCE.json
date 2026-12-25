@@ -1,0 +1,414 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "r8712u",
+      "description": "Realtek 802.11n WLAN driver for RTL8712U",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "rtlwifi/rtl8712u.bin",
+              "info": "From Vendor's rtl8712_8188_8191_8192SU_usb_linux_v7_0.20100831\n      Reverted rtl8188C_8192C_8192D_usb_linux_v3.4.2_3727.20120404"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.rtlwifi-firmware.txt for details.",
+            "files": [
+              "LICENCE.rtlwifi-firmware.txt"
+            ],
+            "spdx": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "rtl8192ce",
+      "description": "Realtek 802.11n WLAN driver for RTL8192CE",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "rtlwifi/rtl8192cfw.bin"
+            },
+            {
+              "path": "rtlwifi/rtl8192cfwU.bin"
+            },
+            {
+              "path": "rtlwifi/rtl8192cfwU_B.bin",
+              "info": "From Vendor's realtek/rtlwifi_linux_mac80211_0019.0320.2014V628 driver"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.rtlwifi-firmware.txt for details.",
+            "files": [
+              "LICENCE.rtlwifi-firmware.txt"
+            ],
+            "spdx": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "rtl8192cu",
+      "description": "Realtek 802.11n WLAN driver for RTL8192CU",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "rtlwifi/rtl8192cufw.bin"
+            },
+            {
+              "path": "rtlwifi/rtl8192cufw_A.bin"
+            },
+            {
+              "path": "rtlwifi/rtl8192cufw_B.bin"
+            },
+            {
+              "path": "rtlwifi/rtl8192cufw_TMSC.bin",
+              "info": "From Vendor's rtl8188C_8192C_usb_linux_v4.0.1_6911.20130308 driver\n      All files extracted from driver/hal/rtl8192c/usb/Hal8192CUHWImg.c\n      Relevant variables (CONFIG_BT_COEXISTENCE not set):\n        - rtlwifi/rtl8192cufw_A.bin: Rtl8192CUFwUMCACutImgArray\n        - rtlwifi/rtl8192cufw_B.bin: Rtl8192CUFwUMCBCutImgArray\n        - rtlwifi/rtl8192cufw_TMSC.bin: Rtl8192CUFwTSMCImgArray"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.rtlwifi-firmware.txt for details.",
+            "files": [
+              "LICENCE.rtlwifi-firmware.txt"
+            ],
+            "spdx": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "rtl8192se",
+      "description": "Realtek 802.11n WLAN driver for RTL8192SE",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "rtlwifi/rtl8192sefw.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.rtlwifi-firmware.txt for details.",
+            "files": [
+              "LICENCE.rtlwifi-firmware.txt"
+            ],
+            "spdx": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          },
+          "notes": "updated from rtl_92ce_92se_92de_linux_mac80211_0004.0816.2011 driver version"
+        }
+      ]
+    },
+    {
+      "driver": "rtl8192de",
+      "description": "Realtek 802.11n WLAN driver for RTL8192DE",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "rtlwifi/rtl8192defw.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.rtlwifi-firmware.txt for details.",
+            "files": [
+              "LICENCE.rtlwifi-firmware.txt"
+            ],
+            "spdx": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          },
+          "notes": "Updated from Realtek version rtl_92ce_92se_92de_8723ae_linux_mac80211_0007.0809.2012"
+        }
+      ]
+    },
+    {
+      "driver": "rtl8192du",
+      "description": "Realtek 802.11an WLAN driver for RTL8192DU",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "rtlwifi/rtl8192dufw.bin",
+              "version": "39.0"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.rtlwifi-firmware.txt for details.",
+            "files": [
+              "LICENCE.rtlwifi-firmware.txt"
+            ],
+            "spdx": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          },
+          "notes": "Extracted from Realtek driver version v4.0.10_25039.20171107."
+        }
+      ]
+    },
+    {
+      "driver": "rtl8723e",
+      "description": "Realtek 802.11n WLAN driver for RTL8723E",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "rtlwifi/rtl8723fw.bin"
+            },
+            {
+              "path": "rtlwifi/rtl8723fw_B.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.rtlwifi-firmware.txt for details.",
+            "files": [
+              "LICENCE.rtlwifi-firmware.txt"
+            ],
+            "spdx": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          },
+          "notes": "Taken from Realtek version rtl_92ce_92se_92de_8723ae_linux_mac80211_0007.0809.2012"
+        }
+      ]
+    },
+    {
+      "driver": "rtl8723be",
+      "description": "Realtek 802.11n WLAN driver for RTL8723BE",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "rtlwifi/rtl8723befw.bin",
+              "info": "Update to version 36 - Sent by Realtek"
+            },
+            {
+              "path": "rtlwifi/rtl8723befw_36.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.rtlwifi-firmware.txt for details.",
+            "files": [
+              "LICENCE.rtlwifi-firmware.txt"
+            ],
+            "spdx": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          },
+          "notes": "From Vendor's realtek/rtlwifi_linux_mac80211_0019.0320.2014V628 driver"
+        }
+      ]
+    },
+    {
+      "driver": "rtl8723de",
+      "description": "Realtek 802.11ac WLAN driver for RTL8723DE",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "rtlwifi/rtl8723defw.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.rtlwifi-firmware.txt for details.",
+            "files": [
+              "LICENCE.rtlwifi-firmware.txt"
+            ],
+            "spdx": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          },
+          "notes": "Supplied by Vendor at https://github.com/pkshih/rtlwifi_rtl8723de"
+        }
+      ]
+    },
+    {
+      "driver": "rtl8188ee",
+      "description": "Realtek 802.11n WLAN driver for RTL8188EE",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "rtlwifi/rtl8188efw.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.rtlwifi-firmware.txt for details.",
+            "files": [
+              "LICENCE.rtlwifi-firmware.txt"
+            ],
+            "spdx": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          },
+          "notes": "Taken from Realtek version rtl_92ce_92se_92de_8723ae_88ee_linux_mac80211_0010.0109.2013"
+        }
+      ]
+    },
+    {
+      "driver": "rtl8821ae",
+      "description": "Realtek 802.11n WLAN driver for RTL8812AE",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "rtlwifi/rtl8812aefw.bin"
+            },
+            {
+              "path": "rtlwifi/rtl8812aefw_wowlan.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.rtlwifi-firmware.txt for details.",
+            "files": [
+              "LICENCE.rtlwifi-firmware.txt"
+            ],
+            "spdx": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          },
+          "notes": "From Vendor's realtek/rtlwifi_linux_mac80211_0019.0320.2014V628 driver"
+        }
+      ]
+    },
+    {
+      "driver": "rtl8821ae",
+      "description": "Realtek 802.11n WLAN driver for RTL8821AE",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "rtlwifi/rtl8821aefw.bin"
+            },
+            {
+              "path": "rtlwifi/rtl8821aefw_wowlan.bin",
+              "info": "Update to version 29 - Sent by Realtek"
+            },
+            {
+              "path": "rtlwifi/rtl8821aefw_29.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.rtlwifi-firmware.txt for details.",
+            "files": [
+              "LICENCE.rtlwifi-firmware.txt"
+            ],
+            "spdx": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          },
+          "notes": "From Vendor's realtek/rtlwifi_linux_mac80211_0019.0320.2014V628 driver"
+        }
+      ]
+    },
+    {
+      "driver": "rtl8822be",
+      "description": "Realtek 802.11n WLAN driver for RTL8822BE",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "rtlwifi/rtl8822befw.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.rtlwifi-firmware.txt for details.",
+            "files": [
+              "LICENCE.rtlwifi-firmware.txt"
+            ],
+            "spdx": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          },
+          "notes": "Sent to Larry Finger by Realtek engineer Ping-Ke Shih <pkshih@realtek.com>"
+        }
+      ]
+    },
+    {
+      "driver": "rtl8723bs",
+      "description": "Realtek 802.11n WLAN driver for RTL8723BS",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "rtlwifi/rtl8723bs_bt.bin"
+            }
+          ],
+          "links": [
+            {
+              "path": "rtlwifi/rtl8723bs_nic.bin",
+              "target": "rtl8723bu_nic.bin"
+            },
+            {
+              "path": "rtlwifi/rtl8723bs_ap_wowlan.bin",
+              "target": "rtl8723bu_ap_wowlan.bin"
+            },
+            {
+              "path": "rtlwifi/rtl8723bs_wowlan.bin",
+              "target": "rtl8723bu_wowlan.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.rtlwifi-firmware.txt for details.",
+            "files": [
+              "LICENCE.rtlwifi-firmware.txt"
+            ],
+            "spdx": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          },
+          "notes": "Firmware files extracted from data statements in Realtek driver\n      v4.3.5.5_12290.20140916_BTCOEX20140507-4E40."
+        }
+      ]
+    },
+    {
+      "driver": "rtl8xxxu",
+      "description": "Realtek 802.11n WLAN driver for RTL8XXX USB devices",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "rtlwifi/rtl8723aufw_A.bin"
+            },
+            {
+              "path": "rtlwifi/rtl8723aufw_B.bin"
+            },
+            {
+              "path": "rtlwifi/rtl8723aufw_B_NoBT.bin"
+            },
+            {
+              "path": "rtlwifi/rtl8723bu_nic.bin"
+            },
+            {
+              "path": "rtlwifi/rtl8723bu_wowlan.bin"
+            },
+            {
+              "path": "rtlwifi/rtl8723bu_ap_wowlan.bin"
+            },
+            {
+              "path": "rtlwifi/rtl8192eu_nic.bin",
+              "version": "35.7"
+            },
+            {
+              "path": "rtlwifi/rtl8192eu_wowlan.bin",
+              "version": "35.7"
+            },
+            {
+              "path": "rtlwifi/rtl8192eu_ap_wowlan.bin",
+              "version": "18.0"
+            },
+            {
+              "path": "rtlwifi/rtl8188fufw.bin"
+            },
+            {
+              "path": "rtlwifi/rtl8710bufw_SMIC.bin",
+              "version": "16.0"
+            },
+            {
+              "path": "rtlwifi/rtl8710bufw_UMC.bin",
+              "version": "16.0"
+            },
+            {
+              "path": "rtlwifi/rtl8188eufw.bin",
+              "version": "28.0"
+            },
+            {
+              "path": "rtlwifi/rtl8192fufw.bin",
+              "version": "7.3"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.rtlwifi-firmware.txt for details.",
+            "files": [
+              "LICENCE.rtlwifi-firmware.txt"
+            ],
+            "spdx": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          },
+          "notes": "rtl8723au taken from Realtek driver\n      rtl8723A_WiFi_linux_v4.1.3_6044.20121224\n      Firmware is embedded in the driver as data statements. This info\n      has been extracted into a binary file.\n\nrtl8723bu taken from Realtek driver\n      rtl8723BU_WiFi_linux_v4.3.16_14189.20150519_BTCOEX20150119-5844\n      Firmware is embedded in the driver as data statements. This info\n      has been extracted into a binary file.\n\nrtl8192eu taken from Realtek driver\n      rtl8192EU_WiFi_linux_v5.11.2.1-18-g8e7df912b.20210527_COEX20171113-0047\n      Firmware is embedded in the driver as data statements. This info\n      has been extracted into a binary file.\n\nrtl8188fu taken from Realtek driver\n      RTL8188FU_Linux_v4.3.23.6_20964.20170110\n      Firmware was embedded in the driver as data statements. This info\n      has been extracted into a binary file.\n\nrtl8188eu taken from Realtek driver version\n      v5.2.2.4_25483.20171222.\n      Firmware is embedded in the driver as data statements. This info\n      has been extracted into a binary file.\n\nrtl8192fu taken from Realtek driver version\n      v5.15.2-53-g9bfbc74cf.20230615_COEX20220422-2b07.\n      Firmware is embedded in the driver as data statements. This info\n      has been extracted into a binary file."
+        }
+      ]
+    }
+  ]
+}

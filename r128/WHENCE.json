@@ -1,0 +1,27 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "r128",
+      "description": "ATI Rage 128",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "r128/r128_cce.bin"
+            }
+          ],
+          "license": {
+            "text": "MIT",
+            "files": [
+              "MIT"
+            ],
+            "spdx": "MIT"
+          },
+          "notes": "Copyright 2000 Advanced Micro Devices, Inc.\n\nFound in decimal form in kernel source."
+        }
+      ]
+    }
+  ]
+}

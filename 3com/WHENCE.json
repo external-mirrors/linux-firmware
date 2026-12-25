@@ -1,0 +1,27 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "typhoon",
+      "description": "3cr990 series Typhoon",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "3com/typhoon.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.typhoon for details",
+            "files": [
+              "LICENCE.typhoon"
+            ],
+            "spdx": "LicenseRef-LICENCE.typhoon"
+          },
+          "notes": "Found in hex form in kernel source."
+        }
+      ]
+    }
+  ]
+}

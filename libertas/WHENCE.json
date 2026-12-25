@@ -1,0 +1,136 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "libertas",
+      "description": "Marvell Libertas fullmac-type 802.11b/g cards",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "libertas/cf8381.bin"
+            },
+            {
+              "path": "libertas/cf8381_helper.bin"
+            },
+            {
+              "path": "libertas/cf8385.bin"
+            },
+            {
+              "path": "libertas/cf8385_helper.bin"
+            },
+            {
+              "path": "libertas/gspi8682.bin"
+            },
+            {
+              "path": "libertas/gspi8682_helper.bin"
+            },
+            {
+              "path": "libertas/gspi8686_v9.bin"
+            },
+            {
+              "path": "libertas/gspi8686_v9_helper.bin"
+            },
+            {
+              "path": "libertas/gspi8688.bin"
+            },
+            {
+              "path": "libertas/gspi8688_helper.bin"
+            },
+            {
+              "path": "libertas/sd8385.bin"
+            },
+            {
+              "path": "libertas/sd8385_helper.bin"
+            },
+            {
+              "path": "libertas/sd8682.bin"
+            },
+            {
+              "path": "libertas/sd8682_helper.bin"
+            },
+            {
+              "path": "libertas/sd8686_v8.bin"
+            },
+            {
+              "path": "libertas/sd8686_v8_helper.bin"
+            },
+            {
+              "path": "libertas/sd8686_v9.bin"
+            },
+            {
+              "path": "libertas/sd8686_v9_helper.bin"
+            },
+            {
+              "path": "libertas/usb8388_v5.bin"
+            },
+            {
+              "path": "libertas/usb8388_v9.bin"
+            },
+            {
+              "path": "libertas/usb8682.bin"
+            },
+            {
+              "path": "mrvl/sd8688.bin"
+            },
+            {
+              "path": "mrvl/sd8688_helper.bin"
+            }
+          ],
+          "links": [
+            {
+              "path": "libertas/sd8688.bin",
+              "target": "../mrvl/sd8688.bin"
+            },
+            {
+              "path": "libertas/sd8688_helper.bin",
+              "target": "../mrvl/sd8688_helper.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.Marvell for details.",
+            "files": [
+              "LICENCE.Marvell"
+            ],
+            "spdx": "LicenseRef-LICENCE.Marvell"
+          },
+          "notes": "Extracted from Linux driver tarballs downloaded from Marvell's\n\"Extranet\" with permission."
+        }
+      ]
+    },
+    {
+      "driver": "libertas",
+      "description": "Marvell Libertas 802.11b/g cards, OLPC firmware",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "libertas/lbtf_sdio.bin",
+              "version": "9.0.7.p4"
+            },
+            {
+              "path": "lbtf_usb.bin",
+              "architectures": [
+                "all"
+              ],
+              "version": "5.132.3.p1"
+            },
+            {
+              "path": "libertas/usb8388_olpc.bin",
+              "version": "5.110.22.p23"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.OLPC for details.",
+            "files": [
+              "LICENCE.OLPC"
+            ],
+            "spdx": "LicenseRef-LICENCE.OLPC"
+          },
+          "notes": "Available from http://dev.laptop.org/pub/firmware/libertas/"
+        }
+      ]
+    }
+  ]
+}

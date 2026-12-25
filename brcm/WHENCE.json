@@ -1,0 +1,428 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "BCM-0bb4-0306",
+      "description": "Cypress Bluetooth firmware for HTC Vive",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "brcm/BCM-0bb4-0306.hcd"
+            }
+          ],
+          "links": [
+            {
+              "path": "brcm/BCM-0a5c-6410.hcd",
+              "target": "BCM-0bb4-0306.hcd"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.cypress for details.",
+            "files": [
+              "LICENCE.cypress"
+            ],
+            "spdx": "LicenseRef-LICENCE.cypress"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "brcmsmac",
+      "description": "Broadcom 802.11n softmac wireless LAN driver.",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "brcm/bcm43xx-0.fw"
+            },
+            {
+              "path": "brcm/bcm43xx_hdr-0.fw",
+              "version": "610.812"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.broadcom-bcm43xx for details.",
+            "files": [
+              "LICENCE.broadcom-bcm43xx"
+            ],
+            "spdx": "LicenseRef-LICENCE.broadcom-bcm43xx"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "brcmfmac",
+      "description": "Broadcom 802.11n fullmac wireless LAN driver.",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "brcm/bcm4329-fullmac-4.bin"
+            },
+            {
+              "path": "brcm/brcmfmac43236b.bin"
+            },
+            {
+              "path": "brcm/brcmfmac4329-sdio.bin"
+            },
+            {
+              "path": "brcm/brcmfmac4330-sdio.bin"
+            },
+            {
+              "path": "brcm/brcmfmac4334-sdio.bin"
+            },
+            {
+              "path": "brcm/brcmfmac4335-sdio.bin"
+            },
+            {
+              "path": "brcm/brcmfmac43241b0-sdio.bin"
+            },
+            {
+              "path": "brcm/brcmfmac43241b4-sdio.bin"
+            },
+            {
+              "path": "brcm/brcmfmac43241b5-sdio.bin"
+            },
+            {
+              "path": "brcm/brcmfmac43242a.bin"
+            },
+            {
+              "path": "brcm/brcmfmac43143.bin"
+            },
+            {
+              "path": "brcm/brcmfmac43143-sdio.bin"
+            },
+            {
+              "path": "brcm/brcmfmac43430a0-sdio.bin"
+            },
+            {
+              "path": "brcm/brcmfmac4350c2-pcie.bin"
+            },
+            {
+              "path": "brcm/brcmfmac4350-pcie.bin"
+            },
+            {
+              "path": "brcm/brcmfmac43569.bin"
+            },
+            {
+              "path": "brcm/brcmfmac4358-pcie.bin"
+            },
+            {
+              "path": "brcm/brcmfmac43602-pcie.bin"
+            },
+            {
+              "path": "brcm/brcmfmac43602-pcie.ap.bin"
+            },
+            {
+              "path": "brcm/brcmfmac4366b-pcie.bin"
+            },
+            {
+              "path": "brcm/brcmfmac4366c-pcie.bin"
+            },
+            {
+              "path": "brcm/brcmfmac4371-pcie.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.broadcom-bcm43xx for details.",
+            "files": [
+              "LICENCE.broadcom-bcm43xx"
+            ],
+            "spdx": "LicenseRef-LICENCE.broadcom-bcm43xx"
+          }
+        },
+        {
+          "files": [
+            {
+              "path": "brcm/brcmfmac4373.bin"
+            },
+            {
+              "path": "brcm/brcmfmac4354-sdio.nvidia,p2371-2180.txt"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.cypress for details.",
+            "files": [
+              "LICENCE.cypress"
+            ],
+            "spdx": "LicenseRef-LICENCE.cypress"
+          }
+        },
+        {
+          "files": [
+            {
+              "path": "brcm/brcmfmac43241b4-sdio.Advantech-MICA-071.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43241b4-sdio.Intel Corp.-VALLEYVIEW C0 PLATFORM.txt"
+            },
+            {
+              "path": "brcm/brcmfmac4330-sdio.Prowise-PT301.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43340-sdio.Insyde-VESPA2.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43340-sdio.ASUSTeK COMPUTER INC.-TF103CE.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43340-sdio.meegopad-t08.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43340-sdio.pov-tab-p1006w-data.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43340-sdio.predia-basic.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43362-sdio.ASUSTeK COMPUTER INC.-ME176C.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43362-sdio.WC121.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43362-sdio.cubietech,cubietruck.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43430a0-sdio.ilife-S806.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43430a0-sdio.jumper-ezpad-mini3.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43430a0-sdio.ONDA-V80 PLUS.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43430-sdio.AP6212.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43430-sdio.Hampoo-D2D3_Vi8A1.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43430-sdio.ilife-S806.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43430-sdio.MUR1DX.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43430-sdio.raspberrypi,3-model-b.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43455-sdio.acepc-t8.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43455-sdio.raspberrypi,3-model-b-plus.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43455-sdio.raspberrypi,4-model-b.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43455-sdio.MINIX-NEO Z83-4.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43455-sdio.Radxa-ROCK Pi X.txt"
+            },
+            {
+              "path": "brcm/brcmfmac4356-pcie.gpd-win-pocket.txt"
+            },
+            {
+              "path": "brcm/brcmfmac4356-pcie.Intel Corporation-CHERRYVIEW D1 PLATFORM.txt"
+            },
+            {
+              "path": "brcm/brcmfmac4356-pcie.Xiaomi Inc-Mipad2.txt"
+            },
+            {
+              "path": "brcm/brcmfmac4356-sdio.AP6356S.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43455-sdio.AW-CM256SM.txt"
+            }
+          ],
+          "links": [
+            {
+              "path": "brcm/brcmfmac43362-sdio.kobo,aura.txt",
+              "target": "brcmfmac43362-sdio.WC121.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43362-sdio.kobo,tolino-shine2hd.txt",
+              "target": "brcmfmac43362-sdio.WC121.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43362-sdio.lemaker,bananapro.txt",
+              "target": "brcmfmac43362-sdio.cubietech,cubietruck.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43430-sdio.sinovoip,bpi-m2-plus.txt",
+              "target": "brcmfmac43430-sdio.AP6212.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43430-sdio.sinovoip,bpi-m2-zero.txt",
+              "target": "brcmfmac43430-sdio.AP6212.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43430-sdio.sinovoip,bpi-m2-ultra.txt",
+              "target": "brcmfmac43430-sdio.AP6212.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43430-sdio.sinovoip,bpi-m3.txt",
+              "target": "brcmfmac43430-sdio.AP6212.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43430-sdio.sinovoip,bananapi-m64.txt",
+              "target": "brcmfmac43430-sdio.AP6212.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43430-sdio.friendlyarm,nanopi-neo4.txt",
+              "target": "brcmfmac43430-sdio.AP6212.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43430-sdio.friendlyarm,nanopi-r1.txt",
+              "target": "brcmfmac43430-sdio.AP6212.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43430-sdio.starfive,visionfive-v1.txt",
+              "target": "brcmfmac43430-sdio.AP6212.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43430-sdio.beagle,beaglev-starlight-jh7100-a1.txt",
+              "target": "brcmfmac43430-sdio.AP6212.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43430-sdio.beagle,beaglev-starlight-jh7100-r0.txt",
+              "target": "brcmfmac43430-sdio.AP6212.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43430-sdio.ultrapower,taiqicat-a01.txt",
+              "target": "brcmfmac43430-sdio.AP6212.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43430-sdio.raspberrypi,model-zero-w.txt",
+              "target": "brcmfmac43430-sdio.raspberrypi,3-model-b.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43430-sdio.raspberrypi,model-zero-2-w.txt",
+              "target": "brcmfmac43430-sdio.raspberrypi,3-model-b.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43455-sdio.raspberrypi,3-model-a-plus.txt",
+              "target": "brcmfmac43455-sdio.raspberrypi,3-model-b-plus.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43455-sdio.raspberrypi,4-compute-module.txt",
+              "target": "brcmfmac43455-sdio.raspberrypi,4-model-b.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43455-sdio.raspberrypi,5-model-b.txt",
+              "target": "brcmfmac43455-sdio.raspberrypi,4-model-b.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43455-sdio.raspberrypi,5-model-b-d0.txt",
+              "target": "brcmfmac43455-sdio.raspberrypi,4-model-b.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43455-sdio.raspberrypi,500.txt",
+              "target": "brcmfmac43455-sdio.raspberrypi,4-model-b.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43455-sdio.raspberrypi,5-compute-module.txt",
+              "target": "brcmfmac43455-sdio.raspberrypi,4-model-b.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43455-sdio.Raspberry Pi Foundation-Raspberry Pi 4 Model B.txt",
+              "target": "brcmfmac43455-sdio.raspberrypi,4-model-b.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43455-sdio.Raspberry Pi Foundation-Raspberry Pi Compute Module 4.txt",
+              "target": "brcmfmac43455-sdio.raspberrypi,4-model-b.txt"
+            },
+            {
+              "path": "brcm/brcmfmac4356-sdio.firefly,firefly-rk3399.txt",
+              "target": "brcmfmac4356-sdio.AP6356S.txt"
+            },
+            {
+              "path": "brcm/brcmfmac4356-sdio.friendlyarm,nanopi-m4.txt",
+              "target": "brcmfmac4356-sdio.AP6356S.txt"
+            },
+            {
+              "path": "brcm/brcmfmac4356-sdio.friendlyarm,nanopc-t4.txt",
+              "target": "brcmfmac4356-sdio.AP6356S.txt"
+            },
+            {
+              "path": "brcm/brcmfmac4356-sdio.graperain,g3568-v2.txt",
+              "target": "brcmfmac4356-sdio.AP6356S.txt"
+            },
+            {
+              "path": "brcm/brcmfmac4356-sdio.khadas,vim2.txt",
+              "target": "brcmfmac4356-sdio.AP6356S.txt"
+            },
+            {
+              "path": "brcm/brcmfmac4356-sdio.vamrs,rock960.txt",
+              "target": "brcmfmac4356-sdio.AP6356S.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43455-sdio.beagle,am5729-beagleboneai.txt",
+              "target": "brcmfmac43455-sdio.AW-CM256SM.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43455-sdio.khadas,vim.txt",
+              "target": "brcmfmac43455-sdio.AW-CM256SM.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43455-sdio.pine64,pinebook-pro.txt",
+              "target": "brcmfmac43455-sdio.AW-CM256SM.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43455-sdio.pine64,pinenote-v1.1.txt",
+              "target": "brcmfmac43455-sdio.AW-CM256SM.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43455-sdio.pine64,pinenote-v1.2.txt",
+              "target": "brcmfmac43455-sdio.AW-CM256SM.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43455-sdio.pine64,pinephone-pro.txt",
+              "target": "brcmfmac43455-sdio.AW-CM256SM.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43455-sdio.pine64,quartz64-a.txt",
+              "target": "brcmfmac43455-sdio.AW-CM256SM.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43455-sdio.pine64,quartz64-b.txt",
+              "target": "brcmfmac43455-sdio.AW-CM256SM.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43455-sdio.pine64,rockpro64-v2.0.txt",
+              "target": "brcmfmac43455-sdio.AW-CM256SM.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43455-sdio.pine64,rockpro64-v2.1.txt",
+              "target": "brcmfmac43455-sdio.AW-CM256SM.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43455-sdio.pine64,soquartz-model-a.txt",
+              "target": "brcmfmac43455-sdio.AW-CM256SM.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43455-sdio.pine64,soquartz-cm4io.txt",
+              "target": "brcmfmac43455-sdio.AW-CM256SM.txt"
+            },
+            {
+              "path": "brcm/brcmfmac43455-sdio.pine64,soquartz-blade.txt",
+              "target": "brcmfmac43455-sdio.AW-CM256SM.txt"
+            }
+          ],
+          "license": {
+            "text": "GPLv2. See GPL-2.0 for details.",
+            "files": [
+              "GPL-2.0"
+            ],
+            "spdx": "GPL-2.0-only"
+          }
+        }
+      ]
+    }
+  ]
+}

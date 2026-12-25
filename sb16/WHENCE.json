@@ -1,0 +1,36 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "snd-sb16-csp",
+      "description": "Sound Blaster 16/AWE CSP support",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "sb16/mulaw_main.csp"
+            },
+            {
+              "path": "sb16/alaw_main.csp"
+            },
+            {
+              "path": "sb16/ima_adpcm_init.csp"
+            },
+            {
+              "path": "sb16/ima_adpcm_playback.csp"
+            },
+            {
+              "path": "sb16/ima_adpcm_capture.csp"
+            }
+          ],
+          "license": {
+            "text": "Allegedly GPLv2+, but no source visible. Marked:\n/*\n *  Copyright (c) 1994 Creative Technology Ltd.\n *  Microcode files for SB16 Advanced Signal Processor\n */",
+            "spdx": "GPL-2.0-or-later"
+          },
+          "notes": "Found in hex form in kernel source."
+        }
+      ]
+    }
+  ]
+}

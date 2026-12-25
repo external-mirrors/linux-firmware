@@ -1,0 +1,41 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "ene-ub6250",
+      "description": "ENE UB6250 SD card reader driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "ene-ub6250/sd_init1.bin"
+            },
+            {
+              "path": "ene-ub6250/sd_init2.bin"
+            },
+            {
+              "path": "ene-ub6250/sd_rdwr.bin"
+            },
+            {
+              "path": "ene-ub6250/ms_init.bin"
+            },
+            {
+              "path": "ene-ub6250/msp_rdwr.bin"
+            },
+            {
+              "path": "ene-ub6250/ms_rdwr.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.ene_firmware for details.",
+            "files": [
+              "LICENCE.ene_firmware"
+            ],
+            "spdx": "ISC"
+          }
+        }
+      ]
+    }
+  ]
+}

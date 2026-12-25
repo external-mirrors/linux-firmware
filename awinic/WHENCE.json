@@ -1,0 +1,58 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "aw88399",
+      "description": "awinic SmartK AMP driver.",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "awinic/aw88399_acf_17aa380a.bin",
+              "version": "1.0"
+            },
+            {
+              "path": "awinic/aw88399_acf_17aa3906.bin",
+              "version": "1.0"
+            },
+            {
+              "path": "awinic/aw88399_acf_17aa3907.bin",
+              "version": "1.0"
+            },
+            {
+              "path": "awinic/aw88399_acf_17aa3927.bin",
+              "version": "1.0"
+            },
+            {
+              "path": "awinic/aw88399_acf_17aa3928.bin",
+              "version": "1.0"
+            },
+            {
+              "path": "awinic/aw88399_acf_17aa3936.bin",
+              "version": "1.0"
+            },
+            {
+              "path": "awinic/aw88399_acf_17aa3937.bin",
+              "version": "1.0"
+            },
+            {
+              "path": "awinic/aw88399_acf_17aa3938.bin",
+              "version": "1.0"
+            },
+            {
+              "path": "awinic/aw88399_acf_17aa3939.bin",
+              "version": "1.0"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.awinic for details.",
+            "files": [
+              "LICENSE.awinic"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

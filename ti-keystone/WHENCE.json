@@ -1,0 +1,26 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "knav_qmss_queue",
+      "description": "TI Keystone 2 QMSS driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "ti-keystone/ks2_qmss_pdsp_acc48_k2_le_1_0_0_9.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.ti-keystone for details.",
+            "files": [
+              "LICENCE.ti-keystone"
+            ],
+            "spdx": "LicenseRef-LICENCE.ti-keystone"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2370 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "ti-vpe",
+      "description": "Texas Instruments V4L2 driver for Video Processing Engine",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "ti/vpdma-1b8.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.ti-tspa for details.",
+            "files": [
+              "LICENCE.ti-tspa"
+            ],
+            "spdx": "LicenseRef-LICENCE.ti-tspa"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "ti-tac5xx2",
+      "description": "tac5572 firmware",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "ti/audio/tac5572/5572-0EB5-2-FF.bin"
+            },
+            {
+              "path": "ti/audio/tac5572/5572-0EB6-2-FF.bin"
+            },
+            {
+              "path": "ti/audio/tac5572/5572-0EB7-2-FF.bin"
+            },
+            {
+              "path": "ti/audio/tac5572/5572-0EB8-2-FF.bin"
+            },
+            {
+              "path": "ti/audio/tac5572/5572-0EB9-2-FF.bin"
+            },
+            {
+              "path": "ti/audio/tac5572/5572-0EC0-2-FF.bin"
+            },
+            {
+              "path": "ti/audio/tac5572/5572-0EC1-2-FF.bin"
+            },
+            {
+              "path": "ti/audio/tac5572/5572-0EC2-2-FF.bin"
+            },
+            {
+              "path": "ti/audio/tac5572/5572-0EC3-2-FF.bin"
+            },
+            {
+              "path": "ti/audio/tac5572/5572-0EC4-2-FF.bin"
+            },
+            {
+              "path": "ti/audio/tac5572/5572-0EC8-2-FF.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. LICENCE.ti-tspa for details. Marked:",
+            "spdx": "LicenseRef-LICENCE.ti-tspa"
+          },
+          "notes": "Copyright (C) 2026 Texas Instruments"
+        }
+      ]
+    },
+    {
+      "driver": "ti-tas257x",
+      "description": "tas257x firmware",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "ti/audio/tas257x/tas2573-2amp-reg.bin"
+            },
+            {
+              "path": "ti/audio/tas257x/tas2572-1-1amp-reg.bin"
+            },
+            {
+              "path": "ti/audio/tas257x/tas2572-2-1amp-reg.bin"
+            },
+            {
+              "path": "ti/audio/tas257x/tas2572-3-1amp-reg.bin"
+            },
+            {
+              "path": "ti/audio/tas257x/tas2572-3amp-reg.bin"
+            },
+            {
+              "path": "ti/audio/tas257x/tas257x-1amp-reg.bin"
+            }
+          ],
+          "links": [
+            {
+              "path": "tas2573-2amp-reg.bin",
+              "target": "ti/audio/tas257x/tas2573-2amp-reg.bin"
+            },
+            {
+              "path": "tas2572-1-1amp-reg.bin",
+              "target": "ti/audio/tas257x/tas2572-1-1amp-reg.bin"
+            },
+            {
+              "path": "tas2572-2-1amp-reg.bin",
+              "target": "ti/audio/tas257x/tas2572-2-1amp-reg.bin"
+            },
+            {
+              "path": "tas2572-3-1amp-reg.bin",
+              "target": "ti/audio/tas257x/tas2572-3-1amp-reg.bin"
+            },
+            {
+              "path": "tas2572-3amp-reg.bin",
+              "target": "ti/audio/tas257x/tas2572-3amp-reg.bin"
+            },
+            {
+              "path": "tas257x-1amp-reg.bin",
+              "target": "ti/audio/tas257x/tas257x-1amp-reg.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.ti-tspa for details. Marked:\n\t Copyright (C) 2023 - 2026 Texas Instruments",
+            "spdx": "LicenseRef-LICENCE.ti-tspa"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "ti-tas2781",
+      "description": "tas2781 firmware",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "ti/audio/tas2781/TAS2XXX0C94.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX0C95.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX0C96.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX0C97.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX10A40.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX10A41.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX11540.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX11541.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX12040.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX12041.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX12140.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX12141.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX13840.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX13841.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX13940.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX13941.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX13A40.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX13A41.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX1EB30.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX1EB31.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX2234.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX2326.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX387D.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX387E.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX387F.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX3880.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX3881.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX3882.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX3884.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX3886.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX38A5.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX38A7.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX38A8.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX38B8.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX38B9.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX38BA.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX38BB.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX38BE.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX38BF.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX38C3.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX38CB.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX38CD.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX38D3.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX38D4.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX38D5.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX38D6.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX38DF.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX38E0.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX38FD.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX391F.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX3920.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX3E300.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX3E301.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX3EE00.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX3EE01.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX3EF00.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX3EF01.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX3F000.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX3F001.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX3F100.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX3F101.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX3F200.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX3F201.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX3F300.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX3F301.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX8C70.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX8C71.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX8C72.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX8D8E.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX8DAA.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX8DE8.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX8DE9.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX8E17.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX8E19.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX8E1C.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX8E8A.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX8ED5.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX8ED6.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX8ED7.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX8ED8.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX8ED9.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX8EDA.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX8F40.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX8F41.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX8F42.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX8F62.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX8F7E.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX8F94.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TAS2XXX8F95.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TXNW2781RCA0.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TXNW2781RCA1.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TIAS2781RCA2.bin"
+            },
+            {
+              "path": "ti/audio/tas2781/TIAS2781RCA4.bin"
+            }
+          ],
+          "links": [
+            {
+              "path": "TAS2XXX0C94.bin",
+              "target": "ti/audio/tas2781/TAS2XXX0C94.bin"
+            },
+            {
+              "path": "TAS2XXX0C95.bin",
+              "target": "ti/audio/tas2781/TAS2XXX0C95.bin"
+            },
+            {
+              "path": "TAS2XXX0C96.bin",
+              "target": "ti/audio/tas2781/TAS2XXX0C96.bin"
+            },
+            {
+              "path": "TAS2XXX0C97.bin",
+              "target": "ti/audio/tas2781/TAS2XXX0C97.bin"
+            },
+            {
+              "path": "TAS2XXX103C8DE80.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8DE8.bin"
+            },
+            {
+              "path": "TAS2XXX103C8DE81.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8DE8.bin"
+            },
+            {
+              "path": "TAS2XXX103C8DE90.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8DE9.bin"
+            },
+            {
+              "path": "TAS2XXX103C8DE91.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8DE9.bin"
+            },
+            {
+              "path": "TAS2XXX103C8DE8-0.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8DE8.bin"
+            },
+            {
+              "path": "TAS2XXX103C8DE8-1.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8DE8.bin"
+            },
+            {
+              "path": "TAS2XXX103C8DE9-0.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8DE9.bin"
+            },
+            {
+              "path": "TAS2XXX103C8DE9-1.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8DE9.bin"
+            },
+            {
+              "path": "TAS2XXX10A40.bin",
+              "target": "ti/audio/tas2781/TAS2XXX10A40.bin"
+            },
+            {
+              "path": "TAS2XXX10A41.bin",
+              "target": "ti/audio/tas2781/TAS2XXX10A41.bin"
+            },
+            {
+              "path": "TAS2XXX11540.bin",
+              "target": "ti/audio/tas2781/TAS2XXX11540.bin"
+            },
+            {
+              "path": "TAS2XXX11541.bin",
+              "target": "ti/audio/tas2781/TAS2XXX11541.bin"
+            },
+            {
+              "path": "TAS2XXX12040.bin",
+              "target": "ti/audio/tas2781/TAS2XXX12040.bin"
+            },
+            {
+              "path": "TAS2XXX12041.bin",
+              "target": "ti/audio/tas2781/TAS2XXX12041.bin"
+            },
+            {
+              "path": "TAS2XXX12140.bin",
+              "target": "ti/audio/tas2781/TAS2XXX12140.bin"
+            },
+            {
+              "path": "TAS2XXX12141.bin",
+              "target": "ti/audio/tas2781/TAS2XXX12141.bin"
+            },
+            {
+              "path": "TAS2XXX13840.bin",
+              "target": "ti/audio/tas2781/TAS2XXX13840.bin"
+            },
+            {
+              "path": "TAS2XXX13841.bin",
+              "target": "ti/audio/tas2781/TAS2XXX13841.bin"
+            },
+            {
+              "path": "TAS2XXX13940.bin",
+              "target": "ti/audio/tas2781/TAS2XXX13940.bin"
+            },
+            {
+              "path": "TAS2XXX13941.bin",
+              "target": "ti/audio/tas2781/TAS2XXX13941.bin"
+            },
+            {
+              "path": "TAS2XXX13A40.bin",
+              "target": "ti/audio/tas2781/TAS2XXX13A40.bin"
+            },
+            {
+              "path": "TAS2XXX13A41.bin",
+              "target": "ti/audio/tas2781/TAS2XXX13A41.bin"
+            },
+            {
+              "path": "TAS2XXX1EB3.bin",
+              "target": "ti/audio/tas2781/TAS2XXX1EB30.bin"
+            },
+            {
+              "path": "TAS2XXX1EB30.bin",
+              "target": "ti/audio/tas2781/TAS2XXX1EB30.bin"
+            },
+            {
+              "path": "TAS2XXX1EB31.bin",
+              "target": "ti/audio/tas2781/TAS2XXX1EB31.bin"
+            },
+            {
+              "path": "TAS2XXX2234.bin",
+              "target": "ti/audio/tas2781/TAS2XXX2234.bin"
+            },
+            {
+              "path": "TAS2XXX2326.bin",
+              "target": "ti/audio/tas2781/TAS2XXX2326.bin"
+            },
+            {
+              "path": "TAS2XXX387D.bin",
+              "target": "ti/audio/tas2781/TAS2XXX387D.bin"
+            },
+            {
+              "path": "TAS2XXX387E.bin",
+              "target": "ti/audio/tas2781/TAS2XXX387E.bin"
+            },
+            {
+              "path": "TAS2XXX387F.bin",
+              "target": "ti/audio/tas2781/TAS2XXX387F.bin"
+            },
+            {
+              "path": "TAS2XXX3880.bin",
+              "target": "ti/audio/tas2781/TAS2XXX3880.bin"
+            },
+            {
+              "path": "TAS2XXX3881.bin",
+              "target": "ti/audio/tas2781/TAS2XXX3881.bin"
+            },
+            {
+              "path": "TAS2XXX3882.bin",
+              "target": "ti/audio/tas2781/TAS2XXX3882.bin"
+            },
+            {
+              "path": "TAS2XXX3884.bin",
+              "target": "ti/audio/tas2781/TAS2XXX3884.bin"
+            },
+            {
+              "path": "TAS2XXX3886.bin",
+              "target": "ti/audio/tas2781/TAS2XXX3886.bin"
+            },
+            {
+              "path": "TAS2XXX38A5.bin",
+              "target": "ti/audio/tas2781/TAS2XXX38A5.bin"
+            },
+            {
+              "path": "TAS2XXX38A7.bin",
+              "target": "ti/audio/tas2781/TAS2XXX38A7.bin"
+            },
+            {
+              "path": "TAS2XXX38A8.bin",
+              "target": "ti/audio/tas2781/TAS2XXX38A8.bin"
+            },
+            {
+              "path": "TAS2XXX38B8.bin",
+              "target": "ti/audio/tas2781/TAS2XXX38B8.bin"
+            },
+            {
+              "path": "TAS2XXX38B9.bin",
+              "target": "ti/audio/tas2781/TAS2XXX38B9.bin"
+            },
+            {
+              "path": "TAS2XXX38BA.bin",
+              "target": "ti/audio/tas2781/TAS2XXX38BA.bin"
+            },
+            {
+              "path": "TAS2XXX38BB.bin",
+              "target": "ti/audio/tas2781/TAS2XXX38BB.bin"
+            },
+            {
+              "path": "TAS2XXX38BE.bin",
+              "target": "ti/audio/tas2781/TAS2XXX38BE.bin"
+            },
+            {
+              "path": "TAS2XXX38BF.bin",
+              "target": "ti/audio/tas2781/TAS2XXX38BF.bin"
+            },
+            {
+              "path": "TAS2XXX38C3.bin",
+              "target": "ti/audio/tas2781/TAS2XXX38C3.bin"
+            },
+            {
+              "path": "TAS2XXX38CB.bin",
+              "target": "ti/audio/tas2781/TAS2XXX38CB.bin"
+            },
+            {
+              "path": "TAS2XXX38CD.bin",
+              "target": "ti/audio/tas2781/TAS2XXX38CD.bin"
+            },
+            {
+              "path": "TAS2XXX38D3.bin",
+              "target": "ti/audio/tas2781/TAS2XXX38D3.bin"
+            },
+            {
+              "path": "TAS2XXX38D4.bin",
+              "target": "ti/audio/tas2781/TAS2XXX38D4.bin"
+            },
+            {
+              "path": "TAS2XXX38D5.bin",
+              "target": "ti/audio/tas2781/TAS2XXX38D5.bin"
+            },
+            {
+              "path": "TAS2XXX38D6.bin",
+              "target": "ti/audio/tas2781/TAS2XXX38D6.bin"
+            },
+            {
+              "path": "TAS2XXX38DF.bin",
+              "target": "ti/audio/tas2781/TAS2XXX38DF.bin"
+            },
+            {
+              "path": "TAS2XXX38E0.bin",
+              "target": "ti/audio/tas2781/TAS2XXX38E0.bin"
+            },
+            {
+              "path": "TAS2XXX38FD.bin",
+              "target": "ti/audio/tas2781/TAS2XXX38FD.bin"
+            },
+            {
+              "path": "TAS2XXX391F.bin",
+              "target": "ti/audio/tas2781/TAS2XXX391F.bin"
+            },
+            {
+              "path": "TAS2XXX3920.bin",
+              "target": "ti/audio/tas2781/TAS2XXX3920.bin"
+            },
+            {
+              "path": "TAS2XXX3E300.bin",
+              "target": "ti/audio/tas2781/TAS2XXX3E300.bin"
+            },
+            {
+              "path": "TAS2XXX3E301.bin",
+              "target": "ti/audio/tas2781/TAS2XXX3E301.bin"
+            },
+            {
+              "path": "TAS2XXX3EE00.bin",
+              "target": "ti/audio/tas2781/TAS2XXX3EE00.bin"
+            },
+            {
+              "path": "TAS2XXX3EE01.bin",
+              "target": "ti/audio/tas2781/TAS2XXX3EE01.bin"
+            },
+            {
+              "path": "TAS2XXX3EF00.bin",
+              "target": "ti/audio/tas2781/TAS2XXX3EF00.bin"
+            },
+            {
+              "path": "TAS2XXX3EF01.bin",
+              "target": "ti/audio/tas2781/TAS2XXX3EF01.bin"
+            },
+            {
+              "path": "TAS2XXX3F000.bin",
+              "target": "ti/audio/tas2781/TAS2XXX3F000.bin"
+            },
+            {
+              "path": "TAS2XXX3F001.bin",
+              "target": "ti/audio/tas2781/TAS2XXX3F001.bin"
+            },
+            {
+              "path": "TAS2XXX3F100.bin",
+              "target": "ti/audio/tas2781/TAS2XXX3F100.bin"
+            },
+            {
+              "path": "TAS2XXX3F101.bin",
+              "target": "ti/audio/tas2781/TAS2XXX3F101.bin"
+            },
+            {
+              "path": "TAS2XXX3F200.bin",
+              "target": "ti/audio/tas2781/TAS2XXX3F200.bin"
+            },
+            {
+              "path": "TAS2XXX3F201.bin",
+              "target": "ti/audio/tas2781/TAS2XXX3F201.bin"
+            },
+            {
+              "path": "TAS2XXX3F300.bin",
+              "target": "ti/audio/tas2781/TAS2XXX3F300.bin"
+            },
+            {
+              "path": "TAS2XXX3F301.bin",
+              "target": "ti/audio/tas2781/TAS2XXX3F301.bin"
+            },
+            {
+              "path": "TAS2XXX8C70.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8C70.bin"
+            },
+            {
+              "path": "TAS2XXX8C71.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8C71.bin"
+            },
+            {
+              "path": "TAS2XXX8C72.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8C72.bin"
+            },
+            {
+              "path": "TAS2XXX8D8E.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8D8E.bin"
+            },
+            {
+              "path": "TAS2XXX8DAA.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8DAA.bin"
+            },
+            {
+              "path": "TAS2XXX8DE8.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8DE8.bin"
+            },
+            {
+              "path": "TAS2XXX8DE9.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8DE9.bin"
+            },
+            {
+              "path": "TAS2XXX8DE80.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8DE8.bin"
+            },
+            {
+              "path": "TAS2XXX8DE81.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8DE8.bin"
+            },
+            {
+              "path": "TAS2XXX8DE8-0.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8DE8.bin"
+            },
+            {
+              "path": "TAS2XXX8DE8-1.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8DE8.bin"
+            },
+            {
+              "path": "TAS2XXX8DE90.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8DE9.bin"
+            },
+            {
+              "path": "TAS2XXX8DE91.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8DE9.bin"
+            },
+            {
+              "path": "TAS2XXX8DE9-0.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8DE9.bin"
+            },
+            {
+              "path": "TAS2XXX8DE9-1.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8DE9.bin"
+            },
+            {
+              "path": "TAS2XXX8E17.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8E17.bin"
+            },
+            {
+              "path": "TAS2XXX8E19.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8E19.bin"
+            },
+            {
+              "path": "TAS2XXX8E1C.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8E1C.bin"
+            },
+            {
+              "path": "TAS2XXX8E8A.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8E8A.bin"
+            },
+            {
+              "path": "TAS2XXX8ED5.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8ED5.bin"
+            },
+            {
+              "path": "TAS2XXX8ED5-0.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8ED5.bin"
+            },
+            {
+              "path": "TAS2XXX8ED5-1.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8ED5.bin"
+            },
+            {
+              "path": "TAS2XXX8ED6.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8ED6.bin"
+            },
+            {
+              "path": "TAS2XXX8ED6-0.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8ED6.bin"
+            },
+            {
+              "path": "TAS2XXX8ED6-1.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8ED6.bin"
+            },
+            {
+              "path": "TAS2XXX8ED7.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8ED7.bin"
+            },
+            {
+              "path": "TAS2XXX8ED7-0.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8ED7.bin"
+            },
+            {
+              "path": "TAS2XXX8ED7-1.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8ED7.bin"
+            },
+            {
+              "path": "TAS2XXX8ED8.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8ED8.bin"
+            },
+            {
+              "path": "TAS2XXX8ED8-0.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8ED8.bin"
+            },
+            {
+              "path": "TAS2XXX8ED8-1.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8ED8.bin"
+            },
+            {
+              "path": "TAS2XXX8ED9.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8ED9.bin"
+            },
+            {
+              "path": "TAS2XXX8ED9-0.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8ED9.bin"
+            },
+            {
+              "path": "TAS2XXX8ED9-1.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8ED9.bin"
+            },
+            {
+              "path": "TAS2XXX8EDA.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8EDA.bin"
+            },
+            {
+              "path": "TAS2XXX8EDA-0.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8EDA.bin"
+            },
+            {
+              "path": "TAS2XXX8EDA-1.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8EDA.bin"
+            },
+            {
+              "path": "TAS2XXX8F40.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8F40.bin"
+            },
+            {
+              "path": "TAS2XXX8F41.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8F41.bin"
+            },
+            {
+              "path": "TAS2XXX8F42.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8F42.bin"
+            },
+            {
+              "path": "TAS2XXX8F62.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8F62.bin"
+            },
+            {
+              "path": "TAS2XXX8F7E.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8F7E.bin"
+            },
+            {
+              "path": "TAS2XXX8F94.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8F94.bin"
+            },
+            {
+              "path": "TAS2XXX8F95.bin",
+              "target": "ti/audio/tas2781/TAS2XXX8F95.bin"
+            },
+            {
+              "path": "TIAS2781RCA2.bin",
+              "target": "ti/audio/tas2781/TIAS2781RCA2.bin"
+            },
+            {
+              "path": "TIAS2781RCA4.bin",
+              "target": "ti/audio/tas2781/TIAS2781RCA4.bin"
+            },
+            {
+              "path": "TXNW2781RCA1.bin",
+              "target": "ti/audio/tas2781/TXNW2781RCA0.bin"
+            },
+            {
+              "path": "TXNW2781RCA0.bin",
+              "target": "ti/audio/tas2781/TXNW2781RCA1.bin"
+            },
+            {
+              "path": "TXNW2781RCA2.bin",
+              "target": "ti/audio/tas2781/TIAS2781RCA2.bin"
+            },
+            {
+              "path": "TXNW2781RCA4.bin",
+              "target": "ti/audio/tas2781/TIAS2781RCA4.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.ti-tspa for details. Marked:",
+            "spdx": "LicenseRef-LICENCE.ti-tspa"
+          },
+          "notes": "Copyright (C) 2023 - 2026 Texas Instruments"
+        }
+      ]
+    },
+    {
+      "driver": "ti-tas2783",
+      "description": "tas2783 firmware",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "ti/audio/tas2783/8EXX-X-9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EXX-X-A.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EXX-X-C.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EXX-X-D.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EF6-X-9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EF6-X-C.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1534-2-0x8.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1534-2-0xB.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/15E2-0-0x8.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/15E2-0-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/15E2-0-0xA.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/15E2-0-0xB.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/15E2-0-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/15E2-0-0xD.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/15E2-0-0xE.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/15E2-0-0xF.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/15E2-1-0x8.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/15E2-1-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/15E2-1-0xA.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/15E2-1-0xB.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/15E2-1-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/15E2-1-0xD.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/15E2-1-0xE.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/15E2-1-0xF.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/16F4-1-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/16F4-1-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1714-1-0x8.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1714-1-0xB.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1954-0-0-0x8.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1954-0-0-0xB.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1954-0-1-0x8.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1954-0-1-0xB.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1954-1-0-0x8.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1954-1-0-0xB.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1954-1-1-0x8.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1954-1-1-0xB.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1964-0-0-0x8.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1964-0-0-0xB.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1964-0-1-0x8.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1964-0-1-0xB.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1964-1-0-0x8.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1964-1-0-0xB.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1964-1-1-0x8.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1964-1-1-0xB.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1994-0-2-0xB.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1994-0-2-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1994-1-2-0xB.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1994-1-2-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1AC4-0-0-0x8.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1AC4-0-0-0xB.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1AC4-1-0-0x8.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1AC4-1-0-0xB.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1AD4-0-2-0xB.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1AD4-0-2-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1AD4-1-2-0xB.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1AD4-1-2-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1AD4-2-2-0xB.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1AD4-2-2-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1AD4-3-2-0xB.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1AD4-3-2-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1B04-0-2-0x8.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1B04-0-2-0xB.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1B04-1-2-0x8.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1B04-1-2-0xB.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1B94-0-0-0xB.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1B94-0-0-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1B94-1-0-0xB.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1B94-1-0-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1B94-2-0-0xB.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1B94-2-0-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1B94-3-0-0xB.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1B94-3-0-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1C64-0-0-0x8.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1C64-0-0-0xB.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1C64-1-0-0x8.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/1C64-1-0-0xB.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/3431-2-0x8.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/3431-2-0xB.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/35C1-1-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/35C1-1-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/35D1-1-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/35D1-1-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/35E1-1-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/35E1-1-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/36A1-1-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/36A1-1-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/36B1-1-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/36B1-1-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8E86-1-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8E86-1-0xA.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8E86-1-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8E86-1-0xD.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8E86-2-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8E86-2-0xA.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8E86-2-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8E86-2-0xD.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8E87-1-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8E87-1-0xA.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8E87-1-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8E87-1-0xD.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8E87-2-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8E87-2-0xA.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8E87-2-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8E87-2-0xD.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EA1-0-0-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EA1-0-0-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EA1-1-0-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EA1-1-0-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EA2-0-0-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EA2-0-0-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EA2-1-0-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EA2-1-0-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EA4-0-2-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EA4-0-2-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EA4-1-2-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EA4-1-2-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EA5-0-2-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EA5-0-2-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EA5-1-2-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EA5-1-2-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EA6-0-2-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EA6-0-2-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EA6-1-2-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EA6-1-2-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EA7-0-2-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EA7-0-2-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EA7-1-2-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EA7-1-2-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EA8-0-2-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EA8-0-2-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EA8-1-2-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EA8-1-2-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EB4-1-0xA.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EB4-1-0xD.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EB4-2-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EB4-2-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8ED0-1-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8ED0-2-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EF5-0-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EF5-0-0xA.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EF5-0-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EF5-0-0xD.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EF6-2-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8EF6-2-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8F6D-0-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8F6D-0-0xA.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8F6D-0-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8F6D-0-0xD.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8F7B-1-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8F7B-1-0xA.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8F7B-1-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8F7B-1-0xD.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8F7B-2-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8F7B-2-0xA.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8F7B-2-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8F7B-2-0xD.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8FA4-0-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8FA4-0-0xA.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8FA4-0-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8FA4-0-0xD.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8FA5-0-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8FA5-0-0xA.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8FA5-0-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8FA5-0-0xD.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8FF4-1-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8FF4-1-0xD.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8FF4-2-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8FF4-2-0xA.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8FF5-1-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8FF5-1-0xD.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8FF5-2-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8FF5-2-0xA.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8FF7-1-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/8FF7-2-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/9001-1-0xA.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/9001-1-0xD.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/9001-2-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/9001-2-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/9013-0-2-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/9013-0-2-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/9013-1-2-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/9013-1-2-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/9014-0-2-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/9014-0-2-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/9014-1-2-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/9014-1-2-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/9015-0-2-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/9015-0-2-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/9015-1-2-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/9015-1-2-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/9026-0-2-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/9026-0-2-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/9026-1-2-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/9026-1-2-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/9028-2-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/9028-2-0xD.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/9028-3-0x9.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/9028-3-0xA.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/9029-2-0xC.bin"
+            },
+            {
+              "path": "ti/audio/tas2783/9029-3-0x9.bin"
+            }
+          ],
+          "links": [
+            {
+              "path": "1534-2-0x8.bin",
+              "target": "ti/audio/tas2783/1534-2-0x8.bin"
+            },
+            {
+              "path": "1534-2-0xB.bin",
+              "target": "ti/audio/tas2783/1534-2-0xB.bin"
+            },
+            {
+              "path": "15E2-0-0x8.bin",
+              "target": "ti/audio/tas2783/15E2-0-0x8.bin"
+            },
+            {
+              "path": "15E2-0-0x9.bin",
+              "target": "ti/audio/tas2783/15E2-0-0x9.bin"
+            },
+            {
+              "path": "15E2-0-0xA.bin",
+              "target": "ti/audio/tas2783/15E2-0-0xA.bin"
+            },
+            {
+              "path": "15E2-0-0xB.bin",
+              "target": "ti/audio/tas2783/15E2-0-0xB.bin"
+            },
+            {
+              "path": "15E2-0-0xC.bin",
+              "target": "ti/audio/tas2783/15E2-0-0xC.bin"
+            },
+            {
+              "path": "15E2-0-0xD.bin",
+              "target": "ti/audio/tas2783/15E2-0-0xD.bin"
+            },
+            {
+              "path": "15E2-0-0xE.bin",
+              "target": "ti/audio/tas2783/15E2-0-0xE.bin"
+            },
+            {
+              "path": "15E2-0-0xF.bin",
+              "target": "ti/audio/tas2783/15E2-0-0xF.bin"
+            },
+            {
+              "path": "15E2-1-0x8.bin",
+              "target": "ti/audio/tas2783/15E2-1-0x8.bin"
+            },
+            {
+              "path": "15E2-1-0x9.bin",
+              "target": "ti/audio/tas2783/15E2-1-0x9.bin"
+            },
+            {
+              "path": "15E2-1-0xA.bin",
+              "target": "ti/audio/tas2783/15E2-1-0xA.bin"
+            },
+            {
+              "path": "15E2-1-0xB.bin",
+              "target": "ti/audio/tas2783/15E2-1-0xB.bin"
+            },
+            {
+              "path": "15E2-1-0xC.bin",
+              "target": "ti/audio/tas2783/15E2-1-0xC.bin"
+            },
+            {
+              "path": "15E2-1-0xD.bin",
+              "target": "ti/audio/tas2783/15E2-1-0xD.bin"
+            },
+            {
+              "path": "15E2-1-0xE.bin",
+              "target": "ti/audio/tas2783/15E2-1-0xE.bin"
+            },
+            {
+              "path": "15E2-1-0xF.bin",
+              "target": "ti/audio/tas2783/15E2-1-0xF.bin"
+            },
+            {
+              "path": "16F4-1-0x9.bin",
+              "target": "ti/audio/tas2783/16F4-1-0x9.bin"
+            },
+            {
+              "path": "16F4-1-0xC.bin",
+              "target": "ti/audio/tas2783/16F4-1-0xC.bin"
+            },
+            {
+              "path": "1714-1-0x8.bin",
+              "target": "ti/audio/tas2783/1714-1-0x8.bin"
+            },
+            {
+              "path": "1714-1-0xB.bin",
+              "target": "ti/audio/tas2783/1714-1-0xB.bin"
+            },
+            {
+              "path": "1954-0-0-0x8.bin",
+              "target": "ti/audio/tas2783/1954-0-0-0x8.bin"
+            },
+            {
+              "path": "1954-0-0-0xB.bin",
+              "target": "ti/audio/tas2783/1954-0-0-0xB.bin"
+            },
+            {
+              "path": "1954-0-1-0x8.bin",
+              "target": "ti/audio/tas2783/1954-0-1-0x8.bin"
+            },
+            {
+              "path": "1954-0-1-0xB.bin",
+              "target": "ti/audio/tas2783/1954-0-1-0xB.bin"
+            },
+            {
+              "path": "1954-1-0-0x8.bin",
+              "target": "ti/audio/tas2783/1954-1-0-0x8.bin"
+            },
+            {
+              "path": "1954-1-0-0xB.bin",
+              "target": "ti/audio/tas2783/1954-1-0-0xB.bin"
+            },
+            {
+              "path": "1954-1-1-0x8.bin",
+              "target": "ti/audio/tas2783/1954-1-1-0x8.bin"
+            },
+            {
+              "path": "1954-1-1-0xB.bin",
+              "target": "ti/audio/tas2783/1954-1-1-0xB.bin"
+            },
+            {
+              "path": "1964-0-0-0x8.bin",
+              "target": "ti/audio/tas2783/1964-0-0-0x8.bin"
+            },
+            {
+              "path": "1964-0-0-0xB.bin",
+              "target": "ti/audio/tas2783/1964-0-0-0xB.bin"
+            },
+            {
+              "path": "1964-0-1-0x8.bin",
+              "target": "ti/audio/tas2783/1964-0-1-0x8.bin"
+            },
+            {
+              "path": "1964-0-1-0xB.bin",
+              "target": "ti/audio/tas2783/1964-0-1-0xB.bin"
+            },
+            {
+              "path": "1964-1-0-0x8.bin",
+              "target": "ti/audio/tas2783/1964-1-0-0x8.bin"
+            },
+            {
+              "path": "1964-1-0-0xB.bin",
+              "target": "ti/audio/tas2783/1964-1-0-0xB.bin"
+            },
+            {
+              "path": "1964-1-1-0x8.bin",
+              "target": "ti/audio/tas2783/1964-1-1-0x8.bin"
+            },
+            {
+              "path": "1964-1-1-0xB.bin",
+              "target": "ti/audio/tas2783/1964-1-1-0xB.bin"
+            },
+            {
+              "path": "1994-0-2-0xB.bin",
+              "target": "ti/audio/tas2783/1994-0-2-0xB.bin"
+            },
+            {
+              "path": "1994-0-2-0xC.bin",
+              "target": "ti/audio/tas2783/1994-0-2-0xC.bin"
+            },
+            {
+              "path": "1994-1-2-0xB.bin",
+              "target": "ti/audio/tas2783/1994-1-2-0xB.bin"
+            },
+            {
+              "path": "1994-1-2-0xC.bin",
+              "target": "ti/audio/tas2783/1994-1-2-0xC.bin"
+            },
+            {
+              "path": "1AC4-0-0-0x8.bin",
+              "target": "ti/audio/tas2783/1AC4-0-0-0x8.bin"
+            },
+            {
+              "path": "1AC4-0-0-0xB.bin",
+              "target": "ti/audio/tas2783/1AC4-0-0-0xB.bin"
+            },
+            {
+              "path": "1AC4-1-0-0x8.bin",
+              "target": "ti/audio/tas2783/1AC4-1-0-0x8.bin"
+            },
+            {
+              "path": "1AC4-1-0-0xB.bin",
+              "target": "ti/audio/tas2783/1AC4-1-0-0xB.bin"
+            },
+            {
+              "path": "1AD4-0-2-0xB.bin",
+              "target": "ti/audio/tas2783/1AD4-0-2-0xB.bin"
+            },
+            {
+              "path": "1AD4-0-2-0xC.bin",
+              "target": "ti/audio/tas2783/1AD4-0-2-0xC.bin"
+            },
+            {
+              "path": "1AD4-1-2-0xB.bin",
+              "target": "ti/audio/tas2783/1AD4-1-2-0xB.bin"
+            },
+            {
+              "path": "1AD4-1-2-0xC.bin",
+              "target": "ti/audio/tas2783/1AD4-1-2-0xC.bin"
+            },
+            {
+              "path": "1AD4-2-2-0xB.bin",
+              "target": "ti/audio/tas2783/1AD4-2-2-0xB.bin"
+            },
+            {
+              "path": "1AD4-2-2-0xC.bin",
+              "target": "ti/audio/tas2783/1AD4-2-2-0xC.bin"
+            },
+            {
+              "path": "1AD4-3-2-0xB.bin",
+              "target": "ti/audio/tas2783/1AD4-3-2-0xB.bin"
+            },
+            {
+              "path": "1AD4-3-2-0xC.bin",
+              "target": "ti/audio/tas2783/1AD4-3-2-0xC.bin"
+            },
+            {
+              "path": "1B04-0-2-0x8.bin",
+              "target": "ti/audio/tas2783/1B04-0-2-0x8.bin"
+            },
+            {
+              "path": "1B04-0-2-0xB.bin",
+              "target": "ti/audio/tas2783/1B04-0-2-0xB.bin"
+            },
+            {
+              "path": "1B04-1-2-0x8.bin",
+              "target": "ti/audio/tas2783/1B04-1-2-0x8.bin"
+            },
+            {
+              "path": "1B04-1-2-0xB.bin",
+              "target": "ti/audio/tas2783/1B04-1-2-0xB.bin"
+            },
+            {
+              "path": "1B94-0-0-0xB.bin",
+              "target": "ti/audio/tas2783/1B94-0-0-0xB.bin"
+            },
+            {
+              "path": "1B94-0-0-0xC.bin",
+              "target": "ti/audio/tas2783/1B94-0-0-0xC.bin"
+            },
+            {
+              "path": "1B94-1-0-0xB.bin",
+              "target": "ti/audio/tas2783/1B94-1-0-0xB.bin"
+            },
+            {
+              "path": "1B94-1-0-0xC.bin",
+              "target": "ti/audio/tas2783/1B94-1-0-0xC.bin"
+            },
+            {
+              "path": "1B94-2-0-0xB.bin",
+              "target": "ti/audio/tas2783/1B94-2-0-0xB.bin"
+            },
+            {
+              "path": "1B94-2-0-0xC.bin",
+              "target": "ti/audio/tas2783/1B94-2-0-0xC.bin"
+            },
+            {
+              "path": "1B94-3-0-0xB.bin",
+              "target": "ti/audio/tas2783/1B94-3-0-0xB.bin"
+            },
+            {
+              "path": "1B94-3-0-0xC.bin",
+              "target": "ti/audio/tas2783/1B94-3-0-0xC.bin"
+            },
+            {
+              "path": "1C64-0-0-0x8.bin",
+              "target": "ti/audio/tas2783/1C64-0-0-0x8.bin"
+            },
+            {
+              "path": "1C64-0-0-0xB.bin",
+              "target": "ti/audio/tas2783/1C64-0-0-0xB.bin"
+            },
+            {
+              "path": "1C64-1-0-0x8.bin",
+              "target": "ti/audio/tas2783/1C64-1-0-0x8.bin"
+            },
+            {
+              "path": "1C64-1-0-0xB.bin",
+              "target": "ti/audio/tas2783/1C64-1-0-0xB.bin"
+            },
+            {
+              "path": "3431-2-0x8.bin",
+              "target": "ti/audio/tas2783/3431-2-0x8.bin"
+            },
+            {
+              "path": "3431-2-0xB.bin",
+              "target": "ti/audio/tas2783/3431-2-0xB.bin"
+            },
+            {
+              "path": "35C1-1-0x9.bin",
+              "target": "ti/audio/tas2783/35C1-1-0x9.bin"
+            },
+            {
+              "path": "35C1-1-0xC.bin",
+              "target": "ti/audio/tas2783/35C1-1-0xC.bin"
+            },
+            {
+              "path": "35D1-1-0x9.bin",
+              "target": "ti/audio/tas2783/35D1-1-0x9.bin"
+            },
+            {
+              "path": "35D1-1-0xC.bin",
+              "target": "ti/audio/tas2783/35D1-1-0xC.bin"
+            },
+            {
+              "path": "35E1-1-0x9.bin",
+              "target": "ti/audio/tas2783/35E1-1-0x9.bin"
+            },
+            {
+              "path": "35E1-1-0xC.bin",
+              "target": "ti/audio/tas2783/35E1-1-0xC.bin"
+            },
+            {
+              "path": "36A1-1-0x9.bin",
+              "target": "ti/audio/tas2783/36A1-1-0x9.bin"
+            },
+            {
+              "path": "36A1-1-0xC.bin",
+              "target": "ti/audio/tas2783/36A1-1-0xC.bin"
+            },
+            {
+              "path": "36B1-1-0x9.bin",
+              "target": "ti/audio/tas2783/36B1-1-0x9.bin"
+            },
+            {
+              "path": "36B1-1-0xC.bin",
+              "target": "ti/audio/tas2783/36B1-1-0xC.bin"
+            },
+            {
+              "path": "8E86-1-0x9.bin",
+              "target": "ti/audio/tas2783/8E86-1-0x9.bin"
+            },
+            {
+              "path": "8E86-1-0xA.bin",
+              "target": "ti/audio/tas2783/8E86-1-0xA.bin"
+            },
+            {
+              "path": "8E86-1-0xC.bin",
+              "target": "ti/audio/tas2783/8E86-1-0xC.bin"
+            },
+            {
+              "path": "8E86-1-0xD.bin",
+              "target": "ti/audio/tas2783/8E86-1-0xD.bin"
+            },
+            {
+              "path": "8E86-2-0x9.bin",
+              "target": "ti/audio/tas2783/8E86-2-0x9.bin"
+            },
+            {
+              "path": "8E86-2-0xA.bin",
+              "target": "ti/audio/tas2783/8E86-2-0xA.bin"
+            },
+            {
+              "path": "8E86-2-0xC.bin",
+              "target": "ti/audio/tas2783/8E86-2-0xC.bin"
+            },
+            {
+              "path": "8E86-2-0xD.bin",
+              "target": "ti/audio/tas2783/8E86-2-0xD.bin"
+            },
+            {
+              "path": "8E87-1-0x9.bin",
+              "target": "ti/audio/tas2783/8E87-1-0x9.bin"
+            },
+            {
+              "path": "8E87-1-0xA.bin",
+              "target": "ti/audio/tas2783/8E87-1-0xA.bin"
+            },
+            {
+              "path": "8E87-1-0xC.bin",
+              "target": "ti/audio/tas2783/8E87-1-0xC.bin"
+            },
+            {
+              "path": "8E87-1-0xD.bin",
+              "target": "ti/audio/tas2783/8E87-1-0xD.bin"
+            },
+            {
+              "path": "8E87-2-0x9.bin",
+              "target": "ti/audio/tas2783/8E87-2-0x9.bin"
+            },
+            {
+              "path": "8E87-2-0xA.bin",
+              "target": "ti/audio/tas2783/8E87-2-0xA.bin"
+            },
+            {
+              "path": "8E87-2-0xC.bin",
+              "target": "ti/audio/tas2783/8E87-2-0xC.bin"
+            },
+            {
+              "path": "8E87-2-0xD.bin",
+              "target": "ti/audio/tas2783/8E87-2-0xD.bin"
+            },
+            {
+              "path": "8EA1-0-0-0x9.bin",
+              "target": "ti/audio/tas2783/8EA1-0-0-0x9.bin"
+            },
+            {
+              "path": "8EA1-0-0-0xC.bin",
+              "target": "ti/audio/tas2783/8EA1-0-0-0xC.bin"
+            },
+            {
+              "path": "8EA1-1-0-0x9.bin",
+              "target": "ti/audio/tas2783/8EA1-1-0-0x9.bin"
+            },
+            {
+              "path": "8EA1-1-0-0xC.bin",
+              "target": "ti/audio/tas2783/8EA1-1-0-0xC.bin"
+            },
+            {
+              "path": "8EA2-0-0-0x9.bin",
+              "target": "ti/audio/tas2783/8EA2-0-0-0x9.bin"
+            },
+            {
+              "path": "8EA2-0-0-0xC.bin",
+              "target": "ti/audio/tas2783/8EA2-0-0-0xC.bin"
+            },
+            {
+              "path": "8EA2-1-0-0x9.bin",
+              "target": "ti/audio/tas2783/8EA2-1-0-0x9.bin"
+            },
+            {
+              "path": "8EA2-1-0-0xC.bin",
+              "target": "ti/audio/tas2783/8EA2-1-0-0xC.bin"
+            },
+            {
+              "path": "8EA4-0-2-0x9.bin",
+              "target": "ti/audio/tas2783/8EA4-0-2-0x9.bin"
+            },
+            {
+              "path": "8EA4-0-2-0xC.bin",
+              "target": "ti/audio/tas2783/8EA4-0-2-0xC.bin"
+            },
+            {
+              "path": "8EA4-1-2-0x9.bin",
+              "target": "ti/audio/tas2783/8EA4-1-2-0x9.bin"
+            },
+            {
+              "path": "8EA4-1-2-0xC.bin",
+              "target": "ti/audio/tas2783/8EA4-1-2-0xC.bin"
+            },
+            {
+              "path": "8EA5-0-2-0x9.bin",
+              "target": "ti/audio/tas2783/8EA5-0-2-0x9.bin"
+            },
+            {
+              "path": "8EA5-0-2-0xC.bin",
+              "target": "ti/audio/tas2783/8EA5-0-2-0xC.bin"
+            },
+            {
+              "path": "8EA5-1-2-0x9.bin",
+              "target": "ti/audio/tas2783/8EA5-1-2-0x9.bin"
+            },
+            {
+              "path": "8EA5-1-2-0xC.bin",
+              "target": "ti/audio/tas2783/8EA5-1-2-0xC.bin"
+            },
+            {
+              "path": "8EA6-0-2-0x9.bin",
+              "target": "ti/audio/tas2783/8EA6-0-2-0x9.bin"
+            },
+            {
+              "path": "8EA6-0-2-0xC.bin",
+              "target": "ti/audio/tas2783/8EA6-0-2-0xC.bin"
+            },
+            {
+              "path": "8EA6-1-2-0x9.bin",
+              "target": "ti/audio/tas2783/8EA6-1-2-0x9.bin"
+            },
+            {
+              "path": "8EA6-1-2-0xC.bin",
+              "target": "ti/audio/tas2783/8EA6-1-2-0xC.bin"
+            },
+            {
+              "path": "8EA7-0-2-0x9.bin",
+              "target": "ti/audio/tas2783/8EA7-0-2-0x9.bin"
+            },
+            {
+              "path": "8EA7-0-2-0xC.bin",
+              "target": "ti/audio/tas2783/8EA7-0-2-0xC.bin"
+            },
+            {
+              "path": "8EA7-1-2-0x9.bin",
+              "target": "ti/audio/tas2783/8EA7-1-2-0x9.bin"
+            },
+            {
+              "path": "8EA7-1-2-0xC.bin",
+              "target": "ti/audio/tas2783/8EA7-1-2-0xC.bin"
+            },
+            {
+              "path": "8EA8-0-2-0x9.bin",
+              "target": "ti/audio/tas2783/8EA8-0-2-0x9.bin"
+            },
+            {
+              "path": "8EA8-0-2-0xC.bin",
+              "target": "ti/audio/tas2783/8EA8-0-2-0xC.bin"
+            },
+            {
+              "path": "8EA8-1-2-0x9.bin",
+              "target": "ti/audio/tas2783/8EA8-1-2-0x9.bin"
+            },
+            {
+              "path": "8EA8-1-2-0xC.bin",
+              "target": "ti/audio/tas2783/8EA8-1-2-0xC.bin"
+            },
+            {
+              "path": "8EB4-1-0xA.bin",
+              "target": "ti/audio/tas2783/8EB4-1-0xA.bin"
+            },
+            {
+              "path": "8EB4-1-0xD.bin",
+              "target": "ti/audio/tas2783/8EB4-1-0xD.bin"
+            },
+            {
+              "path": "8EB4-2-0x9.bin",
+              "target": "ti/audio/tas2783/8EB4-2-0x9.bin"
+            },
+            {
+              "path": "8EB4-2-0xC.bin",
+              "target": "ti/audio/tas2783/8EB4-2-0xC.bin"
+            },
+            {
+              "path": "8ED0-1-0xC.bin",
+              "target": "ti/audio/tas2783/8ED0-1-0xC.bin"
+            },
+            {
+              "path": "8ED0-2-0x9.bin",
+              "target": "ti/audio/tas2783/8ED0-2-0x9.bin"
+            },
+            {
+              "path": "8EF5-0-0x9.bin",
+              "target": "ti/audio/tas2783/8EF5-0-0x9.bin"
+            },
+            {
+              "path": "8EF5-0-0xA.bin",
+              "target": "ti/audio/tas2783/8EF5-0-0xA.bin"
+            },
+            {
+              "path": "8EF5-0-0xC.bin",
+              "target": "ti/audio/tas2783/8EF5-0-0xC.bin"
+            },
+            {
+              "path": "8EF5-0-0xD.bin",
+              "target": "ti/audio/tas2783/8EF5-0-0xD.bin"
+            },
+            {
+              "path": "8EF6-2-0x9.bin",
+              "target": "ti/audio/tas2783/8EF6-2-0x9.bin"
+            },
+            {
+              "path": "8EF6-2-0xC.bin",
+              "target": "ti/audio/tas2783/8EF6-2-0xC.bin"
+            },
+            {
+              "path": "8F6D-0-0x9.bin",
+              "target": "ti/audio/tas2783/8F6D-0-0x9.bin"
+            },
+            {
+              "path": "8F6D-0-0xA.bin",
+              "target": "ti/audio/tas2783/8F6D-0-0xA.bin"
+            },
+            {
+              "path": "8F6D-0-0xC.bin",
+              "target": "ti/audio/tas2783/8F6D-0-0xC.bin"
+            },
+            {
+              "path": "8F6D-0-0xD.bin",
+              "target": "ti/audio/tas2783/8F6D-0-0xD.bin"
+            },
+            {
+              "path": "8F7B-1-0x9.bin",
+              "target": "ti/audio/tas2783/8F7B-1-0x9.bin"
+            },
+            {
+              "path": "8F7B-1-0xA.bin",
+              "target": "ti/audio/tas2783/8F7B-1-0xA.bin"
+            },
+            {
+              "path": "8F7B-1-0xC.bin",
+              "target": "ti/audio/tas2783/8F7B-1-0xC.bin"
+            },
+            {
+              "path": "8F7B-1-0xD.bin",
+              "target": "ti/audio/tas2783/8F7B-1-0xD.bin"
+            },
+            {
+              "path": "8F7B-2-0x9.bin",
+              "target": "ti/audio/tas2783/8F7B-2-0x9.bin"
+            },
+            {
+              "path": "8F7B-2-0xA.bin",
+              "target": "ti/audio/tas2783/8F7B-2-0xA.bin"
+            },
+            {
+              "path": "8F7B-2-0xC.bin",
+              "target": "ti/audio/tas2783/8F7B-2-0xC.bin"
+            },
+            {
+              "path": "8F7B-2-0xD.bin",
+              "target": "ti/audio/tas2783/8F7B-2-0xD.bin"
+            },
+            {
+              "path": "8FA4-0-0x9.bin",
+              "target": "ti/audio/tas2783/8FA4-0-0x9.bin"
+            },
+            {
+              "path": "8FA4-0-0xA.bin",
+              "target": "ti/audio/tas2783/8FA4-0-0xA.bin"
+            },
+            {
+              "path": "8FA4-0-0xC.bin",
+              "target": "ti/audio/tas2783/8FA4-0-0xC.bin"
+            },
+            {
+              "path": "8FA4-0-0xD.bin",
+              "target": "ti/audio/tas2783/8FA4-0-0xD.bin"
+            },
+            {
+              "path": "8FA5-0-0x9.bin",
+              "target": "ti/audio/tas2783/8FA5-0-0x9.bin"
+            },
+            {
+              "path": "8FA5-0-0xA.bin",
+              "target": "ti/audio/tas2783/8FA5-0-0xA.bin"
+            },
+            {
+              "path": "8FA5-0-0xC.bin",
+              "target": "ti/audio/tas2783/8FA5-0-0xC.bin"
+            },
+            {
+              "path": "8FA5-0-0xD.bin",
+              "target": "ti/audio/tas2783/8FA5-0-0xD.bin"
+            },
+            {
+              "path": "8FF4-1-0xC.bin",
+              "target": "ti/audio/tas2783/8FF4-1-0xC.bin"
+            },
+            {
+              "path": "8FF4-1-0xD.bin",
+              "target": "ti/audio/tas2783/8FF4-1-0xD.bin"
+            },
+            {
+              "path": "8FF4-2-0x9.bin",
+              "target": "ti/audio/tas2783/8FF4-2-0x9.bin"
+            },
+            {
+              "path": "8FF4-2-0xA.bin",
+              "target": "ti/audio/tas2783/8FF4-2-0xA.bin"
+            },
+            {
+              "path": "8FF5-1-0xC.bin",
+              "target": "ti/audio/tas2783/8FF5-1-0xC.bin"
+            },
+            {
+              "path": "8FF5-1-0xD.bin",
+              "target": "ti/audio/tas2783/8FF5-1-0xD.bin"
+            },
+            {
+              "path": "8FF5-2-0x9.bin",
+              "target": "ti/audio/tas2783/8FF5-2-0x9.bin"
+            },
+            {
+              "path": "8FF5-2-0xA.bin",
+              "target": "ti/audio/tas2783/8FF5-2-0xA.bin"
+            },
+            {
+              "path": "8FF7-1-0xC.bin",
+              "target": "ti/audio/tas2783/8FF7-1-0xC.bin"
+            },
+            {
+              "path": "8FF7-2-0x9.bin",
+              "target": "ti/audio/tas2783/8FF7-2-0x9.bin"
+            },
+            {
+              "path": "9001-1-0xA.bin",
+              "target": "ti/audio/tas2783/9001-1-0xA.bin"
+            },
+            {
+              "path": "9001-1-0xD.bin",
+              "target": "ti/audio/tas2783/9001-1-0xD.bin"
+            },
+            {
+              "path": "9001-2-0x9.bin",
+              "target": "ti/audio/tas2783/9001-2-0x9.bin"
+            },
+            {
+              "path": "9001-2-0xC.bin",
+              "target": "ti/audio/tas2783/9001-2-0xC.bin"
+            },
+            {
+              "path": "9013-0-2-0x9.bin",
+              "target": "ti/audio/tas2783/9013-0-2-0x9.bin"
+            },
+            {
+              "path": "9013-0-2-0xC.bin",
+              "target": "ti/audio/tas2783/9013-0-2-0xC.bin"
+            },
+            {
+              "path": "9013-1-2-0x9.bin",
+              "target": "ti/audio/tas2783/9013-1-2-0x9.bin"
+            },
+            {
+              "path": "9013-1-2-0xC.bin",
+              "target": "ti/audio/tas2783/9013-1-2-0xC.bin"
+            },
+            {
+              "path": "9014-0-2-0x9.bin",
+              "target": "ti/audio/tas2783/9014-0-2-0x9.bin"
+            },
+            {
+              "path": "9014-0-2-0xC.bin",
+              "target": "ti/audio/tas2783/9014-0-2-0xC.bin"
+            },
+            {
+              "path": "9014-1-2-0x9.bin",
+              "target": "ti/audio/tas2783/9014-1-2-0x9.bin"
+            },
+            {
+              "path": "9014-1-2-0xC.bin",
+              "target": "ti/audio/tas2783/9014-1-2-0xC.bin"
+            },
+            {
+              "path": "9015-0-2-0x9.bin",
+              "target": "ti/audio/tas2783/9015-0-2-0x9.bin"
+            },
+            {
+              "path": "9015-0-2-0xC.bin",
+              "target": "ti/audio/tas2783/9015-0-2-0xC.bin"
+            },
+            {
+              "path": "9015-1-2-0x9.bin",
+              "target": "ti/audio/tas2783/9015-1-2-0x9.bin"
+            },
+            {
+              "path": "9015-1-2-0xC.bin",
+              "target": "ti/audio/tas2783/9015-1-2-0xC.bin"
+            },
+            {
+              "path": "9026-0-2-0x9.bin",
+              "target": "ti/audio/tas2783/9026-0-2-0x9.bin"
+            },
+            {
+              "path": "9026-0-2-0xC.bin",
+              "target": "ti/audio/tas2783/9026-0-2-0xC.bin"
+            },
+            {
+              "path": "9026-1-2-0x9.bin",
+              "target": "ti/audio/tas2783/9026-1-2-0x9.bin"
+            },
+            {
+              "path": "9026-1-2-0xC.bin",
+              "target": "ti/audio/tas2783/9026-1-2-0xC.bin"
+            },
+            {
+              "path": "9028-2-0xC.bin",
+              "target": "ti/audio/tas2783/9028-2-0xC.bin"
+            },
+            {
+              "path": "9028-2-0xD.bin",
+              "target": "ti/audio/tas2783/9028-2-0xD.bin"
+            },
+            {
+              "path": "9028-3-0x9.bin",
+              "target": "ti/audio/tas2783/9028-3-0x9.bin"
+            },
+            {
+              "path": "9028-3-0xA.bin",
+              "target": "ti/audio/tas2783/9028-3-0xA.bin"
+            },
+            {
+              "path": "9029-2-0xC.bin",
+              "target": "ti/audio/tas2783/9029-2-0xC.bin"
+            },
+            {
+              "path": "9029-3-0x9.bin",
+              "target": "ti/audio/tas2783/9029-3-0x9.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. LICENCE.ti-tspa for details. Marked:",
+            "spdx": "LicenseRef-LICENCE.ti-tspa"
+          },
+          "notes": "Copyright (C) 2026 Texas Instruments"
+        }
+      ]
+    },
+    {
+      "driver": "ti-tas2563",
+      "description": "tas2563 firmware",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "ti/audio/tas2563/TAS2XXX3870.bin"
+            },
+            {
+              "path": "ti/audio/tas2563/INT8866RCA2.bin"
+            }
+          ],
+          "links": [
+            {
+              "path": "TAS2XXX3870.bin",
+              "target": "ti/audio/tas2563/TAS2XXX3870.bin"
+            },
+            {
+              "path": "INT8866RCA2.bin",
+              "target": "ti/audio/tas2563/INT8866RCA2.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. LICENCE.ti-tspa for details. Marked:",
+            "spdx": "LicenseRef-LICENCE.ti-tspa"
+          },
+          "notes": "Copyright (C) 2023 - 2025 Texas Instruments"
+        }
+      ]
+    },
+    {
+      "driver": "PCM6240",
+      "description": "Texas Instruments PCM6240 Family Audio ADC/DAC Device",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "ti/pcm6240/pcm6240-i2c-1-2dev.bin",
+              "version": "1.0"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.ti-tspa for details.",
+            "files": [
+              "LICENCE.ti-tspa"
+            ],
+            "spdx": "LicenseRef-LICENCE.ti-tspa"
+          },
+          "notes": "Firmware file generated via https://git.ti.com/cgit/lpaa-android-drivers/tasdevice-linux-driver/tree/json/tool/Non_Integrated_Bin_Tool_v1.4.1 and branch-master."
+        }
+      ]
+    }
+  ]
+}

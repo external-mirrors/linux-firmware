@@ -6,7 +6,7 @@ Source: https://gitlab.com/kernel-firmware/linux-firmware
 Files: *
 Copyright: Various
 License: Various
- License for all firmware is described in /usr/share/doc/{{ package }}/WHENCE.gz
+ License for all firmware is described in /usr/share/doc/{{ package }}/WHENCE.json.gz
 
 Files: debian/*
 Copyright: 2023 Linux Firmware <firmware@kernel.org>

@@ -1,0 +1,24 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "cpia2",
+      "description": "cameras based on Vision's CPiA2",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "cpia2/stv0672_vp4.bin"
+            }
+          ],
+          "license": {
+            "text": "Allegedly GPLv2+, but no source visible. Marked:\n\tCopyright (C) 2001 STMicroelectronics, Inc.\n\tContact:  steve.miller@st.com\n\tDescription: This file contains patch data for the CPiA2 (stv0672) VP4.",
+            "spdx": "GPL-2.0-or-later"
+          },
+          "notes": "Found in hex form in kernel source."
+        }
+      ]
+    }
+  ]
+}

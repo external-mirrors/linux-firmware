@@ -1,0 +1,37 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "emi26",
+      "description": "EMI 2|6 USB Audio interface",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "emi26/bitstream.fw",
+              "version": "1.1.1.131",
+              "info": "DATE=2001dec06"
+            },
+            {
+              "path": "emi26/firmware.fw",
+              "version": "1.0.2.916",
+              "info": "DATE=12.02.2002"
+            },
+            {
+              "path": "emi26/loader.fw"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.emi26 for details",
+            "files": [
+              "LICENCE.emi26"
+            ],
+            "spdx": "LicenseRef-LICENCE.emi26"
+          },
+          "notes": "Converted from Intel HEX files, used in our binary representation of ihex."
+        }
+      ]
+    }
+  ]
+}

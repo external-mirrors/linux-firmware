@@ -1,0 +1,33 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "ueagle-atm",
+      "description": "Driver for USB ADSL Modems based on Eagle IV Chipset",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "ueagle-atm/CMV4p.bin.v2"
+            },
+            {
+              "path": "ueagle-atm/DSP4p.bin"
+            },
+            {
+              "path": "ueagle-atm/eagleIV.fw",
+              "version": "1.0"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.ueagle-atm4-firmware for details",
+            "files": [
+              "LICENCE.ueagle-atm4-firmware"
+            ],
+            "spdx": "LicenseRef-LICENCE.ueagle-atm4-firmware"
+          }
+        }
+      ]
+    }
+  ]
+}

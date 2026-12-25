@@ -1,0 +1,53 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "qla1280",
+      "description": "Qlogic QLA 1240/1x80/1x160 SCSI support",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "qlogic/1040.bin"
+            },
+            {
+              "path": "qlogic/1280.bin"
+            },
+            {
+              "path": "qlogic/12160.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.qla1280 for details",
+            "files": [
+              "LICENCE.qla1280"
+            ],
+            "spdx": "BSD-3-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "ib_qib",
+      "description": "QLogic Infiniband",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "qlogic/sd7220.fw"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.ib-qib for details.",
+            "files": [
+              "LICENSE.ib-qib"
+            ],
+            "spdx": "LicenseRef-LICENSE.ib-qib"
+          },
+          "notes": "SPDX-License-Identifier: GPL-2.0-only OR Linux-OpenIB\n\nFound in hex form in kernel source."
+        }
+      ]
+    }
+  ]
+}

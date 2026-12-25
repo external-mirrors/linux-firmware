@@ -1,0 +1,33 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "powervr",
+      "description": "Imagination Technologies PowerVR graphics driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "powervr/rogue_33.15.11.3_v1.fw"
+            },
+            {
+              "path": "powervr/rogue_36.52.104.182_v1.fw"
+            },
+            {
+              "path": "powervr/rogue_36.53.104.796_v1.fw",
+              "version": "1.1.OS@6976702"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.powervr for details",
+            "files": [
+              "LICENSE.powervr"
+            ],
+            "spdx": "LicenseRef-LICENSE.powervr"
+          }
+        }
+      ]
+    }
+  ]
+}

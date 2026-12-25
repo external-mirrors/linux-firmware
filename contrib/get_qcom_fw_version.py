@@ -30,7 +30,7 @@ except ModuleNotFoundError:
 
 # Restrict the charset, so that the version can be safely embedded in Markdown
 VERSION_RE = re.compile(rb"QC_IMAGE_VERSION_STRING=([A-Za-z0-9._:+~-]+)")
-# Iris video firmware version, e.g. "vfw-3.1:rel0093-<sha1>", listed in WHENCE
+# Iris video firmware version, e.g. "vfw-3.1:rel0093-<sha1>", listed in WHENCE.json
 # as VIDEO.VPU.3.1-0093
 # Qualcomm Bluetooth firmware, e.g. "BTFW.HSP.2.1.0-00669-USB_UART_PATCHZ-1"
 QCA_NAME_RE = re.compile(r"(^|/)qca/")

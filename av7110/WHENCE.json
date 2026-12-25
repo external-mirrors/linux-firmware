@@ -1,0 +1,31 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "dvb-ttpci",
+      "description": "AV7110 cards",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "av7110/bootcode.bin"
+            }
+          ],
+          "sources": [
+            "av7110/Boot.S",
+            "av7110/Makefile"
+          ],
+          "license": {
+            "text": "GPLv2 or later. See GPL-2.0 for details.",
+            "files": [
+              "GPL-2.0"
+            ],
+            "spdx": "GPL-2.0-or-later"
+          },
+          "notes": "ARM assembly source code from https://linuxtv.org/downloads/firmware/Boot.S"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "slicoss",
+      "description": "Alacritech IS-NIC products",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "slicoss/gbdownload.sys"
+            },
+            {
+              "path": "slicoss/gbrcvucode.sys"
+            },
+            {
+              "path": "slicoss/oasisdbgdownload.sys"
+            },
+            {
+              "path": "slicoss/oasisdownload.sys"
+            },
+            {
+              "path": "slicoss/oasisrcvucode.sys"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.alacritech for details",
+            "files": [
+              "LICENCE.alacritech"
+            ],
+            "spdx": "LicenseRef-LICENCE.alacritech"
+          },
+          "notes": "Found in hex form in kernel source."
+        }
+      ]
+    }
+  ]
+}

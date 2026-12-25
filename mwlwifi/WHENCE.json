@@ -1,0 +1,31 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "mwlwifi",
+      "description": "Marvell mac80211 driver for 80211ac cards.",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mwlwifi/88W8864.bin",
+              "version": "7.2.8.6"
+            },
+            {
+              "path": "mwlwifi/88W8897.bin",
+              "version": "8.2.0.10"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.Marvell for details.",
+            "files": [
+              "LICENCE.Marvell"
+            ],
+            "spdx": "LicenseRef-LICENCE.Marvell"
+          }
+        }
+      ]
+    }
+  ]
+}

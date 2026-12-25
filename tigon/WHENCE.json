@@ -1,0 +1,36 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "tg3",
+      "description": "Broadcom Tigon3 based gigabit Ethernet cards",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "tigon/tg3.bin"
+            },
+            {
+              "path": "tigon/tg3_tso.bin"
+            },
+            {
+              "path": "tigon/tg3_tso5.bin"
+            },
+            {
+              "path": "tigon/tg357766.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.tigon for details",
+            "files": [
+              "LICENCE.tigon"
+            ],
+            "spdx": "LicenseRef-LICENCE.tigon"
+          },
+          "notes": "Found in hex form in kernel source."
+        }
+      ]
+    }
+  ]
+}
