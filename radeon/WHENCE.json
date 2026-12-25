@@ -191,16 +191,28 @@
               "path": "radeon/REDWOOD_smc.bin"
             },
             {
-              "path": "radeon/PALM_me.bin"
+              "path": "radeon/PALM_me.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/PALM_pfp.bin"
+              "path": "radeon/PALM_pfp.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/SUMO_rlc.bin"
+              "path": "radeon/SUMO_rlc.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/SUMO_uvd.bin"
+              "path": "radeon/SUMO_uvd.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
               "path": "radeon/BARTS_mc.bin"
@@ -257,25 +269,46 @@
               "path": "radeon/CAYMAN_smc.bin"
             },
             {
-              "path": "radeon/SUMO_pfp.bin"
+              "path": "radeon/SUMO_pfp.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/SUMO_me.bin"
+              "path": "radeon/SUMO_me.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/SUMO2_pfp.bin"
+              "path": "radeon/SUMO2_pfp.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/SUMO2_me.bin"
+              "path": "radeon/SUMO2_me.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/ARUBA_me.bin"
+              "path": "radeon/ARUBA_me.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/ARUBA_pfp.bin"
+              "path": "radeon/ARUBA_pfp.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/ARUBA_rlc.bin"
+              "path": "radeon/ARUBA_rlc.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
               "path": "radeon/PITCAIRN_ce.bin"
@@ -422,40 +455,76 @@
               "path": "radeon/BONAIRE_vce.bin"
             },
             {
-              "path": "radeon/KABINI_ce.bin"
+              "path": "radeon/KABINI_ce.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/KABINI_me.bin"
+              "path": "radeon/KABINI_me.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/KABINI_mec.bin"
+              "path": "radeon/KABINI_mec.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/KABINI_pfp.bin"
+              "path": "radeon/KABINI_pfp.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/KABINI_rlc.bin"
+              "path": "radeon/KABINI_rlc.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/KABINI_sdma.bin"
+              "path": "radeon/KABINI_sdma.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/KAVERI_ce.bin"
+              "path": "radeon/KAVERI_ce.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/KAVERI_me.bin"
+              "path": "radeon/KAVERI_me.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/KAVERI_mec.bin"
+              "path": "radeon/KAVERI_mec.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/KAVERI_pfp.bin"
+              "path": "radeon/KAVERI_pfp.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/KAVERI_rlc.bin"
+              "path": "radeon/KAVERI_rlc.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/KAVERI_sdma.bin"
+              "path": "radeon/KAVERI_sdma.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
               "path": "radeon/HAWAII_ce.bin"
@@ -485,22 +554,40 @@
               "path": "radeon/HAWAII_smc.bin"
             },
             {
-              "path": "radeon/MULLINS_ce.bin"
+              "path": "radeon/MULLINS_ce.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/MULLINS_me.bin"
+              "path": "radeon/MULLINS_me.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/MULLINS_mec.bin"
+              "path": "radeon/MULLINS_mec.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/MULLINS_pfp.bin"
+              "path": "radeon/MULLINS_pfp.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/MULLINS_rlc.bin"
+              "path": "radeon/MULLINS_rlc.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/MULLINS_sdma.bin"
+              "path": "radeon/MULLINS_sdma.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
               "path": "radeon/pitcairn_ce.bin"
@@ -644,61 +731,118 @@
               "path": "radeon/bonaire_vce.bin"
             },
             {
-              "path": "radeon/kabini_ce.bin"
+              "path": "radeon/kabini_ce.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/kabini_me.bin"
+              "path": "radeon/kabini_me.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/kabini_mec.bin"
+              "path": "radeon/kabini_mec.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/kabini_pfp.bin"
+              "path": "radeon/kabini_pfp.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/kabini_rlc.bin"
+              "path": "radeon/kabini_rlc.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/kabini_sdma.bin"
+              "path": "radeon/kabini_sdma.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/kabini_sdma1.bin"
+              "path": "radeon/kabini_sdma1.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/kabini_uvd.bin"
+              "path": "radeon/kabini_uvd.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/kabini_vce.bin"
+              "path": "radeon/kabini_vce.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/kaveri_ce.bin"
+              "path": "radeon/kaveri_ce.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/kaveri_me.bin"
+              "path": "radeon/kaveri_me.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/kaveri_mec.bin"
+              "path": "radeon/kaveri_mec.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/kaveri_mec2.bin"
+              "path": "radeon/kaveri_mec2.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/kaveri_pfp.bin"
+              "path": "radeon/kaveri_pfp.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/kaveri_rlc.bin"
+              "path": "radeon/kaveri_rlc.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/kaveri_sdma.bin"
+              "path": "radeon/kaveri_sdma.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/kaveri_sdma1.bin"
+              "path": "radeon/kaveri_sdma1.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/kaveri_uvd.bin"
+              "path": "radeon/kaveri_uvd.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/kaveri_vce.bin"
+              "path": "radeon/kaveri_vce.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
               "path": "radeon/hawaii_ce.bin"
@@ -737,31 +881,58 @@
               "path": "radeon/hawaii_vce.bin"
             },
             {
-              "path": "radeon/mullins_ce.bin"
+              "path": "radeon/mullins_ce.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/mullins_me.bin"
+              "path": "radeon/mullins_me.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/mullins_mec.bin"
+              "path": "radeon/mullins_mec.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/mullins_pfp.bin"
+              "path": "radeon/mullins_pfp.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/mullins_rlc.bin"
+              "path": "radeon/mullins_rlc.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/mullins_sdma.bin"
+              "path": "radeon/mullins_sdma.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/mullins_sdma1.bin"
+              "path": "radeon/mullins_sdma1.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/mullins_uvd.bin"
+              "path": "radeon/mullins_uvd.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
-              "path": "radeon/mullins_vce.bin"
+              "path": "radeon/mullins_vce.bin",
+              "architectures": [
+                "x86_64"
+              ]
             },
             {
               "path": "radeon/banks_k_2_smc.bin"
