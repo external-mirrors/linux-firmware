@@ -1,0 +1,49 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "rsi",
+      "description": "Redpine Signals Inc 91x driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "rsi_91x.fw",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "rsi/rs9113_wlan_qspi.rps",
+              "version": "1.6.1"
+            },
+            {
+              "path": "rsi/rs9113_wlan_bt_dual_mode.rps",
+              "version": "1.6.1"
+            },
+            {
+              "path": "rsi/rs9113_ap_bt_dual_mode.rps",
+              "version": "1.6.1"
+            },
+            {
+              "path": "rsi/rs9116_wlan.rps",
+              "version": "1.0.5b"
+            },
+            {
+              "path": "rsi/rs9116_wlan_bt_classic.rps",
+              "version": "1.0.5b"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.rsi for details.",
+            "files": [
+              "LICENSE.rsi"
+            ],
+            "spdx": "LicenseRef-LICENSE.rsi"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -60,11 +60,14 @@ is in addition to, and does not replace, the `Signed-off-by` requirement above.
 
 ## Quality
 
-If your commit adds new firmware, it must update the `WHENCE` file to clearly
-state the license and that the firmware is redistributable. The full criteria
-a license must meet are in [LICENSE-CRITERIA.md](LICENSE-CRITERIA.md) sections
-5 and 6. If the license text is long, place it in the `LICENSES/` directory and
-reference it from `WHENCE` (e.g. _'See `LICENSE.foo` for details.'_).
+If your commit adds new firmware, it must update the corresponding
+`<dir>/WHENCE.json` sub-manifest (or root `WHENCE.json` for root-level files,
+all validated against `whence.schema.json`) to clearly state the license and
+that the firmware is redistributable. The full criteria a license must meet are
+in [LICENSE-CRITERIA.md](LICENSE-CRITERIA.md) sections 5 and 6. If the license
+text is long, place it in the `LICENSES/` directory and reference it from
+`WHENCE.json` (in `license.files` and `license.text`, e.g.
+_'See `LICENSE.foo` for details.'_).
 
 Where possible, the commit message should also include a changelog of the
 firmware itself — what changed in this revision — since for binary firmware

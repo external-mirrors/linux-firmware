@@ -1,0 +1,73 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "mm81x",
+      "description": "Morse Micro mm81x Wi-Fi HaLow driver.",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "morsemicro/mm81x/v56/mm8108.bin",
+              "version": "56"
+            },
+            {
+              "path": "morsemicro/mm81x/v56/bcf_mm8108_mf15457.bin",
+              "version": "56"
+            },
+            {
+              "path": "morsemicro/mm81x/v56/bcf_aw_hm677.bin",
+              "version": "56"
+            },
+            {
+              "path": "morsemicro/mm81x/v57/mm8108.bin",
+              "version": "57"
+            },
+            {
+              "path": "morsemicro/mm81x/v57/bcf_mm8108_mf15457.bin",
+              "version": "57"
+            },
+            {
+              "path": "morsemicro/mm81x/v57/bcf_aw_hm677.bin",
+              "version": "57"
+            }
+          ],
+          "links": [
+            {
+              "path": "morsemicro/mm81x/v56/bcf_boardtype_0804.bin",
+              "target": "bcf_mm8108_mf15457.bin"
+            },
+            {
+              "path": "morsemicro/mm81x/v56/bcf_boardtype_0807.bin",
+              "target": "bcf_mm8108_mf15457.bin"
+            },
+            {
+              "path": "morsemicro/mm81x/v56/bcf_boardtype_0a02.bin",
+              "target": "bcf_aw_hm677.bin"
+            },
+            {
+              "path": "morsemicro/mm81x/v57/bcf_boardtype_0804.bin",
+              "target": "bcf_mm8108_mf15457.bin"
+            },
+            {
+              "path": "morsemicro/mm81x/v57/bcf_boardtype_0807.bin",
+              "target": "bcf_mm8108_mf15457.bin"
+            },
+            {
+              "path": "morsemicro/mm81x/v57/bcf_boardtype_0a02.bin",
+              "target": "bcf_aw_hm677.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.morsemicro for details.",
+            "files": [
+              "LICENCE.morsemicro"
+            ],
+            "spdx": "LicenseRef-LICENCE.morsemicro"
+          }
+        }
+      ]
+    }
+  ]
+}

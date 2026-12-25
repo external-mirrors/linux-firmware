@@ -44,7 +44,7 @@ def open_firmware(path):
 
 
 def get_changed_files(base_ref, target_ref, paths):
-    """Return the files below paths changed between base_ref and target_ref."""
+    """Return the firmware files below paths changed between base_ref and target_ref."""
     out = subprocess.run(
         ["git", "diff", "--name-only", base_ref, target_ref, "--", *paths],
         capture_output=True,
@@ -53,7 +53,11 @@ def get_changed_files(base_ref, target_ref, paths):
     )
     if out.returncode not in (0, 1):
         return []
-    return out.stdout.strip().splitlines()
+    return [
+        p
+        for p in out.stdout.strip().splitlines()
+        if os.path.basename(p) != "WHENCE.json"
+    ]
 
 
 def git_show_file(ref, path):

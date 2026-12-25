@@ -1,0 +1,32 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "e100",
+      "description": "Intel PRO/100 Ethernet NIC",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "e100/d101m_ucode.bin"
+            },
+            {
+              "path": "e100/d101s_ucode.bin"
+            },
+            {
+              "path": "e100/d102e_ucode.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.e100 for details",
+            "files": [
+              "LICENCE.e100"
+            ],
+            "spdx": "BSD-3-Clause"
+          }
+        }
+      ]
+    }
+  ]
+}

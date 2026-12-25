@@ -1,0 +1,30 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "sxg",
+      "description": "Alacritech IS-NIC products",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "sxg/saharadownloadB.sys"
+            },
+            {
+              "path": "sxg/saharadbgdownloadB.sys"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.alacritech for details",
+            "files": [
+              "LICENCE.alacritech"
+            ],
+            "spdx": "LicenseRef-LICENCE.alacritech"
+          },
+          "notes": "Found in hex form in kernel source."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2052 @@
+{
+  "$schema": "./whence.schema.json",
+  "schema_version": 2,
+  "directories": {
+    "3com": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "3com/WHENCE.json"
+    },
+    "HP": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "HP/WHENCE.json"
+    },
+    "LENOVO": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "LENOVO/WHENCE.json"
+    },
+    "Lontium": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "Lontium/WHENCE.json"
+    },
+    "adaptec": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "adaptec/WHENCE.json"
+    },
+    "advansys": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "advansys/WHENCE.json"
+    },
+    "aeonsemi": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "aeonsemi/WHENCE.json"
+    },
+    "aic": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "aic/WHENCE.json"
+    },
+    "airoha": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "airoha/WHENCE.json"
+    },
+    "amd": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "amd/WHENCE.json"
+    },
+    "amd-ucode": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "amd-ucode/WHENCE.json"
+    },
+    "amdgpu": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "amdgpu/WHENCE.json"
+    },
+    "amdnpu": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "amdnpu/WHENCE.json"
+    },
+    "amdtee": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "amdtee/WHENCE.json"
+    },
+    "amlogic": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "amlogic/WHENCE.json"
+    },
+    "amphion": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "amphion/WHENCE.json"
+    },
+    "ar3k": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "ar3k/WHENCE.json"
+    },
+    "arm": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "arm/WHENCE.json"
+    },
+    "ath10k": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "ath10k/WHENCE.json"
+    },
+    "ath11k": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "ath11k/WHENCE.json"
+    },
+    "ath12k": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "ath12k/WHENCE.json"
+    },
+    "ath6k": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "ath6k/WHENCE.json"
+    },
+    "ath9k_htc": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "ath9k_htc/WHENCE.json"
+    },
+    "atmel": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "atmel/WHENCE.json"
+    },
+    "atusb": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "atusb/WHENCE.json"
+    },
+    "av7110": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "av7110/WHENCE.json"
+    },
+    "awinic": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "awinic/WHENCE.json"
+    },
+    "bnx2": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "bnx2/WHENCE.json"
+    },
+    "bnx2x": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "bnx2x/WHENCE.json"
+    },
+    "brcm": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "brcm/WHENCE.json"
+    },
+    "cadence": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "cadence/WHENCE.json"
+    },
+    "cavium": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "cavium/WHENCE.json"
+    },
+    "cirrus": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "cirrus/WHENCE.json"
+    },
+    "cis": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "cis/WHENCE.json"
+    },
+    "cnm": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "cnm/WHENCE.json"
+    },
+    "cpia2": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "cpia2/WHENCE.json"
+    },
+    "cxgb3": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "cxgb3/WHENCE.json"
+    },
+    "cxgb4": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "cxgb4/WHENCE.json"
+    },
+    "cypress": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "cypress/WHENCE.json"
+    },
+    "dabusb": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "dabusb/WHENCE.json"
+    },
+    "dell": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "dell/WHENCE.json"
+    },
+    "dpaa2": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "dpaa2/WHENCE.json"
+    },
+    "dsp56k": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "dsp56k/WHENCE.json"
+    },
+    "e100": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "e100/WHENCE.json"
+    },
+    "edgeport": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "edgeport/WHENCE.json"
+    },
+    "emi26": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "emi26/WHENCE.json"
+    },
+    "ene-ub6250": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "ene-ub6250/WHENCE.json"
+    },
+    "go7007": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "go7007/WHENCE.json"
+    },
+    "i915": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "i915/WHENCE.json"
+    },
+    "imx": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "imx/WHENCE.json"
+    },
+    "inside-secure": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "inside-secure/WHENCE.json"
+    },
+    "intel": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "intel/WHENCE.json"
+    },
+    "isci": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "isci/WHENCE.json"
+    },
+    "ixp4xx": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "ixp4xx/WHENCE.json"
+    },
+    "kaweth": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "kaweth/WHENCE.json"
+    },
+    "keyspan": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "keyspan/WHENCE.json"
+    },
+    "keyspan_pda": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "keyspan_pda/WHENCE.json"
+    },
+    "libertas": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "libertas/WHENCE.json"
+    },
+    "liquidio": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "liquidio/WHENCE.json"
+    },
+    "matrox": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "matrox/WHENCE.json"
+    },
+    "mediatek": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "mediatek/WHENCE.json"
+    },
+    "mellanox": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "mellanox/WHENCE.json"
+    },
+    "meson": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "meson/WHENCE.json"
+    },
+    "microchip": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "microchip/WHENCE.json"
+    },
+    "morsemicro": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "morsemicro/WHENCE.json"
+    },
+    "moxa": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "moxa/WHENCE.json"
+    },
+    "mrvl": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "mrvl/WHENCE.json"
+    },
+    "mwl8k": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "mwl8k/WHENCE.json"
+    },
+    "mwlwifi": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "mwlwifi/WHENCE.json"
+    },
+    "netronome": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "netronome/WHENCE.json"
+    },
+    "nvidia": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "nvidia/WHENCE.json"
+    },
+    "nxp": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "nxp/WHENCE.json"
+    },
+    "ositech": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "ositech/WHENCE.json"
+    },
+    "powervr": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "powervr/WHENCE.json"
+    },
+    "qca": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "qca/WHENCE.json"
+    },
+    "qcom": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "qcom/WHENCE.json"
+    },
+    "qed": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "qed/WHENCE.json"
+    },
+    "qlogic": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "qlogic/WHENCE.json"
+    },
+    "r128": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "r128/WHENCE.json"
+    },
+    "radeon": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "radeon/WHENCE.json"
+    },
+    "realtek": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "realtek/WHENCE.json"
+    },
+    "rockchip": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "rockchip/WHENCE.json"
+    },
+    "rsi": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "rsi/WHENCE.json"
+    },
+    "rtl_bt": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "rtl_bt/WHENCE.json"
+    },
+    "rtl_nic": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "rtl_nic/WHENCE.json"
+    },
+    "rtlwifi": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "rtlwifi/WHENCE.json"
+    },
+    "rtw88": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "rtw88/WHENCE.json"
+    },
+    "rtw89": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "rtw89/WHENCE.json"
+    },
+    "sb16": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "sb16/WHENCE.json"
+    },
+    "sdca": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "sdca/WHENCE.json"
+    },
+    "slicoss": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "slicoss/WHENCE.json"
+    },
+    "sxg": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "sxg/WHENCE.json"
+    },
+    "tehuti": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "tehuti/WHENCE.json"
+    },
+    "ti": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "ti/WHENCE.json"
+    },
+    "ti-connectivity": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "ti-connectivity/WHENCE.json"
+    },
+    "ti-keystone": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "ti-keystone/WHENCE.json"
+    },
+    "tigon": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "tigon/WHENCE.json"
+    },
+    "ueagle-atm": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "ueagle-atm/WHENCE.json"
+    },
+    "vxge": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "vxge/WHENCE.json"
+    },
+    "wfx": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "wfx/WHENCE.json"
+    },
+    "xe": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "xe/WHENCE.json"
+    },
+    "yamaha": {
+      "architectures": [
+        "all"
+      ],
+      "whence": "yamaha/WHENCE.json"
+    }
+  },
+  "entries": [
+    {
+      "driver": "ti_usb_3410_5052",
+      "description": "USB TI 3410/5052 serial device",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "ti_3410.fw",
+              "architectures": [
+                "all"
+              ],
+              "info": "firmware 9/10/04 FW3410_Special_StartWdogOnStartPort"
+            },
+            {
+              "path": "ti_5052.fw",
+              "architectures": [
+                "all"
+              ],
+              "info": "firmware 9/18/04"
+            }
+          ],
+          "license": {
+            "text": "Allegedly GPLv2+, but no source visible. Marked:\n\t Copyright (C) 2004 Texas Instruments",
+            "spdx": "GPL-2.0-or-later"
+          },
+          "notes": "Found in hex form in kernel source."
+        }
+      ]
+    },
+    {
+      "driver": "ti_usb_3410_5052",
+      "description": "Multi-Tech USB cell modems",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mts_cdma.fw",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "mts_gsm.fw",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "mts_edge.fw",
+              "architectures": [
+                "all"
+              ]
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.multitech for details",
+            "files": [
+              "LICENCE.multitech"
+            ],
+            "spdx": "LicenseRef-LICENCE.multitech"
+          },
+          "notes": "Copyright (C) 2005 Multi-Tech Systems, Inc.\n\nFound in hex form in ftp://ftp.multitech.com/wireless/wireless_linux.zip"
+        }
+      ]
+    },
+    {
+      "driver": "whiteheat",
+      "description": "USB ConnectTech WhiteHEAT serial device",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "whiteheat.fw",
+              "architectures": [
+                "all"
+              ],
+              "version": "4.06"
+            },
+            {
+              "path": "whiteheat_loader.fw",
+              "architectures": [
+                "all"
+              ]
+            }
+          ],
+          "license": {
+            "text": "Allegedly GPLv2, but no source visible. Marked:\n\t Copyright (C) 2000-2002  ConnectTech Inc",
+            "spdx": "GPL-2.0-only"
+          },
+          "notes": "Debug loader claims the following behaviour:\n\tPort 1 LED flashes when the vend_ax program is running\n\tPort 2 LED flashes when any SETUP command arrives\n\tPort 3 LED flashes when any valid VENDOR request occurs\n\tPort 4 LED flashes when the EXTERNAL RAM DOWNLOAD request occurs\n\nConverted from Intel HEX files, used in our binary representation of ihex."
+        }
+      ]
+    },
+    {
+      "driver": "qla2xxx",
+      "description": "QLogic QLA2XXX Fibre Channel",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "ql2100_fw.bin",
+              "architectures": [
+                "all"
+              ],
+              "version": "1.19.38 TP"
+            },
+            {
+              "path": "ql2200_fw.bin",
+              "architectures": [
+                "all"
+              ],
+              "version": "2.02.08 TP"
+            },
+            {
+              "path": "ql2300_fw.bin",
+              "architectures": [
+                "all"
+              ],
+              "version": "3.03.28 IPX"
+            },
+            {
+              "path": "ql2322_fw.bin",
+              "architectures": [
+                "all"
+              ],
+              "version": "3.03.28 IPX"
+            },
+            {
+              "path": "ql2400_fw.bin",
+              "architectures": [
+                "all"
+              ],
+              "version": "8.07.00 MID"
+            },
+            {
+              "path": "ql2500_fw.bin",
+              "architectures": [
+                "all"
+              ],
+              "version": "8.08.207 MIDQ"
+            },
+            {
+              "path": "ql2900_fw.bin",
+              "architectures": [
+                "all"
+              ],
+              "version": "10.34.03"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.qla2xxx for details",
+            "files": [
+              "LICENCE.qla2xxx"
+            ],
+            "spdx": "LicenseRef-LICENCE.qla2xxx"
+          },
+          "notes": "Available from http://ldriver.qlogic.com/firmware/"
+        }
+      ]
+    },
+    {
+      "driver": "orinoco",
+      "description": "Agere/Prism/Symbol Orinoco support",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "agere_sta_fw.bin",
+              "architectures": [
+                "all"
+              ],
+              "version": "9.48 Hermes I"
+            },
+            {
+              "path": "agere_ap_fw.bin",
+              "architectures": [
+                "all"
+              ],
+              "version": "9.48 Hermes I"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.agere for details",
+            "files": [
+              "LICENCE.agere"
+            ],
+            "spdx": "LicenseRef-LICENCE.agere"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "ar9170",
+      "description": "Atheros 802.11n \"otus\" USB",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "ar9170-1.fw",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "ar9170-2.fw",
+              "architectures": [
+                "all"
+              ]
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.atheros-firmware for details",
+            "files": [
+              "LICENCE.atheros-firmware"
+            ],
+            "spdx": "LicenseRef-LICENCE.atheros-firmware"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "cx231xx",
+      "description": "Conexant Cx23100/101/102 USB broadcast A/V decoder",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "v4l-cx231xx-avcore-01.fw",
+              "architectures": [
+                "all"
+              ]
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.conexant for details.",
+            "files": [
+              "LICENSE.conexant"
+            ],
+            "spdx": "LicenseRef-LICENSE.conexant"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "cx23418",
+      "description": "Conexant PCI Broadcast A/V with MPEG encoder",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "v4l-cx23418-apu.fw",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "v4l-cx23418-cpu.fw",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "v4l-cx23418-dig.fw",
+              "architectures": [
+                "all"
+              ]
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.conexant for details.",
+            "files": [
+              "LICENSE.conexant"
+            ],
+            "spdx": "LicenseRef-LICENSE.conexant"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "cx23885",
+      "description": "Conexant PCI Express Broadcast A/V decoder",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "v4l-cx23885-avcore-01.fw",
+              "architectures": [
+                "all"
+              ]
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.conexant for details.",
+            "files": [
+              "LICENSE.conexant"
+            ],
+            "spdx": "LicenseRef-LICENSE.conexant"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "cx23840",
+      "description": "Conexant sideport Broadcast A/V decoder",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "v4l-cx25840.fw",
+              "architectures": [
+                "all"
+              ]
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.conexant for details.",
+            "files": [
+              "LICENSE.conexant"
+            ],
+            "spdx": "LicenseRef-LICENSE.conexant"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "netxen_nic",
+      "description": "NetXen Multi port (1/10) Gigabit Ethernet NIC",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "phanfw.bin",
+              "architectures": [
+                "all"
+              ],
+              "version": "4.0.590"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.phanfw for details.",
+            "files": [
+              "LICENCE.phanfw"
+            ],
+            "spdx": "LicenseRef-LICENCE.phanfw"
+          },
+          "notes": "Available from http://ldriver.qlogic.com/firmware/netxen_nic/new/"
+        }
+      ]
+    },
+    {
+      "driver": "rt61pci",
+      "description": "Ralink RT2561, RT2561S, RT2661 wireless MACs",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "rt2561.bin",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "rt2561s.bin",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "rt2661.bin",
+              "architectures": [
+                "all"
+              ]
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.ralink-firmware.txt for details",
+            "files": [
+              "LICENCE.ralink-firmware.txt"
+            ],
+            "spdx": "LicenseRef-LICENCE.ralink-firmware.txt"
+          },
+          "notes": "Downloaded from http://www.ralinktech.com/ralink/Home/Support/Linux.html"
+        }
+      ]
+    },
+    {
+      "driver": "rt73usb",
+      "description": "Ralink RT2571W, RT2671 wireless MACs",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "rt73.bin",
+              "architectures": [
+                "all"
+              ]
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.ralink-firmware.txt for details",
+            "files": [
+              "LICENCE.ralink-firmware.txt"
+            ],
+            "spdx": "LicenseRef-LICENCE.ralink-firmware.txt"
+          },
+          "notes": "Downloaded from http://www.ralinktech.com/ralink/Home/Support/Linux.html"
+        }
+      ]
+    },
+    {
+      "driver": "rt2800pci",
+      "description": "Ralink RT2860, RT2890, RT3090, RT3290, RT5390 wireless MACs",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "rt2860.bin",
+              "architectures": [
+                "all"
+              ],
+              "version": "40"
+            },
+            {
+              "path": "rt3290.bin",
+              "architectures": [
+                "all"
+              ],
+              "version": "37"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.ralink-firmware.txt for details",
+            "files": [
+              "LICENCE.ralink-firmware.txt"
+            ],
+            "spdx": "LicenseRef-LICENCE.ralink-firmware.txt"
+          },
+          "notes": "Binary file supplied originally by Shiang Tu <shiang_tu@ralinktech.com>, latest\nfrom http://www.mediatek.com/en/downloads1/downloads/"
+        }
+      ]
+    },
+    {
+      "driver": "rt2860sta",
+      "description": "Ralink RT3090 wireless MACs",
+      "sections": [
+        {
+          "links": [
+            {
+              "path": "rt3090.bin",
+              "target": "rt2860.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.ralink-firmware.txt for details",
+            "files": [
+              "LICENCE.ralink-firmware.txt"
+            ],
+            "spdx": "LicenseRef-LICENCE.ralink-firmware.txt"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "rt2800usb",
+      "description": "Ralink RT2870, RT3070, RT3071, RT3072, RT5370 wireless MACs",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "rt2870.bin",
+              "architectures": [
+                "all"
+              ],
+              "version": "36"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.ralink-firmware.txt for details",
+            "files": [
+              "LICENCE.ralink-firmware.txt"
+            ],
+            "spdx": "LicenseRef-LICENCE.ralink-firmware.txt"
+          },
+          "notes": "Binary file supplied originally by Shiang Tu <shiang_tu@ralinktech.com>, latest\nfrom http://www.mediatek.com/en/downloads1/downloads/"
+        }
+      ]
+    },
+    {
+      "driver": "rt2870sta",
+      "description": "Ralink RT2870, RT3070, RT3071 wireless MACs",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "rt3071.bin",
+              "architectures": [
+                "all"
+              ]
+            }
+          ],
+          "links": [
+            {
+              "path": "rt3070.bin",
+              "target": "rt2870.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.ralink-firmware.txt for details",
+            "files": [
+              "LICENCE.ralink-firmware.txt"
+            ],
+            "spdx": "LicenseRef-LICENCE.ralink-firmware.txt"
+          },
+          "notes": "rt3071.bin is a copy of bytes 4096-8191 of rt2870.bin for compatibility."
+        }
+      ]
+    },
+    {
+      "driver": "usbdux/usbduxfast/usbduxsigma",
+      "description": "usbdux data acquisition cards",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "usbdux_firmware.bin",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "usbduxfast_firmware.bin",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "usbduxsigma_firmware.bin",
+              "architectures": [
+                "all"
+              ]
+            }
+          ],
+          "sources": [
+            "usbdux/"
+          ],
+          "license": {
+            "text": "GPLv2 or later. See GPL-2.0 for details.",
+            "files": [
+              "GPL-2.0"
+            ],
+            "spdx": "GPL-2.0-or-later"
+          },
+          "notes": "Provided from the author, Bernd Porr <BerndPorr@f2s.com>"
+        }
+      ]
+    },
+    {
+      "driver": "xc4000",
+      "description": "Xceive 4000 Tuner driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "dvb-fe-xc4000-1.4.1.fw",
+              "architectures": [
+                "all"
+              ],
+              "version": "1.4.1"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.xc4000 for details",
+            "files": [
+              "LICENCE.xc4000"
+            ],
+            "spdx": "LicenseRef-LICENCE.xc4000"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "xc5000",
+      "description": "Xceive 5000 Tuner driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "dvb-fe-xc5000-1.6.114.fw",
+              "architectures": [
+                "all"
+              ],
+              "version": "1.6.114"
+            },
+            {
+              "path": "dvb-fe-xc5000c-4.1.30.7.fw",
+              "architectures": [
+                "all"
+              ],
+              "version": "4.1.30.7"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.xc5000 and LICENCE.xc5000c for details",
+            "files": [
+              "LICENCE.xc5000",
+              "LICENCE.xc5000c"
+            ],
+            "spdx": "LicenseRef-LICENCE.xc5000"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "dib0700",
+      "description": "DiBcom dib0700 USB DVB bridge driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "dvb-usb-dib0700-1.20.fw",
+              "architectures": [
+                "all"
+              ],
+              "version": "1.20"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.dib0700 for details",
+            "files": [
+              "LICENSE.dib0700"
+            ],
+            "spdx": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "ath3k",
+      "description": "DFU Driver for Atheros bluetooth chipset AR3011",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "ath3k-1.fw",
+              "architectures": [
+                "all"
+              ],
+              "version": "1.0"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.atheros-firmware for details",
+            "files": [
+              "LICENCE.atheros-firmware"
+            ],
+            "spdx": "LicenseRef-LICENCE.atheros-firmware"
+          },
+          "notes": "Fix EEPROM radio table issue and change PID to 3005"
+        }
+      ]
+    },
+    {
+      "driver": "s2255drv",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "f2255usb.bin",
+              "architectures": [
+                "all"
+              ],
+              "version": "1.2.8"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.sensoray for details.",
+            "files": [
+              "LICENCE.sensoray"
+            ],
+            "spdx": "LicenseRef-LICENCE.sensoray"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "tlg2300",
+      "description": "Telgent 2300 V4L/DVB driver.",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "tlg2300_firmware.bin",
+              "architectures": [
+                "all"
+              ]
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.tlg2300 for details.",
+            "files": [
+              "LICENSE.tlg2300"
+            ],
+            "spdx": "LicenseRef-LICENSE.tlg2300"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "rtl8192ee",
+      "description": "Realtek 802.11n WLAN driver for RTL8192EE",
+      "sections": [
+        {
+          "links": [
+            {
+              "path": "rtlwifi/rtl8192eefw.bin",
+              "target": "rtl8192eu_nic.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.rtlwifi-firmware.txt for details.",
+            "files": [
+              "LICENCE.rtlwifi-firmware.txt"
+            ],
+            "spdx": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          },
+          "notes": "Initial version taken from Realtek version\n      rtl_92ce_92se_92de_8723ae_88ee_8723be_92ee_linux_mac80211_0017.1224.2013\n      Updated Jan. 14, 2015 with file added by Realtek to\n      http://github.com/lwfinger/rtlwifi_new.git.\n      Same firmware rtl8192eu_nic.bin so just link them"
+        }
+      ]
+    },
+    {
+      "driver": "vt6656",
+      "description": "VIA VT6656 USB wireless driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "vntwusb.fw",
+              "architectures": [
+                "all"
+              ]
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.via_vt6656 for details.",
+            "files": [
+              "LICENCE.via_vt6656"
+            ],
+            "spdx": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "myri10ge",
+      "description": "Myri10GE 10GbE NIC driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "myri10ge_eth_z8e.dat",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "myri10ge_ethp_z8e.dat",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "myri10ge_rss_eth_z8e.dat",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "myri10ge_rss_ethp_z8e.dat",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "myri10ge_eth_big_z8e.dat",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "myri10ge_ethp_big_z8e.dat",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "myri10ge_rss_eth_big_z8e.dat",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "myri10ge_rss_ethp_big_z8e.dat",
+              "architectures": [
+                "all"
+              ],
+              "version": "1.4.57"
+            }
+          ],
+          "license": {
+            "text": "Redistributable.  See LICENCE.myri10ge_firmware for details.",
+            "files": [
+              "LICENCE.myri10ge_firmware"
+            ],
+            "spdx": "BSD-2-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "drxk",
+      "description": "Micronas DRX-K demodulator driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "dvb-usb-terratec-h5-drxk.fw",
+              "architectures": [
+                "all"
+              ]
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.drxk for details.",
+            "files": [
+              "LICENSE.drxk"
+            ],
+            "spdx": "LicenseRef-LICENSE.drxk"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "ar5523",
+      "description": "Atheros AR5523 based USB Wifi dongles",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "ar5523.bin",
+              "architectures": [
+                "all"
+              ]
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.atheros-firmware for details",
+            "files": [
+              "LICENCE.atheros-firmware"
+            ],
+            "spdx": "LicenseRef-LICENCE.atheros-firmware"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "s5p-mfc",
+      "description": "Samsung MFC video encoder/decoder driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "s5p-mfc.fw",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "s5p-mfc-v6.fw",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "s5p-mfc-v6-v2.fw",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "s5p-mfc-v7.fw",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "s5p-mfc-v8.fw",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "s5p-mfc-v12.fw",
+              "architectures": [
+                "all"
+              ]
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.s5p-mfc for details.",
+            "files": [
+              "LICENSE.s5p-mfc"
+            ],
+            "spdx": "LicenseRef-LICENSE.s5p-mfc"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "carl9170",
+      "description": "Atheros AR9170 802.11 draft-n USB driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "carl9170-1.fw",
+              "architectures": [
+                "all"
+              ],
+              "version": "1.9.6"
+            }
+          ],
+          "sources": [
+            "carl9170fw/"
+          ],
+          "license": {
+            "text": "GPLv2 or later. Some build scripts use the New BSD (3-clause) licence. See GPL-2.0 for details.",
+            "files": [
+              "GPL-2.0"
+            ],
+            "spdx": "GPL-2.0-or-later"
+          },
+          "notes": "Downloaded from http://linuxwireless.org/en/users/Drivers/carl9170"
+        }
+      ]
+    },
+    {
+      "driver": "snd-hda-codec-ca0132",
+      "description": "Creative Sound Core3D codec",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "ctefx.bin",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "ctspeq.bin",
+              "architectures": [
+                "all"
+              ]
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.ca0132 for details",
+            "files": [
+              "LICENCE.ca0132"
+            ],
+            "spdx": "LicenseRef-LICENCE.ca0132"
+          },
+          "notes": "Found also in alsa-firmware package."
+        }
+      ]
+    },
+    {
+      "driver": "rp2",
+      "description": "Comtrol RocketPort 2 serial driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "rp2.fw",
+              "architectures": [
+                "all"
+              ]
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.rp2 for details.",
+            "files": [
+              "LICENSE.rp2"
+            ],
+            "spdx": "LicenseRef-LICENSE.rp2"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "cw1200",
+      "description": "ST-E CW1100/CW1200 WLAN driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "wsm_22.bin",
+              "architectures": [
+                "all"
+              ],
+              "version": "WSM395"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.cw1200 for details.",
+            "files": [
+              "LICENCE.cw1200"
+            ],
+            "spdx": "LicenseRef-LICENCE.cw1200"
+          }
+        },
+        {
+          "files": [
+            {
+              "path": "sdd_sagrad_1091_1098.bin",
+              "architectures": [
+                "all"
+              ]
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.cw1200-sdd for details",
+            "files": [
+              "LICENCE.cw1200-sdd"
+            ],
+            "spdx": "LicenseRef-LICENCE.cw1200-sdd"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "BFA/BNA",
+      "description": "QLogic BR-series Adapter FC/FCOE drivers",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "cbfw-3.2.5.1.bin",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "ctfw-3.2.5.1.bin",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "ct2fw-3.2.5.1.bin",
+              "architectures": [
+                "all"
+              ]
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.bfa for details.",
+            "files": [
+              "LICENSE.bfa"
+            ],
+            "spdx": "LicenseRef-LICENSE.bfa"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "xhci-rcar",
+      "description": "Renesas R-Car Gen2/3 USB 3.0 host controller driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "r8a779x_usb3_v1.dlmem",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "r8a779x_usb3_v2.dlmem",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "r8a779x_usb3_v3.dlmem",
+              "architectures": [
+                "all"
+              ]
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.r8a779x-usb3 for details.",
+            "files": [
+              "LICENCE.r8a779x-usb3"
+            ],
+            "spdx": "LicenseRef-LICENCE.r8a779x-usb3"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "as102",
+      "description": "Abilis Systems Single DVB-T Receiver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "as102_data1_st.hex",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "as102_data2_st.hex",
+              "architectures": [
+                "all"
+              ]
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.Abilis for details",
+            "files": [
+              "LICENCE.Abilis"
+            ],
+            "spdx": "LicenseRef-LICENCE.Abilis"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "it9135",
+      "description": "ITEtech IT913x DVB-T USB driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "dvb-usb-it9135-01.fw",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "dvb-usb-it9135-02.fw",
+              "architectures": [
+                "all"
+              ]
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.it913x for details",
+            "files": [
+              "LICENCE.it913x"
+            ],
+            "spdx": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "smsmdtv",
+      "description": "Siano MDTV Core module",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "cmmb_vega_12mhz.inp",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "cmmb_venice_12mhz.inp",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "dvb_nova_12mhz.inp",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "dvb_nova_12mhz_b0.inp",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "isdbt_nova_12mhz.inp",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "isdbt_nova_12mhz_b0.inp",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "isdbt_rio.inp",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "sms1xxx-hcw-55xxx-dvbt-02.fw",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "sms1xxx-hcw-55xxx-isdbt-02.fw",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "sms1xxx-nova-a-dvbt-01.fw",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "sms1xxx-nova-b-dvbt-01.fw",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "sms1xxx-stellar-dvbt-01.fw",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "tdmb_nova_12mhz.inp",
+              "architectures": [
+                "all"
+              ]
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.siano for details",
+            "files": [
+              "LICENCE.siano"
+            ],
+            "spdx": "LicenseRef-LICENCE.siano"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "hfi1",
+      "description": "Intel OPA Gen 1 adapter",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "hfi1_dc8051.fw",
+              "architectures": [
+                "all"
+              ],
+              "version": "1.27.0"
+            },
+            {
+              "path": "hfi1_fabric.fw",
+              "architectures": [
+                "all"
+              ],
+              "version": "0x1055"
+            },
+            {
+              "path": "hfi1_pcie.fw",
+              "architectures": [
+                "all"
+              ],
+              "version": "0x4755"
+            },
+            {
+              "path": "hfi1_sbus.fw",
+              "architectures": [
+                "all"
+              ],
+              "version": "0x10130001"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.hfi1-firmware for details",
+            "files": [
+              "LICENSE.hfi1-firmware"
+            ],
+            "spdx": "LicenseRef-LICENSE.hfi1-firmware"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "wil6210",
+      "description": "Qualcomm Atheros support for 11ad family of chips",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "wil6210.fw",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "wil6210.brd",
+              "architectures": [
+                "all"
+              ],
+              "version": "5.2.0.18"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.QualcommAtheros-ath10k for details",
+            "files": [
+              "LICENSE.QualcommAtheros-ath10k"
+            ],
+            "spdx": "LicenseRef-LICENSE.QualcommAtheros-ath10k"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "cs42l43",
+      "description": "CS42L43 ALSA audio driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "cs42l43.bin",
+              "architectures": [
+                "all"
+              ]
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.cirrus for details.",
+            "files": [
+              "LICENSE.cirrus"
+            ],
+            "spdx": "LicenseRef-LICENSE.cirrus"
+          },
+          "notes": "Use of Cirrus Logic drivers, firmware and other materials is permitted\nonly in connection with Cirrus Logic hardware products.\n\nCopyright © 2023 Cirrus Logic, Inc. and Cirrus Logic International\nSemiconductor Ltd. All Rights Reserved."
+        }
+      ]
+    },
+    {
+      "driver": "Mont-TSSE",
+      "description": "Mont-TSSE(TM) Crypto Algorithm Accelerator Driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "tsse_firmware.bin",
+              "architectures": [
+                "all"
+              ],
+              "version": "1.0.2"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.montage for details",
+            "files": [
+              "LICENSE.montage"
+            ],
+            "spdx": "LicenseRef-LICENSE.montage"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "bmi260",
+      "description": "Bosch BMI260 IMU configuration data",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "bmi260-init-data.fw",
+              "architectures": [
+                "all"
+              ]
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.bmi260 for details",
+            "files": [
+              "LICENSE.bmi260"
+            ],
+            "spdx": "BSD-3-Clause"
+          },
+          "notes": "Originates from https://source.chromium.org/chromiumos/chromiumos/codesearch/+/main:src/platform/ec/third_party/bmi260/accelgyro_bmi260_config_tbin.h"
+        }
+      ]
+    },
+    {
+      "driver": "pcie-rcar-gen4",
+      "description": "Renesas R-Car Gen4 PCIe controller",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "rcar_gen4_pcie.bin",
+              "architectures": [
+                "all"
+              ]
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.r8a779g-pcie-phy for details.",
+            "files": [
+              "LICENCE.r8a779g-pcie-phy"
+            ],
+            "spdx": "LicenseRef-LICENCE.r8a779g-pcie-phy"
+          }
+        }
+      ]
+    }
+  ]
+}

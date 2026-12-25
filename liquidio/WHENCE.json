@@ -1,0 +1,39 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "liquidio",
+      "description": "Cavium LiquidIO driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "liquidio/lio_23xx_nic.bin",
+              "version": "v1.7.2"
+            },
+            {
+              "path": "liquidio/lio_210nv_nic.bin",
+              "version": "v1.7.2"
+            },
+            {
+              "path": "liquidio/lio_210sv_nic.bin",
+              "version": "v1.7.2"
+            },
+            {
+              "path": "liquidio/lio_410nv_nic.bin",
+              "version": "v1.7.2"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.cavium-liquidio for details",
+            "files": [
+              "LICENCE.cavium-liquidio"
+            ],
+            "spdx": "LicenseRef-LICENCE.cavium-liquidio"
+          }
+        }
+      ]
+    }
+  ]
+}

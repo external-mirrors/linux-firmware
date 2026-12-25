@@ -1,0 +1,35 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "keyspan_pda",
+      "description": "USB Keyspan PDA single-port serial device",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "keyspan_pda/keyspan_pda.fw"
+            },
+            {
+              "path": "keyspan_pda/xircom_pgs.fw"
+            }
+          ],
+          "sources": [
+            "keyspan_pda/keyspan_pda.S",
+            "keyspan_pda/xircom_pgs.S",
+            "keyspan_pda/Makefile"
+          ],
+          "license": {
+            "text": "GPLv2 or later. See GPL-2.0 for details.",
+            "files": [
+              "GPL-2.0"
+            ],
+            "spdx": "GPL-2.0-or-later"
+          },
+          "notes": "Compiled from original 8051 source into Intel HEX, used in our binary ihex form."
+        }
+      ]
+    }
+  ]
+}

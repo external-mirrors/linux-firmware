@@ -1,0 +1,176 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "DFU Driver for Atheros bluetooth chipset AR3012",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "ar3k/AthrBT_0x01020001.dfu"
+            },
+            {
+              "path": "ar3k/ramps_0x01020001_26.dfu"
+            },
+            {
+              "path": "ar3k/AthrBT_0x01020200.dfu"
+            },
+            {
+              "path": "ar3k/ramps_0x01020200_26.dfu"
+            },
+            {
+              "path": "ar3k/ramps_0x01020200_40.dfu"
+            },
+            {
+              "path": "ar3k/AthrBT_0x31010000.dfu"
+            },
+            {
+              "path": "ar3k/ramps_0x31010000_40.dfu"
+            },
+            {
+              "path": "ar3k/AthrBT_0x11020000.dfu"
+            },
+            {
+              "path": "ar3k/ramps_0x11020000_40.dfu"
+            },
+            {
+              "path": "ar3k/ramps_0x01020201_26.dfu"
+            },
+            {
+              "path": "ar3k/ramps_0x01020201_40.dfu"
+            },
+            {
+              "path": "ar3k/AthrBT_0x41020000.dfu"
+            },
+            {
+              "path": "ar3k/ramps_0x41020000_40.dfu"
+            },
+            {
+              "path": "ar3k/AthrBT_0x11020100.dfu"
+            },
+            {
+              "path": "ar3k/ramps_0x11020100_40.dfu"
+            },
+            {
+              "path": "ar3k/AthrBT_0x31010100.dfu"
+            },
+            {
+              "path": "ar3k/ramps_0x31010100_40.dfu"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.atheros-firmware for details",
+            "files": [
+              "LICENCE.atheros-firmware"
+            ],
+            "spdx": "LicenseRef-LICENCE.atheros-firmware"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "DFU Driver for Atheros bluetooth chipset AR3012",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "ar3k/AthrBT_0x01020201.dfu"
+            },
+            {
+              "path": "ar3k/1020201coex/ramps_0x01020201_26_HighPriority.dfu"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.QualcommAtheros-ar3k for details",
+            "files": [
+              "LICENSE.QualcommAtheros-ar3k"
+            ],
+            "spdx": "LicenseRef-LICENSE.QualcommAtheros-ar3k"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "Atheros AR300x UART HCI Bluetooth Chip driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "ar3k/1020201/PS_ASIC.pst"
+            },
+            {
+              "path": "ar3k/1020201/RamPatch.txt"
+            },
+            {
+              "path": "ar3k/1020200/ar3kbdaddr.pst"
+            },
+            {
+              "path": "ar3k/1020200/PS_ASIC.pst"
+            },
+            {
+              "path": "ar3k/1020200/RamPatch.txt"
+            },
+            {
+              "path": "ar3k/30101/ar3kbdaddr.pst"
+            },
+            {
+              "path": "ar3k/30101/PS_ASIC.pst"
+            },
+            {
+              "path": "ar3k/30101/RamPatch.txt"
+            },
+            {
+              "path": "ar3k/30000/ar3kbdaddr.pst"
+            },
+            {
+              "path": "ar3k/30000/PS_ASIC.pst"
+            },
+            {
+              "path": "ar3k/30000/RamPatch.txt"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.atheros-firmware for details",
+            "files": [
+              "LICENCE.atheros-firmware"
+            ],
+            "spdx": "LicenseRef-LICENCE.atheros-firmware"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "ath6kl",
+      "description": "Atheros support for AR3001 WiFi-Bluetooth combo module",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "ar3k/30101coex/ar3kbdaddr.pst"
+            },
+            {
+              "path": "ar3k/30101coex/PS_ASIC_aclLowPri.pst"
+            },
+            {
+              "path": "ar3k/30101coex/PS_ASIC_aclHighPri.pst"
+            },
+            {
+              "path": "ar3k/30101coex/PS_ASIC.pst"
+            },
+            {
+              "path": "ar3k/30101coex/RamPatch.txt"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.atheros-firmware for details",
+            "files": [
+              "LICENCE.atheros-firmware"
+            ],
+            "spdx": "LicenseRef-LICENCE.atheros-firmware"
+          }
+        }
+      ]
+    }
+  ]
+}

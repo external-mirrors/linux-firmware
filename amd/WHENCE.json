@@ -1,0 +1,171 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "amd-sof",
+      "description": "AMD ACP 7.F Sound Open Firmware",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "amd/sof/acp7f/v1.0/sof-acp7f-code.bin",
+              "version": "1.0"
+            },
+            {
+              "path": "amd/sof/acp7f/v1.0/sof-acp7f-data.bin",
+              "version": "1.0"
+            },
+            {
+              "path": "amd/sof/acp7f/v1.0/sof-acp7f-code_l.bin",
+              "version": "1.0"
+            },
+            {
+              "path": "amd/sof-tplg/acp7f/v1.0/sof-acp7f-1amp-l0-id2.tplg",
+              "version": "1.0"
+            },
+            {
+              "path": "amd/sof-tplg/acp7f/v1.0/sof-acp7f-1amp-l1-id2.tplg",
+              "version": "1.0"
+            },
+            {
+              "path": "amd/sof-tplg/acp7f/v1.0/sof-acp7f-jack-l0-id0.tplg",
+              "version": "1.0"
+            },
+            {
+              "path": "amd/sof-tplg/acp7f/v1.0/sof-acp7f-jack-l1-id0.tplg",
+              "version": "1.0"
+            },
+            {
+              "path": "amd/sof-tplg/acp7f/v1.0/sof-acp7f-mic-l0-id4.tplg",
+              "version": "1.0"
+            },
+            {
+              "path": "amd/sof-tplg/acp7f/v1.0/sof-acp7f-mic-l1-id4.tplg",
+              "version": "1.0"
+            },
+            {
+              "path": "amd/sof-tplg/acp7f/v1.0/sof-acp7f-rt721-l0.tplg",
+              "version": "1.0"
+            },
+            {
+              "path": "amd/sof-tplg/acp7f/v1.0/sof-acp7f-cs42l45-l0u0-cs35l63x2-l1u13.tplg",
+              "version": "1.0"
+            }
+          ],
+          "links": [
+            {
+              "path": "amd/sof/sof-acp7f-code.bin",
+              "target": "acp7f/v1.0/sof-acp7f-code.bin"
+            },
+            {
+              "path": "amd/sof/sof-acp7f-data.bin",
+              "target": "acp7f/v1.0/sof-acp7f-data.bin"
+            },
+            {
+              "path": "amd/sof/sof-acp7f-code_l.bin",
+              "target": "acp7f/v1.0/sof-acp7f-code_l.bin"
+            },
+            {
+              "path": "amd/sof-tplg/sof-acp7f-1amp-l0-id2.tplg",
+              "target": "acp7f/v1.0/sof-acp7f-1amp-l0-id2.tplg"
+            },
+            {
+              "path": "amd/sof-tplg/sof-acp7f-1amp-l1-id2.tplg",
+              "target": "acp7f/v1.0/sof-acp7f-1amp-l1-id2.tplg"
+            },
+            {
+              "path": "amd/sof-tplg/sof-acp7f-jack-l0-id0.tplg",
+              "target": "acp7f/v1.0/sof-acp7f-jack-l0-id0.tplg"
+            },
+            {
+              "path": "amd/sof-tplg/sof-acp7f-jack-l1-id0.tplg",
+              "target": "acp7f/v1.0/sof-acp7f-jack-l1-id0.tplg"
+            },
+            {
+              "path": "amd/sof-tplg/sof-acp7f-mic-l0-id4.tplg",
+              "target": "acp7f/v1.0/sof-acp7f-mic-l0-id4.tplg"
+            },
+            {
+              "path": "amd/sof-tplg/sof-acp7f-mic-l1-id4.tplg",
+              "target": "acp7f/v1.0/sof-acp7f-mic-l1-id4.tplg"
+            },
+            {
+              "path": "amd/sof-tplg/sof-acp7f-rt721-l0.tplg",
+              "target": "acp7f/v1.0/sof-acp7f-rt721-l0.tplg"
+            },
+            {
+              "path": "amd/sof-tplg/sof-acp7f-rt722-l0.tplg",
+              "target": "acp7f/v1.0/sof-acp7f-rt721-l0.tplg"
+            },
+            {
+              "path": "amd/sof-tplg/sof-acp7f-rt766-l0.tplg",
+              "target": "acp7f/v1.0/sof-acp7f-rt721-l0.tplg"
+            },
+            {
+              "path": "amd/sof-tplg/sof-acp7f-cs42l45-l0u0-cs35l63x2-l1u13.tplg",
+              "target": "acp7f/v1.0/sof-acp7f-cs42l45-l0u0-cs35l63x2-l1u13.tplg"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.amdsof for details.",
+            "files": [
+              "LICENSE.amdsof"
+            ],
+            "spdx": "LicenseRef-LICENSE.amdsof"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "ccp",
+      "description": "Platform Security Processor (PSP) device",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "amd/amd_sev_fam17h_model0xh.sbin",
+              "version": "2022-2-25"
+            },
+            {
+              "path": "amd/amd_sev_fam17h_model3xh.sbin",
+              "version": "2024-8-20"
+            },
+            {
+              "path": "amd/amd_sev_fam19h_model0xh.sbin",
+              "version": "2025-2-20"
+            },
+            {
+              "path": "amd/amd_sev_fam19h_model1xh.sbin",
+              "version": "2025-2-20"
+            },
+            {
+              "path": "amd/amd_sev_fam19h_modelaxh.sbin",
+              "version": "2025-2-20"
+            },
+            {
+              "path": "amd/amd_sev_fam1ah_model0xh.sbin",
+              "version": "2025-2-20"
+            },
+            {
+              "path": "amd/README.md"
+            }
+          ],
+          "links": [
+            {
+              "path": "amd_sev_fam1ah_model1xh.sbin",
+              "target": "amd/amd_sev_fam1ah_model0xh.sbin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.amd-sev for details",
+            "files": [
+              "LICENSE.amd-sev"
+            ],
+            "spdx": "LicenseRef-LICENSE.amd-sev"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "ath10k",
+      "description": "Qualcomm Atheros support for QCA988x family of chips",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "ath10k/QCA988X/hw2.0/board.bin"
+            },
+            {
+              "path": "ath10k/QCA988X/hw2.0/firmware-4.bin",
+              "version": "10.2.4.45"
+            },
+            {
+              "path": "ath10k/QCA988X/hw2.0/notice_ath10k_firmware-4.txt"
+            },
+            {
+              "path": "ath10k/QCA988X/hw2.0/firmware-5.bin",
+              "version": "10.2.4-1.0-00047"
+            },
+            {
+              "path": "ath10k/QCA988X/hw2.0/notice_ath10k_firmware-5.txt"
+            },
+            {
+              "path": "ath10k/QCA6174/hw2.1/board.bin"
+            },
+            {
+              "path": "ath10k/QCA6174/hw2.1/board-2.bin"
+            },
+            {
+              "path": "ath10k/QCA6174/hw2.1/firmware-5.bin",
+              "version": "SW_RM.1.1.1-00157-QCARMSWPZ-1"
+            },
+            {
+              "path": "ath10k/QCA6174/hw2.1/notice_ath10k_firmware-5.txt"
+            },
+            {
+              "path": "ath10k/QCA6174/hw3.0/board.bin"
+            },
+            {
+              "path": "ath10k/QCA6174/hw3.0/board-2.bin"
+            },
+            {
+              "path": "ath10k/QCA6174/hw3.0/firmware-4.bin",
+              "version": "WLAN.RM.2.0-00180-QCARMSWPZ-1"
+            },
+            {
+              "path": "ath10k/QCA6174/hw3.0/notice_ath10k_firmware-4.txt"
+            },
+            {
+              "path": "ath10k/QCA6174/hw3.0/firmware-6.bin",
+              "version": "WLAN.RM.4.4.1-00309-"
+            },
+            {
+              "path": "ath10k/QCA6174/hw3.0/notice_ath10k_firmware-6.txt"
+            },
+            {
+              "path": "ath10k/QCA6174/hw3.0/firmware-sdio-6.bin",
+              "version": "WLAN.RMH.4.4.1-00174"
+            },
+            {
+              "path": "ath10k/QCA6174/hw3.0/notice_ath10k_firmware-sdio-6.txt"
+            },
+            {
+              "path": "ath10k/QCA9377/hw1.0/board.bin"
+            },
+            {
+              "path": "ath10k/QCA9377/hw1.0/board-2.bin"
+            },
+            {
+              "path": "ath10k/QCA9377/hw1.0/firmware-5.bin",
+              "version": "WLAN.TF.1.0-00002-QCATFSWPZ-5"
+            },
+            {
+              "path": "ath10k/QCA9377/hw1.0/notice_ath10k_firmware-5.txt"
+            },
+            {
+              "path": "ath10k/QCA9377/hw1.0/firmware-sdio-5.bin",
+              "version": "WLAN.TF.1.1.1-00061-QCATFSWPZ-1"
+            },
+            {
+              "path": "ath10k/QCA9377/hw1.0/notice_ath10k_firmware-sdio-5.txt"
+            },
+            {
+              "path": "ath10k/QCA99X0/hw2.0/board-2.bin"
+            },
+            {
+              "path": "ath10k/QCA99X0/hw2.0/firmware-5.bin",
+              "version": "10.4.1.00030-1"
+            },
+            {
+              "path": "ath10k/QCA99X0/hw2.0/notice_ath10k_firmware-5.txt"
+            },
+            {
+              "path": "ath10k/QCA4019/hw1.0/board-2.bin"
+            },
+            {
+              "path": "ath10k/QCA4019/hw1.0/firmware-5.bin",
+              "version": "10.4-3.6-00140"
+            },
+            {
+              "path": "ath10k/QCA4019/hw1.0/notice_ath10k_firmware-5.txt"
+            },
+            {
+              "path": "ath10k/QCA9887/hw1.0/board.bin"
+            },
+            {
+              "path": "ath10k/QCA9887/hw1.0/firmware-5.bin",
+              "version": "10.2.4-1.0-00047"
+            },
+            {
+              "path": "ath10k/QCA9887/hw1.0/notice_ath10k_firmware-5.txt"
+            },
+            {
+              "path": "ath10k/QCA9888/hw2.0/board-2.bin"
+            },
+            {
+              "path": "ath10k/QCA9888/hw2.0/firmware-5.bin",
+              "version": "10.4-3.9.0.2-00157"
+            },
+            {
+              "path": "ath10k/QCA9888/hw2.0/notice_ath10k_firmware-5.txt"
+            },
+            {
+              "path": "ath10k/QCA9984/hw1.0/board-2.bin"
+            },
+            {
+              "path": "ath10k/QCA9984/hw1.0/firmware-5.bin",
+              "version": "10.4-3.9.0.2-00157"
+            },
+            {
+              "path": "ath10k/QCA9984/hw1.0/notice_ath10k_firmware-5.txt"
+            },
+            {
+              "path": "ath10k/QCA9377/hw1.0/firmware-6.bin",
+              "version": "WLAN.TF.2.1-00021-QCARMSWP-1"
+            },
+            {
+              "path": "ath10k/QCA9377/hw1.0/notice_ath10k_firmware-6.txt"
+            },
+            {
+              "path": "ath10k/WCN3990/hw1.0/board-2.bin"
+            },
+            {
+              "path": "ath10k/WCN3990/hw1.0/firmware-5.bin"
+            },
+            {
+              "path": "ath10k/WCN3990/hw1.0/wlanmdsp.mbn",
+              "version": "WLAN.HL.2.0-01387-QCAHLSWMTPLZ-1"
+            },
+            {
+              "path": "ath10k/WCN3990/hw1.0/notice.txt_wlanmdsp"
+            },
+            {
+              "path": "ath10k/WCN3990/hw1.0/shikra/firmware-5.bin"
+            },
+            {
+              "path": "ath10k/WCN3990/hw1.0/shikra/wlanmdsp.mbn",
+              "version": "WLAN.HL.3.3.7.c5-00282-QCAHLSWMTPL-1"
+            },
+            {
+              "path": "ath10k/WCN3990/hw1.0/shikra/notice.txt_wlanmdsp"
+            }
+          ],
+          "links": [
+            {
+              "path": "qcom/sdm845/wlanmdsp.mbn",
+              "target": "../../ath10k/WCN3990/hw1.0/wlanmdsp.mbn"
+            },
+            {
+              "path": "qcom/sdm845/SHIFT/axolotl/wlanmdsp.mbn",
+              "target": "../../../../ath10k/WCN3990/hw1.0/wlanmdsp.mbn"
+            },
+            {
+              "path": "qcom/shikra/wlanmdsp.mbn",
+              "target": "../../ath10k/WCN3990/hw1.0/shikra/wlanmdsp.mbn"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.QualcommAtheros-ath10k for details",
+            "files": [
+              "LICENSE.QualcommAtheros-ath10k"
+            ],
+            "spdx": "LicenseRef-LICENSE.QualcommAtheros-ath10k"
+          }
+        },
+        {
+          "files": [
+            {
+              "path": "ath10k/WCN3990/hw1.0/qcm2290/wlanmdsp.mbn",
+              "version": "WLAN.HL.3.3.7.c2-00931-QCAHLSWMTPLZ-1"
+            },
+            {
+              "path": "ath10k/WCN3990/hw1.0/qcm2290/firmware-5.bin"
+            }
+          ],
+          "links": [
+            {
+              "path": "ath10k/WCN3990/hw1.0/qrb4210/wlanmdsp.mbn",
+              "target": "../qcm2290/wlanmdsp.mbn"
+            },
+            {
+              "path": "qcom/qcm2290/wlanmdsp.mbn",
+              "target": "../../ath10k/WCN3990/hw1.0/qcm2290/wlanmdsp.mbn"
+            },
+            {
+              "path": "qcom/qrb4210/wlanmdsp.mbn",
+              "target": "../../ath10k/WCN3990/hw1.0/qcm2290/wlanmdsp.mbn"
+            },
+            {
+              "path": "ath10k/WCN3990/hw1.0/qrb4210/firmware-5.bin",
+              "target": "../qcm2290/firmware-5.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.qcom and NOTICE.qcom for details",
+            "files": [
+              "LICENSE.qcom",
+              "NOTICE.qcom"
+            ],
+            "spdx": "LicenseRef-LICENSE.qcom"
+          }
+        }
+      ]
+    }
+  ]
+}

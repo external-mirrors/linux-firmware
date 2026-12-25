@@ -1,0 +1,39 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "bnx2",
+      "description": "Broadcom NetXtremeII",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "bnx2/bnx2-mips-06-6.2.3.fw"
+            },
+            {
+              "path": "bnx2/bnx2-mips-09-6.2.1b.fw"
+            },
+            {
+              "path": "bnx2/bnx2-rv2p-06-6.0.15.fw"
+            },
+            {
+              "path": "bnx2/bnx2-rv2p-09-6.0.17.fw"
+            },
+            {
+              "path": "bnx2/bnx2-rv2p-09ax-6.0.17.fw"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.bnx2 for details.",
+            "files": [
+              "LICENCE.bnx2"
+            ],
+            "spdx": "LicenseRef-LICENCE.bnx2"
+          },
+          "notes": "Found in hex form in kernel source."
+        }
+      ]
+    }
+  ]
+}

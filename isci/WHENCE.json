@@ -1,0 +1,29 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "isci",
+      "description": "Intel C600 SAS controller driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "isci/isci_firmware.bin"
+            }
+          ],
+          "sources": [
+            "isci/"
+          ],
+          "license": {
+            "text": "GPLv2. See GPL-2.0 for details.",
+            "files": [
+              "GPL-2.0"
+            ],
+            "spdx": "GPL-2.0-only"
+          }
+        }
+      ]
+    }
+  ]
+}

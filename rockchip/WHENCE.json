@@ -1,0 +1,48 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "rk3399-dptx",
+      "description": "ROCKCHIP rk3399 dptx firmware",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "rockchip/dptx.bin",
+              "version": "3.1"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.rockchip for details.",
+            "files": [
+              "LICENCE.rockchip"
+            ],
+            "spdx": "LicenseRef-LICENCE.rockchip"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "phy-rockchip-snps-pcie3",
+      "description": "ROCKCHIP PCIe3 PHY firmware",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "rockchip/pcie3-t22-c8g2-1.6.3-202a-p7.fw",
+              "version": "1.6.3"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.rockchip for details.",
+            "files": [
+              "LICENCE.rockchip"
+            ],
+            "spdx": "LicenseRef-LICENCE.rockchip"
+          }
+        }
+      ]
+    }
+  ]
+}

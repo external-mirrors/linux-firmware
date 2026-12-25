@@ -1,0 +1,124 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "en8811h",
+      "description": "Airoha 2.5G Ethernet Phy",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "airoha/EthMD32.dm.bin"
+            },
+            {
+              "path": "airoha/EthMD32.DSP.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.airoha for details.",
+            "files": [
+              "LICENSE.airoha"
+            ],
+            "spdx": "LicenseRef-LICENSE.airoha"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "an8811hb",
+      "description": "Airoha 2.5G Ethernet Phy",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "airoha/an8811hb/EthMD32_CRC.DM.bin"
+            },
+            {
+              "path": "airoha/an8811hb/EthMD32_CRC.DSP.bin",
+              "version": "26071602"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.airoha for details.",
+            "files": [
+              "LICENSE.airoha"
+            ],
+            "spdx": "LicenseRef-LICENSE.airoha"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "airoha-npu-7581",
+      "description": "Airoha Network Processor Unit driver for EN7581 SoC",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "airoha/en7581_npu_data.bin"
+            },
+            {
+              "path": "airoha/en7581_npu_rv32.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.airoha for details.",
+            "files": [
+              "LICENSE.airoha"
+            ],
+            "spdx": "LicenseRef-LICENSE.airoha"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "airoha-npu-7581-mt7996",
+      "description": "Airoha Network Processor Unit driver for EN7581 SoC used for MT7990 offloading",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "airoha/en7581_MT7996_npu_data.bin"
+            },
+            {
+              "path": "airoha/en7581_MT7996_npu_rv32.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.airoha for details.",
+            "files": [
+              "LICENSE.airoha"
+            ],
+            "spdx": "LicenseRef-LICENSE.airoha"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "airoha-npu-7583",
+      "description": "Airoha Network Processor Unit driver for AN7583 SoC",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "airoha/an7583_npu_data.bin",
+              "version": "0.5"
+            },
+            {
+              "path": "airoha/an7583_npu_rv32.bin",
+              "version": "0.5"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.airoha for details.",
+            "files": [
+              "LICENSE.airoha"
+            ],
+            "spdx": "LicenseRef-LICENSE.airoha"
+          }
+        }
+      ]
+    }
+  ]
+}

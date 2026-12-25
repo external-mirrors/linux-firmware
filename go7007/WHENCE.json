@@ -1,0 +1,67 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "go7007",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "go7007/s2250-1.fw"
+            },
+            {
+              "path": "go7007/s2250-2.fw"
+            }
+          ],
+          "links": [
+            {
+              "path": "s2250.fw",
+              "target": "go7007/s2250-2.fw"
+            },
+            {
+              "path": "s2250_loader.fw",
+              "target": "go7007/s2250-1.fw"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.sensoray for details",
+            "files": [
+              "LICENCE.sensoray"
+            ],
+            "spdx": "LicenseRef-LICENCE.sensoray"
+          }
+        },
+        {
+          "files": [
+            {
+              "path": "go7007/go7007fw.bin"
+            },
+            {
+              "path": "go7007/go7007tv.bin"
+            },
+            {
+              "path": "go7007/lr192.fw"
+            },
+            {
+              "path": "go7007/px-m402u.fw"
+            },
+            {
+              "path": "go7007/px-tv402u.fw"
+            },
+            {
+              "path": "go7007/wis-startrek.fw"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.go7007 for details",
+            "files": [
+              "LICENCE.go7007"
+            ],
+            "spdx": "LicenseRef-LICENCE.go7007"
+          }
+        }
+      ]
+    }
+  ]
+}

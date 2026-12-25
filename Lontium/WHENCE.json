@@ -1,0 +1,98 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "lt7911exc",
+      "description": "Lontium EDP to MIPI DSI bridge",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "Lontium/lt7911exc_fw.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.Lontium for details.",
+            "files": [
+              "LICENSE.Lontium"
+            ],
+            "spdx": "LicenseRef-LICENSE.Lontium"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "lt8713sx",
+      "description": "Lontium DP Hub",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "Lontium/lt8713sx_fw.bin"
+            }
+          ],
+          "links": [
+            {
+              "path": "lt8713sx_fw.bin",
+              "target": "Lontium/lt8713sx_fw.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.Lontium for details.",
+            "files": [
+              "LICENSE.Lontium"
+            ],
+            "spdx": "LicenseRef-LICENSE.Lontium"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "lt9611c",
+      "description": "Lontium MIPI DSI to HDMI bridge",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "Lontium/lt9611c_fw.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.Lontium for details.",
+            "files": [
+              "LICENSE.Lontium"
+            ],
+            "spdx": "LicenseRef-LICENSE.Lontium"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "lt9611uxc",
+      "description": "Lontium DSI to HDMI bridge",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "Lontium/lt9611uxc_fw.bin"
+            }
+          ],
+          "links": [
+            {
+              "path": "lt9611uxc_fw.bin",
+              "target": "Lontium/lt9611uxc_fw.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.Lontium for details.",
+            "files": [
+              "LICENSE.Lontium"
+            ],
+            "spdx": "LicenseRef-LICENSE.Lontium"
+          }
+        }
+      ]
+    }
+  ]
+}

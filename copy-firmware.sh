@@ -1,7 +1,7 @@
 #!/bin/sh
 # SPDX-License-Identifier: GPL-2.0
 #
-# Copy firmware files based on WHENCE list
+# Copy firmware files based on WHENCE.json manifest
 #
 
 verbose=:
@@ -11,9 +11,12 @@ compext=
 destdir=
 num_jobs=1
 prefix=
+arch=all
+parallel_args_file=
+install_list=
 
 usage() {
-    echo "Usage: $0 [-v] [-jN] [-p <path>] [--xz|--zstd] <destination directory>"
+    echo "Usage: $0 [-v] [-jN] [-p <path>] [-a <arch>] [--xz|--zstd] <destination directory>"
 }
 
 err() {
@@ -58,19 +61,34 @@ while test $# -gt 0; do
                     warn "running without parallel compression"
                     num_jobs=1
             fi
-            parallel_args_file=$(mktemp)
-            trap 'rm -f $parallel_args_file' EXIT INT QUIT TERM
             shift
             ;;
 
         -p | --path)
-            # No path in WHENCE begins with a dash, so an option here means
+            # No path in WHENCE.json begins with a dash, so an option here means
             # that the path was left out.
             case "$2" in
                 "" | -*) err "$1 requires a path argument" ;;
             esac
             prefix="$2"
             shift 2
+            ;;
+
+        -a | --arch)
+            case "$2" in
+                all | alpha | arc | arm | aarch64 | csky | hexagon | i386 | \
+                loongarch32 | loongarch64 | m68k | microblaze | mips | \
+                mipsel | mips64 | mips64el | nios2 | openrisc | parisc | \
+                parisc64 | ppc | ppc64 | ppc64le | powernv | riscv32 | \
+                riscv64 | s390 | s390x | sh | sparc | sparc64 | um | \
+                x86_64 | xtensa)
+                    arch="$2"
+                    shift 2
+                    ;;
+                *)
+                    err "$1 requires 'all' or a supported Linux kernel architecture"
+                    ;;
+            esac
             ;;
 
         --xz)
@@ -120,32 +138,41 @@ if test -z "$destdir"; then
 fi
 
 # If -p <path> is specified, then only install paths/files/links that
-# start with <path>.  This allow for a partial installation, e.g.
+# start with <path>.  This allows for a partial installation, e.g.
 # everything only from one vendor.
 prefix="${prefix#/}"
-
-# Escape the regular expression metacharacters in <path> so that the grep call
-# below doesn't get confused.
-prefix_re=$(printf '%s' "$prefix" | sed -e 's/[][\.*+?(){}|^$]/\\&/g')
 
 if test -d "$destdir"; then
     find "$destdir" -type d -empty >/dev/null || warn "destination folder is not empty."
 fi
 
 if test -e .git/config; then
-    $verbose "Checking that WHENCE file is formatted properly"
+    $verbose "Checking that WHENCE.json file is formatted properly"
     ./check_whence.py || err "check_whence.py has detected errors."
+fi
+
+trap 'rm -f "$install_list" "$parallel_args_file"' EXIT INT QUIT TERM
+install_list=$(mktemp)
+if [ "$num_jobs" -gt 1 ]; then
+    parallel_args_file=$(mktemp)
 fi
 
 if test -n "$prefix"; then
     $verbose "installing only files and links starting with $prefix"
-    grep -qE "^(RawFile|File|Link): *\"?$prefix_re" WHENCE ||
-        err "no files or links in WHENCE start with \"$prefix\""
+fi
+if test "$arch" != "all"; then
+    $verbose "installing only firmware for architecture $arch (plus arch 'all')"
 fi
 
-# The optional quote in the patterns below covers paths that contain spaces
-# shellcheck disable=SC2162 # file/folder name can include escaped symbols
-grep -E "^(RawFile|File): *\"?$prefix_re" WHENCE | sed -E -e 's/^(RawFile|File): */\1 /;s/"//g' | while read k f; do
+./check_whence.py --list-install --prefix "$prefix" --arch "$arch" > "$install_list" ||
+    err "failed to resolve install list from WHENCE.json"
+
+tab=$(printf '\t')
+
+while IFS="$tab" read -r k f _; do
+    if test "$k" = "Link"; then
+        continue
+    fi
     install -d "$destdir/$(dirname "$f")"
     $verbose "copying/compressing file $f$compext"
     if test "$compress" != "cat" && test "$k" = "RawFile"; then
@@ -162,14 +189,16 @@ grep -E "^(RawFile|File): *\"?$prefix_re" WHENCE | sed -E -e 's/^(RawFile|File):
             $compress "$f" > "$destdir/$f$compext"
         fi
     fi
-done
-if [ "$num_jobs" -gt 1 ]; then
+done < "$install_list"
+if [ "$num_jobs" -gt 1 ] && [ -s "$parallel_args_file" ]; then
     parallel -j"$num_jobs" -a "$parallel_args_file"
-    echo > "$parallel_args_file" # prepare for next run
+    : > "$parallel_args_file" # prepare for next run
 fi
 
-# shellcheck disable=SC2162 # file/folder name can include escaped symbols
-grep -E "^Link: *\"?$prefix_re" WHENCE | sed -e 's/^Link: *//g;s/-> //g' | while read l t; do
+while IFS="$tab" read -r k l t; do
+    if test "$k" != "Link"; then
+        continue
+    fi
     directory="$destdir/$(dirname "$l")"
     install -d "$directory"
     target="$(cd "$directory" && realpath -m -s "$t")"
@@ -181,7 +210,7 @@ grep -E "^Link: *\"?$prefix_re" WHENCE | sed -e 's/^Link: *//g;s/-> //g' | while
             ln -s "$t" "$destdir/$l"
         fi
     else
-        # Test for situations where a partial installation results in a
+        # Test for situations where a partial installation results in
         # a symlink to a file outside the given <path>.  This could happen,
         # for example, if <path> specifies a small subset of all the files
         # from one vendor.
@@ -196,13 +225,13 @@ grep -E "^Link: *\"?$prefix_re" WHENCE | sed -e 's/^Link: *//g;s/-> //g' | while
             ln -s "$t$compext" "$destdir/$l$compext"
         fi
     fi
-done
-if [ "$num_jobs" -gt 1 ]; then
+done < "$install_list"
+if [ "$num_jobs" -gt 1 ] && [ -s "$parallel_args_file" ]; then
     parallel -j"$num_jobs" -a "$parallel_args_file"
 fi
 
 # Verify no broken symlinks
-if test "$(find "$destdir" -xtype l | wc -l)" -ne 0 ; then
+if test -d "$destdir" && test "$(find "$destdir" -xtype l | wc -l)" -ne 0 ; then
     err "Broken symlinks found:\n$(find "$destdir" -xtype l)"
 fi
 

@@ -1,0 +1,37 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "wfx",
+      "description": "Silicon Labs Wi-Fi Transceiver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "wfx/wfm_wf200_C0.sec",
+              "version": "3.18"
+            },
+            {
+              "path": "wfx/brd4001a.pds"
+            },
+            {
+              "path": "wfx/brd8022a.pds"
+            },
+            {
+              "path": "wfx/brd8023a.pds"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.wf200 for details.",
+            "files": [
+              "LICENCE.wf200"
+            ],
+            "spdx": "LicenseRef-LICENCE.wf200"
+          },
+          "notes": "The firmware itself originates from https://github.com/SiliconLabs/wfx-firmware\n\nThe *.pds files come from https://github.com/SiliconLabs/wfx-pds\n\nThey have been processed with the tool \"pds_compress\" available on\nhttps://github.com/SiliconLabs/wfx-linux-tools"
+        }
+      ]
+    }
+  ]
+}

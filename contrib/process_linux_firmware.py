@@ -355,7 +355,7 @@ if __name__ == "__main__":
     )
     args = parser.parse_args()
 
-    if not os.path.exists("WHENCE"):
+    if not os.path.exists("WHENCE.json"):
         logging.critical(
             "Please run this script from the root of the linux-firmware repository"
         )

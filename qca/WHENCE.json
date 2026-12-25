@@ -1,0 +1,908 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "btqca",
+      "description": "Qualcomm Atheros Bluetooth support for QCA61x4 USB chips",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "qca/rampatch_usb_00000200.bin"
+            },
+            {
+              "path": "qca/nvm_usb_00000200.bin"
+            },
+            {
+              "path": "qca/rampatch_usb_00000300.bin",
+              "version": "BTFM.RM.2.2.c3-00031-QCABTFMSWP-1"
+            },
+            {
+              "path": "qca/nvm_usb_00000300.bin"
+            },
+            {
+              "path": "qca/rampatch_usb_00000302.bin",
+              "version": "BTFM.RM.4.4.1-00028-QCABTFMSWP-1"
+            },
+            {
+              "path": "qca/nvm_usb_00000302.bin"
+            },
+            {
+              "path": "qca/nvm_usb_00000302_eu.bin"
+            },
+            {
+              "path": "qca/rampatch_usb_00130200.bin",
+              "version": "BTFW.HSP.2.0.0-00634-USB_PATCHZ-2"
+            },
+            {
+              "path": "qca/nvm_usb_00130200.bin"
+            },
+            {
+              "path": "qca/nvm_usb_00130200_0104.bin"
+            },
+            {
+              "path": "qca/nvm_usb_00130200_0107.bin"
+            },
+            {
+              "path": "qca/rampatch_usb_00130201.bin",
+              "version": "BTFW.HSP.2.1.0-00669-USB_UART_PATCHZ-1"
+            },
+            {
+              "path": "qca/nvm_usb_00130201.bin"
+            },
+            {
+              "path": "qca/nvm_usb_00130201_gf.bin"
+            },
+            {
+              "path": "qca/QCA2066/rampatch_usb_00130201.bin",
+              "version": "BTFW.HSP.2.1.0-00680-VER_PATCHZ-2"
+            },
+            {
+              "path": "qca/QCA2066/nvm_usb_00130201_030a.bin"
+            },
+            {
+              "path": "qca/QCA2066/nvm_usb_00130201_gf_030a.bin"
+            },
+            {
+              "path": "qca/rampatch_usb_00190200.bin",
+              "version": "BTFW.HAMILTON.2.0.0-00799-USB_PATCHZ-5"
+            },
+            {
+              "path": "qca/nvm_usb_00190200.bin"
+            },
+            {
+              "path": "qca/nvm_usb_00190200_0104.bin"
+            },
+            {
+              "path": "qca/nvm_usb_00190200_0108.bin"
+            },
+            {
+              "path": "qca/nvm_usb_00190200_0111.bin"
+            }
+          ],
+          "links": [
+            {
+              "path": "qca/rampatch_usb_00000201.bin",
+              "target": "rampatch_usb_00000200.bin"
+            },
+            {
+              "path": "qca/nvm_usb_00000201.bin",
+              "target": "nvm_usb_00000200.bin"
+            },
+            {
+              "path": "qca/nvm_usb_00130200_0105.bin",
+              "target": "nvm_usb_00130200_0104.bin"
+            },
+            {
+              "path": "qca/nvm_usb_00130200_0106.bin",
+              "target": "nvm_usb_00130200.bin"
+            },
+            {
+              "path": "qca/nvm_usb_00130200_0109.bin",
+              "target": "nvm_usb_00130200.bin"
+            },
+            {
+              "path": "qca/nvm_usb_00130200_0110.bin",
+              "target": "nvm_usb_00130200_0104.bin"
+            },
+            {
+              "path": "qca/nvm_usb_00130201_010a.bin",
+              "target": "nvm_usb_00130201.bin"
+            },
+            {
+              "path": "qca/nvm_usb_00130201_010b.bin",
+              "target": "nvm_usb_00130201.bin"
+            },
+            {
+              "path": "qca/nvm_usb_00130201_0303.bin",
+              "target": "nvm_usb_00130201.bin"
+            },
+            {
+              "path": "qca/nvm_usb_00130201_gf_010a.bin",
+              "target": "nvm_usb_00130201_gf.bin"
+            },
+            {
+              "path": "qca/nvm_usb_00130201_gf_010b.bin",
+              "target": "nvm_usb_00130201_gf.bin"
+            },
+            {
+              "path": "qca/nvm_usb_00130201_gf_0303.bin",
+              "target": "nvm_usb_00130201_gf.bin"
+            },
+            {
+              "path": "qca/nvm_usb_00190200_0106.bin",
+              "target": "nvm_usb_00190200_0104.bin"
+            },
+            {
+              "path": "qca/nvm_usb_00190200_0109.bin",
+              "target": "nvm_usb_00190200_0104.bin"
+            },
+            {
+              "path": "qca/nvm_usb_00190200_010a.bin",
+              "target": "nvm_usb_00190200_0104.bin"
+            },
+            {
+              "path": "qca/nvm_usb_00190200_010c.bin",
+              "target": "nvm_usb_00190200_0104.bin"
+            },
+            {
+              "path": "qca/nvm_usb_00190200_010e.bin",
+              "target": "nvm_usb_00190200.bin"
+            },
+            {
+              "path": "qca/nvm_usb_00190200_0110.bin",
+              "target": "nvm_usb_00190200.bin"
+            },
+            {
+              "path": "qca/nvm_usb_00190200_0112.bin",
+              "target": "nvm_usb_00190200.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.QualcommAtheros-ath10k and NOTICE.qca for details",
+            "files": [
+              "LICENSE.QualcommAtheros-ath10k",
+              "NOTICE.qca"
+            ],
+            "spdx": "LicenseRef-LICENSE.QualcommAtheros-ath10k"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "btusb",
+      "description": "Bluetooth USB driver for Qualcomm controllers",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "qca/QCC2072/peripatch_usb_00220100.bin",
+              "version": "BTFW.COLOGNE.1.0.0-00054-PATCH-1"
+            },
+            {
+              "path": "qca/QCC2072/perinvm_usb_00220100.bin"
+            },
+            {
+              "path": "qca/QCC2072/rampatch_usb_00200101.bin",
+              "version": "BTFW.ORNE.1.1.0.c1-00038-PATCH-1"
+            },
+            {
+              "path": "qca/QCC2072/nvm_usb_00200101.bin"
+            },
+            {
+              "path": "qca/QCC2072/nvm_usb_00200101_0021.bin"
+            },
+            {
+              "path": "qca/QCC2072/nvm_usb_00200101_0022.bin"
+            }
+          ],
+          "links": [
+            {
+              "path": "qca/QCC2072/perinvm_usb_00220100_0002.bin",
+              "target": "perinvm_usb_00220100.bin"
+            },
+            {
+              "path": "qca/QCC2072/perinvm_usb_00220100_0006.bin",
+              "target": "perinvm_usb_00220100.bin"
+            },
+            {
+              "path": "qca/QCC2072/perinvm_usb_00220100_0008.bin",
+              "target": "perinvm_usb_00220100.bin"
+            },
+            {
+              "path": "qca/QCC2072/perinvm_usb_00220100_000f.bin",
+              "target": "perinvm_usb_00220100.bin"
+            },
+            {
+              "path": "qca/QCC2072/perinvm_usb_00220100_0011.bin",
+              "target": "perinvm_usb_00220100.bin"
+            },
+            {
+              "path": "qca/QCC2072/perinvm_usb_00220100_0013.bin",
+              "target": "perinvm_usb_00220100.bin"
+            },
+            {
+              "path": "qca/QCC2072/perinvm_usb_00220100_001e.bin",
+              "target": "perinvm_usb_00220100.bin"
+            },
+            {
+              "path": "qca/QCC2072/perinvm_usb_00220100_001f.bin",
+              "target": "perinvm_usb_00220100.bin"
+            },
+            {
+              "path": "qca/QCC2072/perinvm_usb_00220100_0021.bin",
+              "target": "perinvm_usb_00220100.bin"
+            },
+            {
+              "path": "qca/QCC2072/perinvm_usb_00220100_0022.bin",
+              "target": "perinvm_usb_00220100.bin"
+            },
+            {
+              "path": "qca/QCC2072/perinvm_usb_00220100_0201.bin",
+              "target": "perinvm_usb_00220100.bin"
+            },
+            {
+              "path": "qca/QCC2072/perinvm_usb_00220100_0601.bin",
+              "target": "perinvm_usb_00220100.bin"
+            },
+            {
+              "path": "qca/QCC2072/perinvm_usb_00220100_0604.bin",
+              "target": "perinvm_usb_00220100.bin"
+            },
+            {
+              "path": "qca/QCC2072/perinvm_usb_00220100_0605.bin",
+              "target": "perinvm_usb_00220100.bin"
+            },
+            {
+              "path": "qca/QCC2072/perinvm_usb_00220100_0606.bin",
+              "target": "perinvm_usb_00220100.bin"
+            },
+            {
+              "path": "qca/QCC2072/nvm_usb_00200101_0002.bin",
+              "target": "nvm_usb_00200101.bin"
+            },
+            {
+              "path": "qca/QCC2072/nvm_usb_00200101_0006.bin",
+              "target": "nvm_usb_00200101.bin"
+            },
+            {
+              "path": "qca/QCC2072/nvm_usb_00200101_0008.bin",
+              "target": "nvm_usb_00200101.bin"
+            },
+            {
+              "path": "qca/QCC2072/nvm_usb_00200101_000f.bin",
+              "target": "nvm_usb_00200101.bin"
+            },
+            {
+              "path": "qca/QCC2072/nvm_usb_00200101_0011.bin",
+              "target": "nvm_usb_00200101.bin"
+            },
+            {
+              "path": "qca/QCC2072/nvm_usb_00200101_0013.bin",
+              "target": "nvm_usb_00200101.bin"
+            },
+            {
+              "path": "qca/QCC2072/nvm_usb_00200101_001a.bin",
+              "target": "nvm_usb_00200101.bin"
+            },
+            {
+              "path": "qca/QCC2072/nvm_usb_00200101_001c.bin",
+              "target": "nvm_usb_00200101.bin"
+            },
+            {
+              "path": "qca/QCC2072/nvm_usb_00200101_001e.bin",
+              "target": "nvm_usb_00200101.bin"
+            },
+            {
+              "path": "qca/QCC2072/nvm_usb_00200101_001f.bin",
+              "target": "nvm_usb_00200101.bin"
+            },
+            {
+              "path": "qca/QCC2072/nvm_usb_00200101_0201.bin",
+              "target": "nvm_usb_00200101.bin"
+            },
+            {
+              "path": "qca/QCC2072/nvm_usb_00200101_0601.bin",
+              "target": "nvm_usb_00200101.bin"
+            },
+            {
+              "path": "qca/QCC2072/nvm_usb_00200101_0604.bin",
+              "target": "nvm_usb_00200101_0021.bin"
+            },
+            {
+              "path": "qca/QCC2072/nvm_usb_00200101_0605.bin",
+              "target": "nvm_usb_00200101_0021.bin"
+            },
+            {
+              "path": "qca/QCC2072/nvm_usb_00200101_0606.bin",
+              "target": "nvm_usb_00200101_0022.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.qcom and NOTICE.qca for details",
+            "files": [
+              "LICENSE.qcom",
+              "NOTICE.qca"
+            ],
+            "spdx": "LicenseRef-LICENSE.qcom"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "btqca",
+      "description": "Qualcomm Atheros Bluetooth support for QCA61x4 serial chips",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "qca/rampatch_00130300.bin",
+              "version": "BTFM.RM.2.2.c3-00031-QCABTFMSWP-1"
+            },
+            {
+              "path": "qca/rampatch_00130302.bin",
+              "version": "BTFM.RM.2.2.c3-00031-QCABTFMSWP-1"
+            },
+            {
+              "path": "qca/rampatch_00230302.bin",
+              "version": "QCA6174_DEV.BLD.0111"
+            },
+            {
+              "path": "qca/nvm_00130300.bin"
+            },
+            {
+              "path": "qca/nvm_00130302.bin"
+            },
+            {
+              "path": "qca/nvm_00230302.bin"
+            },
+            {
+              "path": "qca/rampatch_00440302.bin",
+              "version": "BTFM.RM.4.4.1-00028-QCABTFMSWP-1"
+            },
+            {
+              "path": "qca/nvm_00440302.bin"
+            },
+            {
+              "path": "qca/nvm_00440302_eu.bin"
+            },
+            {
+              "path": "qca/nvm_00440302_i2s_eu.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.QualcommAtheros-ath10k and NOTICE.qca for details",
+            "files": [
+              "LICENSE.QualcommAtheros-ath10k",
+              "NOTICE.qca"
+            ],
+            "spdx": "LicenseRef-LICENSE.QualcommAtheros-ath10k"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "qca",
+      "description": "Qualcomm Atheros Bluetooth support for WCN7750 chips",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "qca/ornbtfw10.tlv",
+              "version": "BTFW.ORNE.1.0.1-00155-PATCH-1"
+            },
+            {
+              "path": "qca/ornnv10.bin",
+              "version": "BTFW.ORNE.1.0.1-00155-PATCH-1"
+            },
+            {
+              "path": "qca/ornbcscal10.bin",
+              "version": "BTFW.ORNE.1.0.1-00155-PATCH-1"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.QualcommAtheros-ath10k and NOTICE.qca for details",
+            "files": [
+              "LICENSE.QualcommAtheros-ath10k",
+              "NOTICE.qca"
+            ],
+            "spdx": "LicenseRef-LICENSE.QualcommAtheros-ath10k"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "btqca",
+      "description": "Qualcomm Atheros Bluetooth support for QCA_QCC2072 chip",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "qca/ornbtfw11.tlv",
+              "version": "BTFW.ORNE.1.1.0-00391-PATCH-1"
+            },
+            {
+              "path": "qca/ornnv11.bin",
+              "version": "BTFW.ORNE.1.1.0-00391-PATCH-1"
+            },
+            {
+              "path": "qca/ornnv11.b18",
+              "version": "BTFW.ORNE.1.1.0-00391-PATCH-1"
+            },
+            {
+              "path": "qca/ornbcscal11.bin",
+              "version": "BTFW.ORNE.1.1.0-00391-PATCH-1"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.QualcommAtheros-ath10k and NOTICE.qca for details",
+            "files": [
+              "LICENSE.QualcommAtheros-ath10k",
+              "NOTICE.qca"
+            ],
+            "spdx": "LicenseRef-LICENSE.QualcommAtheros-ath10k"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "qca",
+      "description": "Qualcomm Atheros Bluetooth support for WCN3950 chips",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "qca/cmbtfw12.tlv",
+              "version": "BTFM.CMC.1.2.0-00218-QCACHROMZ-2"
+            },
+            {
+              "path": "qca/cmbtfw13.tlv",
+              "version": "BTFM.CMC.1.3.0-00184-QCACHROM-1"
+            },
+            {
+              "path": "qca/cmnv12.bin"
+            },
+            {
+              "path": "qca/cmnv13.bin"
+            },
+            {
+              "path": "qca/cmnv13s.bin"
+            },
+            {
+              "path": "qca/cmnv13t.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.qcom and NOTICE.qca for details",
+            "files": [
+              "LICENSE.qcom",
+              "NOTICE.qca"
+            ],
+            "spdx": "LicenseRef-LICENSE.qcom"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "qca",
+      "description": "Qualcomm Atheros Bluetooth support for WCN3988 chips",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "qca/apbtfw10.tlv",
+              "version": "BTFM.CHE.2.0.0-00082-QCACHROMZ-1"
+            },
+            {
+              "path": "qca/apbtfw11.tlv",
+              "version": "BTFM.CHE.2.1.5.c5-00060-QCACHROMZ-3"
+            },
+            {
+              "path": "qca/apnv10.bin"
+            },
+            {
+              "path": "qca/apnv11.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.qcom and NOTICE.qca for details",
+            "files": [
+              "LICENSE.qcom",
+              "NOTICE.qca"
+            ],
+            "spdx": "LicenseRef-LICENSE.qcom"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "qca",
+      "description": "Qualcomm Atheros Bluetooth support for WCN399x chips",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "qca/crbtfw21.tlv",
+              "version": "BTFM.CHE.2.1.3.c7-00024-QCACHROM-1"
+            },
+            {
+              "path": "qca/crnv21.bin"
+            },
+            {
+              "path": "qca/crbtfw32.tlv",
+              "version": "BTFM.CHE.3.2.0.c2-00044-QCACHROMZ-1"
+            },
+            {
+              "path": "qca/crnv32.bin"
+            },
+            {
+              "path": "qca/crnv32u.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.QualcommAtheros-ath10k and NOTICE.qca for details",
+            "files": [
+              "LICENSE.QualcommAtheros-ath10k",
+              "NOTICE.qca"
+            ],
+            "spdx": "LicenseRef-LICENSE.QualcommAtheros-ath10k"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "qca",
+      "description": "Qualcomm Atheros Bluetooth support for WCN6750 chips",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "qca/msbtfw11.mbn",
+              "version": "BTFW.MOSELLE.1.1.3-00107-MSL_PATCHZ-2"
+            },
+            {
+              "path": "qca/msbtfw11.tlv",
+              "version": "BTFW.MOSELLE.1.1.3-00107-MSL_PATCHZ-2"
+            },
+            {
+              "path": "qca/msnv11.bin"
+            },
+            {
+              "path": "qca/msnv11.b0a"
+            },
+            {
+              "path": "qca/msnv11.b09"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.QualcommAtheros-ath10k and NOTICE.qca for details",
+            "files": [
+              "LICENSE.QualcommAtheros-ath10k",
+              "NOTICE.qca"
+            ],
+            "spdx": "LicenseRef-LICENSE.QualcommAtheros-ath10k"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "qca",
+      "description": "Qualcomm Atheros Bluetooth support for WCN685x uart interface chips",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "qca/wcnhpbtfw21.tlv",
+              "version": "BTFW.HSP.2.1.0-00660-USB_UART_PATCHZ-6"
+            },
+            {
+              "path": "qca/wcnhpnv21.bin"
+            },
+            {
+              "path": "qca/wcnhpnv21g.bin"
+            },
+            {
+              "path": "qca/wcnhpnv21.b8c"
+            },
+            {
+              "path": "qca/wcnhpnv21.b9f"
+            },
+            {
+              "path": "qca/wcnhpnv21.ba0"
+            },
+            {
+              "path": "qca/wcnhpnv21.ba1"
+            },
+            {
+              "path": "qca/wcnhpnv21.ba2"
+            },
+            {
+              "path": "qca/wcnhpnv21.ba3"
+            },
+            {
+              "path": "qca/wcnhpnv21.ba4"
+            },
+            {
+              "path": "qca/wcnhpnv21.baa"
+            },
+            {
+              "path": "qca/wcnhpnv21.bb8"
+            },
+            {
+              "path": "qca/wcnhpnv21.b10c"
+            },
+            {
+              "path": "qca/wcnhpnv21.b111"
+            },
+            {
+              "path": "qca/wcnhpnv21g.b8c"
+            },
+            {
+              "path": "qca/wcnhpnv21g.b9f"
+            },
+            {
+              "path": "qca/wcnhpnv21g.ba0"
+            },
+            {
+              "path": "qca/wcnhpnv21g.ba1"
+            },
+            {
+              "path": "qca/wcnhpnv21g.ba2"
+            },
+            {
+              "path": "qca/wcnhpnv21g.ba3"
+            },
+            {
+              "path": "qca/wcnhpnv21g.ba4"
+            },
+            {
+              "path": "qca/wcnhpnv21g.baa"
+            },
+            {
+              "path": "qca/wcnhpnv21g.bb8"
+            },
+            {
+              "path": "qca/wcnhpnv21g.b10c"
+            },
+            {
+              "path": "qca/wcnhpnv21g.b111"
+            },
+            {
+              "path": "qca/wcnhpbtfw10.tlv",
+              "version": "BTFM.HSP.1.0.0-00978-QCAHSPROMZ-2"
+            },
+            {
+              "path": "qca/wcnhpnv10.bin"
+            },
+            {
+              "path": "qca/wcnhpnv10.b06"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.QualcommAtheros-ath10k and NOTICE.qca for details",
+            "files": [
+              "LICENSE.QualcommAtheros-ath10k",
+              "NOTICE.qca"
+            ],
+            "spdx": "LicenseRef-LICENSE.QualcommAtheros-ath10k"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "qca",
+      "description": "Qualcomm Atheros Bluetooth support for QCA2066 chips",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "qca/hpbtfw21.tlv",
+              "version": "BTFW.HSP.2.1.0-00680-VER_PATCHZ-1"
+            },
+            {
+              "path": "qca/hpnv21.bin"
+            },
+            {
+              "path": "qca/hpnv21g.bin"
+            },
+            {
+              "path": "qca/hpnv21.301"
+            },
+            {
+              "path": "qca/hpnv21.302"
+            },
+            {
+              "path": "qca/hpnv21g.301"
+            },
+            {
+              "path": "qca/hpnv21g.302"
+            },
+            {
+              "path": "qca/hpnv21.309"
+            },
+            {
+              "path": "qca/hpnv21g.309"
+            },
+            {
+              "path": "qca/hpnv21.30a"
+            },
+            {
+              "path": "qca/hpnv21g.30a"
+            },
+            {
+              "path": "qca/hpnv21g.30c"
+            },
+            {
+              "path": "qca/hpnv21.b8c"
+            },
+            {
+              "path": "qca/hpnv21.b9f"
+            },
+            {
+              "path": "qca/hpnv21.ba0"
+            },
+            {
+              "path": "qca/hpnv21.ba1"
+            },
+            {
+              "path": "qca/hpnv21.ba2"
+            },
+            {
+              "path": "qca/hpnv21.ba3"
+            },
+            {
+              "path": "qca/hpnv21.ba4"
+            },
+            {
+              "path": "qca/hpnv21.baa"
+            },
+            {
+              "path": "qca/hpnv21.bb8"
+            },
+            {
+              "path": "qca/hpnv21.b10c"
+            },
+            {
+              "path": "qca/hpnv21.b111"
+            },
+            {
+              "path": "qca/hpnv21g.b8c"
+            },
+            {
+              "path": "qca/hpnv21g.b9f"
+            },
+            {
+              "path": "qca/hpnv21g.ba0"
+            },
+            {
+              "path": "qca/hpnv21g.ba1"
+            },
+            {
+              "path": "qca/hpnv21g.ba2"
+            },
+            {
+              "path": "qca/hpnv21g.ba3"
+            },
+            {
+              "path": "qca/hpnv21g.ba4"
+            },
+            {
+              "path": "qca/hpnv21g.baa"
+            },
+            {
+              "path": "qca/hpnv21g.bb8"
+            },
+            {
+              "path": "qca/hpnv21g.b10c"
+            },
+            {
+              "path": "qca/hpnv21g.b111"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.QualcommAtheros-ath10k and NOTICE.qca for details",
+            "files": [
+              "LICENSE.QualcommAtheros-ath10k",
+              "NOTICE.qca"
+            ],
+            "spdx": "LicenseRef-LICENSE.QualcommAtheros-ath10k"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "qca",
+      "description": "Qualcomm Atheros Bluetooth support for QCA6390 chips",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "qca/htbtfw20.tlv",
+              "version": "BTFM.HST.2.0.0-00943-QCACHROM-1"
+            },
+            {
+              "path": "qca/htnv20.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.qcom and NOTICE.qca for details",
+            "files": [
+              "LICENSE.qcom",
+              "NOTICE.qca"
+            ],
+            "spdx": "LicenseRef-LICENSE.qcom"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "qca",
+      "description": "Qualcomm Atheros Bluetooth support for WCN7850 chips",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "qca/hmtbtfw20.tlv",
+              "version": "BTFW.HAMILTON.2.0.1-00349-WOS_PATCHZ-2"
+            },
+            {
+              "path": "qca/hmtnv20.b10f"
+            },
+            {
+              "path": "qca/hmtnv20.b112"
+            },
+            {
+              "path": "qca/hmtnv20.b201"
+            },
+            {
+              "path": "qca/hmtnv20.b202"
+            },
+            {
+              "path": "qca/hmtnv20.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.qcom and NOTICE.qca for details",
+            "files": [
+              "LICENSE.qcom",
+              "NOTICE.qca"
+            ],
+            "spdx": "LicenseRef-LICENSE.qcom"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "qca",
+      "description": "Qualcomm Atheros Bluetooth support for QCA6698AQ chips",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "qca/QCA6698/hpbtfw21.tlv",
+              "version": "BTFW.HSP.2.1.2-00079-PATCH-1"
+            },
+            {
+              "path": "qca/QCA6698/hpnv21.b206"
+            },
+            {
+              "path": "qca/QCA6698/hpnv21.b207"
+            },
+            {
+              "path": "qca/QCA6698/hpnv21.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.qcom-3 and NOTICE.qca for details",
+            "files": [
+              "LICENSE.qcom-3",
+              "NOTICE.qca"
+            ],
+            "spdx": "LicenseRef-LICENSE.qcom-3"
+          }
+        }
+      ]
+    }
+  ]
+}

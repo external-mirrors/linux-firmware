@@ -1,0 +1,1036 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "mt7601u",
+      "description": "MediaTek MT7601U Wireless MACs",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mediatek/mt7601u.bin",
+              "version": "34"
+            }
+          ],
+          "links": [
+            {
+              "path": "mt7601u.bin",
+              "target": "mediatek/mt7601u.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.ralink-a-mediatek-company-firmware for details",
+            "files": [
+              "LICENCE.ralink-a-mediatek-company-firmware"
+            ],
+            "spdx": "LicenseRef-LICENCE.ralink-a-mediatek-company-firmware"
+          },
+          "notes": "Downloaded from http://www.mediatek.com/en/downloads/"
+        }
+      ]
+    },
+    {
+      "driver": "btmtk_usb",
+      "description": "Bluetooth USB driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mediatek/mt7650.bin"
+            }
+          ],
+          "links": [
+            {
+              "path": "mt7650.bin",
+              "target": "mediatek/mt7650.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.ralink-a-mediatek-company-firmware for details",
+            "files": [
+              "LICENCE.ralink-a-mediatek-company-firmware"
+            ],
+            "spdx": "LicenseRef-LICENCE.ralink-a-mediatek-company-firmware"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "mtk-vpu",
+      "description": "MediaTek VPU video processing unit driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mediatek/mt8173/vpu_d.bin"
+            },
+            {
+              "path": "mediatek/mt8173/vpu_p.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.mediatek for details.",
+            "files": [
+              "LICENCE.mediatek"
+            ],
+            "spdx": "LicenseRef-LICENCE.mediatek"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "mt8196",
+      "description": "MediaTek MT8196 Video Controller Processor",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mediatek/mt8196/vcp.img",
+              "version": "v1.0.0"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.mediatek for details.",
+            "files": [
+              "LICENCE.mediatek"
+            ],
+            "spdx": "LicenseRef-LICENCE.mediatek"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "mtk_scp",
+      "description": "MediaTek SCP System Control Processing Driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mediatek/mt8183/scp.img",
+              "version": "v2.0.13324"
+            },
+            {
+              "path": "mediatek/mt8186/scp.img",
+              "version": "v0.0.9"
+            },
+            {
+              "path": "mediatek/mt8192/scp.img",
+              "version": "v2.0.20536"
+            },
+            {
+              "path": "mediatek/mt8195/scp.img",
+              "version": "v2.0.30178"
+            },
+            {
+              "path": "mediatek/mt8188/scp_c0.img",
+              "version": "v2.0.30090"
+            },
+            {
+              "path": "mediatek/mt8189/scp.img",
+              "version": "v1.0.0"
+            }
+          ],
+          "links": [
+            {
+              "path": "mediatek/mt8188/scp.img",
+              "target": "scp_c0.img"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.mediatek for details.",
+            "files": [
+              "LICENCE.mediatek"
+            ],
+            "spdx": "LicenseRef-LICENCE.mediatek"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "btmtk",
+      "description": "MediaTek Bluetooth Driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mediatek/mt7622pr2h.bin",
+              "version": "20180621204904"
+            },
+            {
+              "path": "mediatek/mt7668pr2h.bin",
+              "version": "20180517181834"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.mediatek for details.",
+            "files": [
+              "LICENCE.mediatek"
+            ],
+            "spdx": "LicenseRef-LICENCE.mediatek"
+          },
+          "notes": "# Note: explicitly commented out, since it's duplicated further down\n# File: mediatek/mt7663pr2h.bin\n# Version: 7663e2ccn04-2006030247"
+        }
+      ]
+    },
+    {
+      "driver": "mt76x0",
+      "description": "MediaTek MT76x0 Wireless MACs",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mediatek/mt7610u.bin"
+            },
+            {
+              "path": "mediatek/mt7610e.bin",
+              "version": "2.6"
+            },
+            {
+              "path": "mediatek/mt7650e.bin",
+              "version": "1.0.07-b370"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.mediatek for details.",
+            "files": [
+              "LICENCE.mediatek"
+            ],
+            "spdx": "LicenseRef-LICENCE.mediatek"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "mt76x2e",
+      "description": "MediaTek MT76x2 Wireless MACs",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mediatek/mt7662.bin",
+              "version": "1.9"
+            },
+            {
+              "path": "mediatek/mt7662_rom_patch.bin",
+              "version": "0.0.2_P69"
+            }
+          ],
+          "links": [
+            {
+              "path": "mt7662.bin",
+              "target": "mediatek/mt7662.bin"
+            },
+            {
+              "path": "mt7662_rom_patch.bin",
+              "target": "mediatek/mt7662_rom_patch.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.ralink-a-mediatek-company-firmware for details",
+            "files": [
+              "LICENCE.ralink-a-mediatek-company-firmware"
+            ],
+            "spdx": "LicenseRef-LICENCE.ralink-a-mediatek-company-firmware"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "mt76x2u",
+      "description": "MediaTek MT76x2u Wireless MACs",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mediatek/mt7662u.bin",
+              "version": "1.5"
+            },
+            {
+              "path": "mediatek/mt7662u_rom_patch.bin",
+              "version": "0.0.2_P48"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.mediatek for details.",
+            "files": [
+              "LICENCE.mediatek"
+            ],
+            "spdx": "LicenseRef-LICENCE.mediatek"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "mt7615e",
+      "description": "MediaTek MT7615e Wireless MACs",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mediatek/mt7615_n9.bin",
+              "version": "20200814"
+            },
+            {
+              "path": "mediatek/mt7615_cr4.bin",
+              "version": "20190114"
+            },
+            {
+              "path": "mediatek/mt7615_rom_patch.bin",
+              "version": "20190114"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.mediatek for details.",
+            "files": [
+              "LICENCE.mediatek"
+            ],
+            "spdx": "LicenseRef-LICENCE.mediatek"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "mt7622",
+      "description": "MediaTek MT7622 Wireless MACs",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mediatek/mt7622_n9.bin",
+              "version": "20200630"
+            },
+            {
+              "path": "mediatek/mt7622_rom_patch.bin",
+              "version": "20190114"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.mediatek for details.",
+            "files": [
+              "LICENCE.mediatek"
+            ],
+            "spdx": "LicenseRef-LICENCE.mediatek"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "mt7663",
+      "description": "MediaTek MT7663 Wireless MACs",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mediatek/mt7663pr2h.bin",
+              "version": "7663e2ccn04-2006030247"
+            },
+            {
+              "path": "mediatek/mt7663_n9_v3.bin",
+              "version": "v3.1.1"
+            },
+            {
+              "path": "mediatek/mt7663pr2h_rebb.bin",
+              "version": "7663e2-1802-19091404338b809"
+            },
+            {
+              "path": "mediatek/mt7663_n9_rebb.bin",
+              "version": "7663mp1827-20190914043434"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.mediatek for details.",
+            "files": [
+              "LICENCE.mediatek"
+            ],
+            "spdx": "LicenseRef-LICENCE.mediatek"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "mt7915e",
+      "description": "MediaTek Wireless MACs for MT7915/MT7916/MT7986/MT7981",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mediatek/mt7915_wm.bin",
+              "version": "20220929104145"
+            },
+            {
+              "path": "mediatek/mt7915_wa.bin",
+              "version": "20220929104205"
+            },
+            {
+              "path": "mediatek/mt7915_rom_patch.bin",
+              "version": "20220929104113a"
+            },
+            {
+              "path": "mediatek/mt7915_eeprom.bin",
+              "version": "20200821"
+            },
+            {
+              "path": "mediatek/mt7915_eeprom_dbdc.bin",
+              "version": "20200821"
+            },
+            {
+              "path": "mediatek/mt7916_wm.bin",
+              "version": "20240823"
+            },
+            {
+              "path": "mediatek/mt7916_wa.bin",
+              "version": "20240823"
+            },
+            {
+              "path": "mediatek/mt7916_rom_patch.bin",
+              "version": "20240823"
+            },
+            {
+              "path": "mediatek/mt7916_eeprom.bin",
+              "version": "20211130"
+            },
+            {
+              "path": "mediatek/mt7986_wm.bin",
+              "version": "20260515"
+            },
+            {
+              "path": "mediatek/mt7986_wm_mt7975.bin",
+              "version": "20260515"
+            },
+            {
+              "path": "mediatek/mt7986_wa.bin",
+              "version": "20260515"
+            },
+            {
+              "path": "mediatek/mt7986_rom_patch.bin",
+              "version": "20260515"
+            },
+            {
+              "path": "mediatek/mt7986_rom_patch_mt7975.bin",
+              "version": "20260515"
+            },
+            {
+              "path": "mediatek/mt7986_eeprom_mt7976.bin",
+              "version": "20211105"
+            },
+            {
+              "path": "mediatek/mt7986_eeprom_mt7976_dbdc.bin",
+              "version": "20220223"
+            },
+            {
+              "path": "mediatek/mt7986_eeprom_mt7976_dual.bin",
+              "version": "20211115"
+            },
+            {
+              "path": "mediatek/mt7986_eeprom_mt7975_dual.bin",
+              "version": "20220208"
+            },
+            {
+              "path": "mediatek/mt7981_wm.bin",
+              "version": "20260515"
+            },
+            {
+              "path": "mediatek/mt7981_wa.bin",
+              "version": "20260515"
+            },
+            {
+              "path": "mediatek/mt7981_rom_patch.bin",
+              "version": "20260515"
+            },
+            {
+              "path": "mediatek/mt7981_eeprom_mt7976_dbdc.bin",
+              "version": "20260515"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.mediatek for details.",
+            "files": [
+              "LICENCE.mediatek"
+            ],
+            "spdx": "LicenseRef-LICENCE.mediatek"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "mt7902",
+      "description": "MediaTek MT7902 Wireless MACs",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mediatek/WIFI_MT7902_patch_mcu_1_1_hdr.bin",
+              "version": "20251212032046a"
+            },
+            {
+              "path": "mediatek/WIFI_RAM_CODE_MT7902_1.bin",
+              "version": "20251212032127"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.mediatek for details.",
+            "files": [
+              "LICENCE.mediatek"
+            ],
+            "spdx": "LicenseRef-LICENCE.mediatek"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "mt7902",
+      "description": "MediaTek MT7902 bluetooth chipset",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mediatek/BT_RAM_CODE_MT7902_1_1_hdr.bin",
+              "version": "20250826211444"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.mediatek for details.",
+            "files": [
+              "LICENCE.mediatek"
+            ],
+            "spdx": "LicenseRef-LICENCE.mediatek"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "mt7920",
+      "description": "MediaTek MT7920 Wireless MACs",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mediatek/WIFI_MT7961_patch_mcu_1a_2_hdr.bin",
+              "version": "20261207090853a"
+            },
+            {
+              "path": "mediatek/WIFI_RAM_CODE_MT7961_1a.bin",
+              "version": "20261207090802"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.mediatek for details.",
+            "files": [
+              "LICENCE.mediatek"
+            ],
+            "spdx": "LicenseRef-LICENCE.mediatek"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "mt7920",
+      "description": "MediaTek MT7920 bluetooth chipset",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mediatek/BT_RAM_CODE_MT7961_1a_2_hdr.bin",
+              "version": "20261207091145"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.mediatek for details.",
+            "files": [
+              "LICENCE.mediatek"
+            ],
+            "spdx": "LicenseRef-LICENCE.mediatek"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "mt7921",
+      "description": "MediaTek MT7921 Wireless MACs",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mediatek/WIFI_MT7961_patch_mcu_1_2_hdr.bin",
+              "version": "20261207090846a"
+            },
+            {
+              "path": "mediatek/WIFI_RAM_CODE_MT7961_1.bin",
+              "version": "20261207090802"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.mediatek for details.",
+            "files": [
+              "LICENCE.mediatek"
+            ],
+            "spdx": "LicenseRef-LICENCE.mediatek"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "mt7921",
+      "description": "MediaTek MT7921 bluetooth chipset",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mediatek/BT_RAM_CODE_MT7961_1_2_hdr.bin",
+              "version": "20261207091133"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.mediatek for details.",
+            "files": [
+              "LICENCE.mediatek"
+            ],
+            "spdx": "LicenseRef-LICENCE.mediatek"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "mt7922",
+      "description": "MediaTek MT7922 Wireless MACs",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mediatek/WIFI_MT7922_patch_mcu_1_1_hdr.bin",
+              "version": "20261202143209a"
+            },
+            {
+              "path": "mediatek/WIFI_RAM_CODE_MT7922_1.bin",
+              "version": "20261202143312"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.mediatek for details.",
+            "files": [
+              "LICENCE.mediatek"
+            ],
+            "spdx": "LicenseRef-LICENCE.mediatek"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "mt7922",
+      "description": "MediaTek MT7922 bluetooth chipset",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mediatek/BT_RAM_CODE_MT7922_1_1_hdr.bin",
+              "version": "20261202143719"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.mediatek for details.",
+            "files": [
+              "LICENCE.mediatek"
+            ],
+            "spdx": "LicenseRef-LICENCE.mediatek"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "mt7925",
+      "description": "MediaTek MT7925 Wireless MACs",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mediatek/mt7925/WIFI_MT7925_PATCH_MCU_1_1_hdr.bin",
+              "version": "20261126112940a"
+            },
+            {
+              "path": "mediatek/mt7925/WIFI_RAM_CODE_MT7925_1_1.bin",
+              "version": "20261126113102"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.mediatek for details.",
+            "files": [
+              "LICENCE.mediatek"
+            ],
+            "spdx": "LicenseRef-LICENCE.mediatek"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "mt7925",
+      "description": "MediaTek MT7925 bluetooth chipset",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mediatek/mt7925/BT_RAM_CODE_MT7925_1_1_hdr.bin",
+              "version": "20261126113256"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.mediatek for details.",
+            "files": [
+              "LICENCE.mediatek"
+            ],
+            "spdx": "LicenseRef-LICENCE.mediatek"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "mt7927",
+      "description": "MediaTek MT7927 Wireless MACs",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mediatek/mt7927/WIFI_MT6639_PATCH_MCU_2_1_hdr.bin",
+              "version": "20260414133750a"
+            },
+            {
+              "path": "mediatek/mt7927/WIFI_RAM_CODE_MT6639_2_1.bin",
+              "version": "20260414134255"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.mediatek for details.",
+            "files": [
+              "LICENCE.mediatek"
+            ],
+            "spdx": "LicenseRef-LICENCE.mediatek"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "mt7928",
+      "description": "MediaTek MT7928 Wireless MACs",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mediatek/mt7928/CBMCU_CODE_MT7935_1_1.bin",
+              "version": "20261130T140504"
+            },
+            {
+              "path": "mediatek/mt7928/WIFI_MT7935_PATCH_MCU_1_1_hdr.bin",
+              "version": "20261130140526a"
+            },
+            {
+              "path": "mediatek/mt7928/WIFI_MT7935_PHY_RAM_CODE_1_1.bin",
+              "version": "20261130140516"
+            },
+            {
+              "path": "mediatek/mt7928/WIFI_RAM_CODE_MT7935_1_1.bin",
+              "version": "20261130140707"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.mediatek for details.",
+            "files": [
+              "LICENCE.mediatek"
+            ],
+            "spdx": "LicenseRef-LICENCE.mediatek"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "mt7928",
+      "description": "MediaTek MT7928 bluetooth chipset",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mediatek/mt7928/BT_RAM_CODE_MT7935_1_1_hdr.bin",
+              "version": "20261130140646"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.mediatek for details.",
+            "files": [
+              "LICENCE.mediatek"
+            ],
+            "spdx": "LicenseRef-LICENCE.mediatek"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "mtk-2p5ge",
+      "description": "MediaTek MT798x Internal 2.5G Ethernet Phy",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mediatek/mt7988/i2p5ge-phy-pmb.bin",
+              "version": "20241030"
+            },
+            {
+              "path": "mediatek/mt7987/i2p5ge-phy-DSPBitTb.bin",
+              "version": "20250822"
+            },
+            {
+              "path": "mediatek/mt7987/i2p5ge-phy-pmb.bin",
+              "version": "20250822"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.mediatek for details.",
+            "files": [
+              "LICENCE.mediatek"
+            ],
+            "spdx": "LicenseRef-LICENCE.mediatek"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "mt7996e",
+      "description": "MediaTek Wireless MACs for MT7996/MT7992/MT7990",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mediatek/mt7996/mt7996_wm.bin",
+              "version": "20260310125322"
+            },
+            {
+              "path": "mediatek/mt7996/mt7996_wm_233.bin",
+              "version": "20260311120212"
+            },
+            {
+              "path": "mediatek/mt7996/mt7996_wm_tm.bin",
+              "version": "20260311120212"
+            },
+            {
+              "path": "mediatek/mt7996/mt7996_wm_tm_233.bin",
+              "version": "20260311120212"
+            },
+            {
+              "path": "mediatek/mt7996/mt7996_wa.bin",
+              "version": "20260311120325"
+            },
+            {
+              "path": "mediatek/mt7996/mt7996_wa_233.bin",
+              "version": "20260311120618"
+            },
+            {
+              "path": "mediatek/mt7996/mt7996_rom_patch.bin",
+              "version": "20260311120419a"
+            },
+            {
+              "path": "mediatek/mt7996/mt7996_rom_patch_233.bin",
+              "version": "20260311120705a"
+            },
+            {
+              "path": "mediatek/mt7996/mt7996_dsp.bin",
+              "version": "20260311120212"
+            },
+            {
+              "path": "mediatek/mt7996/mt7996_eeprom.bin",
+              "version": "20230518"
+            },
+            {
+              "path": "mediatek/mt7996/mt7996_eeprom_2i5i6i.bin",
+              "version": "20230529"
+            },
+            {
+              "path": "mediatek/mt7996/mt7996_eeprom_233.bin",
+              "version": "20240710"
+            },
+            {
+              "path": "mediatek/mt7996/mt7996_eeprom_233_2i5i6i.bin",
+              "version": "20231129"
+            },
+            {
+              "path": "mediatek/mt7996/mt7992_wm.bin",
+              "version": "20260310125322"
+            },
+            {
+              "path": "mediatek/mt7996/mt7992_wm_23.bin",
+              "version": "20260310125322"
+            },
+            {
+              "path": "mediatek/mt7996/mt7992_wm_tm.bin",
+              "version": "20260310125322"
+            },
+            {
+              "path": "mediatek/mt7996/mt7992_wm_tm_23.bin",
+              "version": "20260310125322"
+            },
+            {
+              "path": "mediatek/mt7996/mt7992_wa.bin",
+              "version": "20260310125812"
+            },
+            {
+              "path": "mediatek/mt7996/mt7992_wa_23.bin",
+              "version": "20260310125526"
+            },
+            {
+              "path": "mediatek/mt7996/mt7992_rom_patch.bin",
+              "version": "20260310125447a"
+            },
+            {
+              "path": "mediatek/mt7996/mt7992_rom_patch_23.bin",
+              "version": "20260310125531a"
+            },
+            {
+              "path": "mediatek/mt7996/mt7992_dsp.bin",
+              "version": "20260310125322"
+            },
+            {
+              "path": "mediatek/mt7996/mt7992_dsp_23.bin",
+              "version": "20260310125322"
+            },
+            {
+              "path": "mediatek/mt7996/mt7992_eeprom.bin",
+              "version": "20230928"
+            },
+            {
+              "path": "mediatek/mt7996/mt7992_eeprom_2i5i.bin",
+              "version": "20231018"
+            },
+            {
+              "path": "mediatek/mt7996/mt7992_eeprom_2i5e.bin",
+              "version": "20230912"
+            },
+            {
+              "path": "mediatek/mt7996/mt7992_eeprom_23.bin",
+              "version": "20231006"
+            },
+            {
+              "path": "mediatek/mt7996/mt7992_eeprom_23_2i5i.bin",
+              "version": "20230811"
+            },
+            {
+              "path": "mediatek/mt7996/mt7990_wm.bin",
+              "version": "20260310181622"
+            },
+            {
+              "path": "mediatek/mt7996/mt7990_wm_tm.bin",
+              "version": "20260310181622"
+            },
+            {
+              "path": "mediatek/mt7996/mt7990_rom_patch.bin",
+              "version": "20260310181840a"
+            },
+            {
+              "path": "mediatek/mt7996/mt7990_eeprom.bin",
+              "version": "20240910"
+            },
+            {
+              "path": "mediatek/mt7996/mt7990_eeprom_2i5i.bin",
+              "version": "20240906"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.mediatek for details.",
+            "files": [
+              "LICENCE.mediatek"
+            ],
+            "spdx": "LicenseRef-LICENCE.mediatek"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "mtk_wed",
+      "description": "MediaTek Wireless Ethernet Dispatcher",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mediatek/mt7986_wo_0.bin",
+              "version": "20240823"
+            },
+            {
+              "path": "mediatek/mt7986_wo_1.bin",
+              "version": "20240823"
+            },
+            {
+              "path": "mediatek/mt7981_wo.bin",
+              "version": "20240823"
+            },
+            {
+              "path": "mediatek/mt7988/mt7988_wo_0.bin",
+              "version": "20230218204509"
+            },
+            {
+              "path": "mediatek/mt7988/mt7988_wo_1.bin",
+              "version": "20230218204316"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.mediatek for details.",
+            "files": [
+              "LICENCE.mediatek"
+            ],
+            "spdx": "LicenseRef-LICENCE.mediatek"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "mtk-sof",
+      "description": "MediaTek Sound Open Firmware driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "mediatek/sof/sof-mt8186.ri"
+            },
+            {
+              "path": "mediatek/sof/sof-mt8186.ldc"
+            },
+            {
+              "path": "mediatek/sof-tplg/sof-mt8186.tplg",
+              "version": "v0.2.1"
+            },
+            {
+              "path": "mediatek/sof/sof-mt8195.ri"
+            },
+            {
+              "path": "mediatek/sof/sof-mt8195.ldc"
+            },
+            {
+              "path": "mediatek/sof-tplg/sof-mt8195-mt6359-rt1019-rt5682.tplg",
+              "version": "v0.4.2"
+            },
+            {
+              "path": "mediatek/sof-tplg/sof-mt8195-mt6359-max98390-rt5682.tplg",
+              "version": "v0.4.3"
+            },
+            {
+              "path": "mediatek/sof/sof-mt8188.ri"
+            },
+            {
+              "path": "mediatek/sof/sof-mt8188.ldc"
+            },
+            {
+              "path": "mediatek/sof-tplg/sof-mt8188.tplg",
+              "version": "v2.8"
+            },
+            {
+              "path": "mediatek/sof-tplg/sof-mt8195.tplg",
+              "version": "v2.8"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.mediatek for details.",
+            "files": [
+              "LICENCE.mediatek"
+            ],
+            "spdx": "LicenseRef-LICENCE.mediatek"
+          }
+        }
+      ]
+    }
+  ]
+}

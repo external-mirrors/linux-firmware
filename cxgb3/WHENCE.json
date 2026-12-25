@@ -1,0 +1,68 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "cxgb3",
+      "description": "Chelsio Terminator 3 1G/10G Ethernet adapter",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "cxgb3/t3b_psram-1.1.0.bin"
+            },
+            {
+              "path": "cxgb3/t3c_psram-1.1.0.bin"
+            },
+            {
+              "path": "cxgb3/t3fw-7.0.0.bin"
+            },
+            {
+              "path": "cxgb3/t3fw-7.1.0.bin"
+            },
+            {
+              "path": "cxgb3/t3fw-7.4.0.bin"
+            },
+            {
+              "path": "cxgb3/t3fw-7.10.0.bin"
+            },
+            {
+              "path": "cxgb3/t3fw-7.12.0.bin"
+            }
+          ],
+          "license": {
+            "text": "GPLv2 or OpenIB.org BSD license, no source visible",
+            "spdx": "GPL-2.0-only OR BSD-2-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "cxgb3",
+      "description": "Chelsio Terminator 3 1G/10G Ethernet adapter",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "cxgb3/ael2005_opt_edc.bin"
+            },
+            {
+              "path": "cxgb3/ael2005_twx_edc.bin"
+            },
+            {
+              "path": "cxgb3/ael2020_twx_edc.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.cxgb3 for details",
+            "files": [
+              "LICENCE.cxgb3"
+            ],
+            "spdx": "LicenseRef-LICENCE.cxgb3"
+          },
+          "notes": "Found in hex form in kernel source."
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,8 @@
 # SPDX-License-Identifier: CC0-1.0
 
 FIRMWAREDIR = /lib/firmware
+ARCH ?=
+ARCH_OPT := $(if $(ARCH),--arch $(ARCH),)
 NUM_JOBS := $(or $(patsubst -j%,%,$(filter -j%,$(MAKEFLAGS))),\
 		 1)
 
@@ -16,6 +18,7 @@ check:
 dist:
 	@mkdir -p release dist
 	./copy-firmware.sh release
+	./check_whence.py --generate release/WHENCE.json
 	@TARGET=linux-firmware_`git describe`.tar.gz; \
 	cd release && tar -czf ../dist/$${TARGET} *; \
 	echo "Created dist/$${TARGET}"
@@ -37,17 +40,17 @@ install:
 		false; \
 	fi
 	install -d $(DESTDIR)$(FIRMWAREDIR)
-	./copy-firmware.sh -j$(NUM_JOBS) $(DESTDIR)$(FIRMWAREDIR)
+	./copy-firmware.sh -j$(NUM_JOBS) $(ARCH_OPT) $(DESTDIR)$(FIRMWAREDIR)
 	@echo "Now run \"make dedup\" to de-duplicate any firmware files"
 
 install-xz:
 	install -d $(DESTDIR)$(FIRMWAREDIR)
-	./copy-firmware.sh -j$(NUM_JOBS) --xz $(DESTDIR)$(FIRMWAREDIR)
+	./copy-firmware.sh -j$(NUM_JOBS) $(ARCH_OPT) --xz $(DESTDIR)$(FIRMWAREDIR)
 	@echo "Now run \"make dedup\" to de-duplicate any firmware files"
 
 install-zst:
 	install -d $(DESTDIR)$(FIRMWAREDIR)
-	./copy-firmware.sh -j$(NUM_JOBS) --zstd $(DESTDIR)$(FIRMWAREDIR)
+	./copy-firmware.sh -j$(NUM_JOBS) $(ARCH_OPT) --zstd $(DESTDIR)$(FIRMWAREDIR)
 	@echo "Now run \"make dedup\" to de-duplicate any firmware files"
 
 clean:

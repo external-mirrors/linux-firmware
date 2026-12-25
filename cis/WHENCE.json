@@ -1,0 +1,147 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "pcnet_cs",
+      "description": "NE2000 compatible PCMCIA adapter",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "cis/LA-PCM.cis"
+            },
+            {
+              "path": "cis/PCMLM28.cis"
+            },
+            {
+              "path": "cis/DP83903.cis"
+            },
+            {
+              "path": "cis/NE2K.cis"
+            },
+            {
+              "path": "cis/tamarack.cis"
+            },
+            {
+              "path": "cis/PE-200.cis"
+            },
+            {
+              "path": "cis/PE520.cis"
+            }
+          ],
+          "sources": [
+            "cis/"
+          ],
+          "license": {
+            "text": "Dual GPLv2/MPL",
+            "spdx": "GPL-2.0-only OR MPL-1.1"
+          },
+          "notes": "Originally developed by the pcmcia-cs project\nCopyright (C) 1998, 1999, 2000 David A. Hinds"
+        }
+      ]
+    },
+    {
+      "driver": "3c589_cs",
+      "description": "3Com PCMCIA adapter",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "cis/3CXEM556.cis"
+            }
+          ],
+          "sources": [
+            "cis/src/3CXEM556.cis"
+          ],
+          "license": {
+            "text": "Dual GPLv2/MPL",
+            "spdx": "GPL-2.0-only OR MPL-1.1"
+          },
+          "notes": "Originally developed by the pcmcia-cs project\nCopyright (C) 1998, 1999, 2000 David A. Hinds"
+        }
+      ]
+    },
+    {
+      "driver": "3c574_cs",
+      "description": "3Com PCMCIA adapter",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "cis/3CCFEM556.cis"
+            }
+          ],
+          "sources": [
+            "cis/src/3CCFEM556.cis"
+          ],
+          "license": {
+            "text": "Dual GPLv2/MPL",
+            "spdx": "GPL-2.0-only OR MPL-1.1"
+          },
+          "notes": "Originally developed by the pcmcia-cs project\nCopyright (C) 1998, 1999, 2000 David A. Hinds"
+        }
+      ]
+    },
+    {
+      "driver": "serial_cs",
+      "description": "Serial PCMCIA adapter",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "cis/MT5634ZLX.cis"
+            },
+            {
+              "path": "cis/RS-COM-2P.cis"
+            },
+            {
+              "path": "cis/COMpad2.cis"
+            },
+            {
+              "path": "cis/COMpad4.cis"
+            }
+          ],
+          "sources": [
+            "cis/src/MT5634ZLX.cis",
+            "cis/src/RS-COM-2P.cis",
+            "cis/src/COMpad2.cis",
+            "cis/src/COMpad4.cis"
+          ],
+          "license": {
+            "text": "Dual GPLv2/MPL",
+            "spdx": "GPL-2.0-only OR MPL-1.1"
+          },
+          "notes": "Originally developed by the pcmcia-cs project\nCopyright (C) 1998, 1999, 2000 David A. Hinds"
+        }
+      ]
+    },
+    {
+      "driver": "serial_cs",
+      "description": "Serial PCMCIA adapter",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "cis/SW_555_SER.cis"
+            },
+            {
+              "path": "cis/SW_7xx_SER.cis"
+            },
+            {
+              "path": "cis/SW_8xx_SER.cis"
+            }
+          ],
+          "license": {
+            "text": "GPLv3. See GPL-3.0-only for details.",
+            "files": [
+              "GPL-3.0-only"
+            ],
+            "spdx": "GPL-3.0-only"
+          },
+          "notes": "Copyright Sierra Wireless"
+        }
+      ]
+    }
+  ]
+}

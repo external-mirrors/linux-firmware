@@ -1,0 +1,29 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "mscc-phy",
+      "description": "Microchip PHY drivers",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "microchip/mscc_vsc8574_revb_int8051_29e8.bin"
+            },
+            {
+              "path": "microchip/mscc_vsc8584_revb_int8051_fb48.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.microchip for details",
+            "files": [
+              "LICENCE.microchip"
+            ],
+            "spdx": "LicenseRef-LICENCE.microchip"
+          }
+        }
+      ]
+    }
+  ]
+}

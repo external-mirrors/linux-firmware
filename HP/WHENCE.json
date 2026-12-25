@@ -1,0 +1,41 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "ish",
+      "description": "Intel Integrated Sensor Hub",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "HP/ish/ish_lnlm_12128606_f9751b71.bin",
+              "version": "5.8.200.7720_1029"
+            },
+            {
+              "path": "HP/ish/ish_ptl_12128606.bin",
+              "version": "5.8.410.7783_0507"
+            }
+          ],
+          "links": [
+            {
+              "path": "intel/ish/ish_lnlm_12128606_f9751b71.bin",
+              "target": "../../HP/ish/ish_lnlm_12128606_f9751b71.bin"
+            },
+            {
+              "path": "intel/ish/ish_ptl_12128606.bin",
+              "target": "../../HP/ish/ish_ptl_12128606.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.HP for details",
+            "files": [
+              "LICENCE.HP"
+            ],
+            "spdx": "LicenseRef-LICENCE.HP"
+          }
+        }
+      ]
+    }
+  ]
+}

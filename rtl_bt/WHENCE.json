@@ -1,0 +1,186 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "btusb",
+      "description": "Bluetooth USB driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "rtl_bt/rtl8192ee_fw.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8192eu_fw.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8723a_fw.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8723b_fw.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8723bs_fw.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8723bs_config.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8723cs_xx_fw.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8723cs_xx_config.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8723ds_fw.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8723ds_config.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8761a_fw.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8761b_fw.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8761b_config.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8761bu_fw.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8761bu_config.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8761cu_fw.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8761cu_config.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8812ae_fw.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8821a_fw.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8822b_fw.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8822b_config.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8723d_fw.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8821c_fw.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8821c_config.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8821cs_fw.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8822cu_fw.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8822cs_fw.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8822cs_config.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8852au_fw.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8852bu_fw.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8852cu_fw.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8852cu_fw_v2.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8851bu_fw.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8852btu_fw.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8922au_fw.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8922au_config.bin"
+            }
+          ],
+          "links": [
+            {
+              "path": "rtl_bt/rtl8723b_config.bin",
+              "target": "rtl8723bs_config.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8723bs_config-OBDA8723.bin",
+              "target": "rtl8723bs_config.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8723bs_config-OBDA0623.bin",
+              "target": "rtl8723bs_config.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8761a_config.bin",
+              "target": "rtl8761bu_config.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8821a_config.bin",
+              "target": "rtl8821c_config.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8723d_config.bin",
+              "target": "rtl8821c_config.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8821cs_config.bin",
+              "target": "rtl8761b_config.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8822cu_config.bin",
+              "target": "rtl8761bu_config.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8852au_config.bin",
+              "target": "rtl8761bu_config.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8852bu_config.bin",
+              "target": "rtl8761bu_config.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8852cu_config.bin",
+              "target": "rtl8761bu_config.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8851bu_config.bin",
+              "target": "rtl8761bu_config.bin"
+            },
+            {
+              "path": "rtl_bt/rtl8852btu_config.bin",
+              "target": "rtl8761bu_config.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.rtlwifi-firmware.txt for details.",
+            "files": [
+              "LICENCE.rtlwifi-firmware.txt"
+            ],
+            "spdx": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          },
+          "notes": "Found in vendor driver, linux_bt_usb_2.11.20140423_8723be.rar\nFrom https://github.com/troy-tan/driver_store\nFiles rtl_bt/rtl8822b_* came directly from Realtek. These files are\nupdated on April 14, 2017."
+        }
+      ]
+    }
+  ]
+}

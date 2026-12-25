@@ -1,0 +1,36 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "atusb",
+      "description": "ATUSB IEEE 802.15.4 transceiver driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "atusb/atusb-0.2.dfu",
+              "version": "0.2"
+            },
+            {
+              "path": "atusb/atusb-0.3.dfu",
+              "version": "0.3"
+            },
+            {
+              "path": "atusb/rzusb-0.3.bin",
+              "version": "0.3",
+              "info": "atusb/ChangeLog"
+            }
+          ],
+          "license": {
+            "text": "GPLv2 or later. See GPL-2.0 for details.",
+            "files": [
+              "GPL-2.0"
+            ],
+            "spdx": "GPL-2.0-or-later"
+          }
+        }
+      ]
+    }
+  ]
+}

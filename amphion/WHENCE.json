@@ -1,0 +1,31 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "amphion",
+      "description": "Amphion VPU(Video Processing Unit) Codec IP driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "amphion/vpu/vpu_fw_imx8_dec.bin",
+              "version": "1.8.8"
+            },
+            {
+              "path": "amphion/vpu/vpu_fw_imx8_enc.bin",
+              "version": "1.3.4"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.amphion-vpu for details",
+            "files": [
+              "LICENSE.amphion-vpu"
+            ],
+            "spdx": "LicenseRef-LICENSE.amphion-vpu"
+          }
+        }
+      ]
+    }
+  ]
+}

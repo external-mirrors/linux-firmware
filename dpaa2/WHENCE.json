@@ -1,0 +1,68 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "fsl-mc bus",
+      "description": "NXP Management Complex Bus Driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "dpaa2/mc/mc_10.10.0_ls1088a.itb"
+            },
+            {
+              "path": "dpaa2/mc/mc_10.10.0_ls2088a.itb"
+            },
+            {
+              "path": "dpaa2/mc/mc_10.10.0_lx2160a.itb"
+            },
+            {
+              "path": "dpaa2/mc/mc_10.14.3_ls1088a.itb"
+            },
+            {
+              "path": "dpaa2/mc/mc_10.14.3_ls2088a.itb"
+            },
+            {
+              "path": "dpaa2/mc/mc_10.14.3_lx2160a.itb"
+            },
+            {
+              "path": "dpaa2/mc/mc_10.16.2_ls1088a.itb"
+            },
+            {
+              "path": "dpaa2/mc/mc_10.16.2_ls2088a.itb"
+            },
+            {
+              "path": "dpaa2/mc/mc_10.16.2_lx2160a.itb"
+            },
+            {
+              "path": "dpaa2/mc/mc_10.18.0_ls1088a.itb"
+            },
+            {
+              "path": "dpaa2/mc/mc_10.18.0_ls2088a.itb"
+            },
+            {
+              "path": "dpaa2/mc/mc_10.18.0_lx2160a.itb"
+            },
+            {
+              "path": "dpaa2/mc/mc_10.28.1_ls1088a.itb"
+            },
+            {
+              "path": "dpaa2/mc/mc_10.28.1_ls2088a.itb"
+            },
+            {
+              "path": "dpaa2/mc/mc_10.28.1_lx2160a.itb"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.nxp-mc-firmware for details",
+            "files": [
+              "LICENSE.nxp-mc-firmware"
+            ],
+            "spdx": "LicenseRef-LICENSE.nxp-mc-firmware"
+          }
+        }
+      ]
+    }
+  ]
+}

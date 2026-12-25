@@ -1,0 +1,78 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "xe",
+      "description": "Intel Graphics driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "xe/lnl_gsc_1.bin",
+              "version": "GSC API/APB v1.0, release 104.0.5.1429, SVN 1 for Lunarlake"
+            },
+            {
+              "path": "xe/lnl_guc_70.bin",
+              "version": "GuC API/APB ver 70.83.0 for Lunarlake"
+            },
+            {
+              "path": "xe/lnl_huc.bin",
+              "version": "HuC API/APB ver 9.4.13 for Lunarlake"
+            },
+            {
+              "path": "xe/bmg_guc_70.bin",
+              "version": "GuC API/APB ver 70.83.0 for Battlemage"
+            },
+            {
+              "path": "xe/bmg_huc.bin",
+              "version": "HuC API/APB ver 8.2.10 for Battlemage"
+            },
+            {
+              "path": "xe/fan_control_8086_e20b_8086_1100.bin",
+              "version": "fan_control ver 203.0.0.0 for Battlemage"
+            },
+            {
+              "path": "xe/ptl_gsc_1.bin",
+              "version": "GSC API/APB v1.0, release 105.0.2.1397, SVN 1 for Pantherlake"
+            },
+            {
+              "path": "xe/ptl_guc_70.bin",
+              "version": "GuC API/APB ver 70.83.0 for Pantherlake"
+            },
+            {
+              "path": "xe/ptl_huc.bin",
+              "version": "HuC API/APB ver 10.3.3 for Pantherlake"
+            },
+            {
+              "path": "xe/nvl_guc_70.bin",
+              "version": "GuC API/APB ver 70.83.0 for Novalake S"
+            },
+            {
+              "path": "xe/nvl_gsc_1.bin",
+              "version": "GSC API v1.0, release 108.0.0.1242, SVN 1 for Novalake"
+            },
+            {
+              "path": "xe/cri_guc_70.bin",
+              "version": "GuC API/APB ver 70.83.0 for Crescentisland"
+            },
+            {
+              "path": "xe/nvlpg_guc_70.bin"
+            },
+            {
+              "path": "xe/nvlpm_guc_70.bin",
+              "version": "GuC API/APB ver 70.83.0 for Novalake P"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.xe for details",
+            "files": [
+              "LICENSE.xe"
+            ],
+            "spdx": "LicenseRef-LICENSE.xe"
+          }
+        }
+      ]
+    }
+  ]
+}

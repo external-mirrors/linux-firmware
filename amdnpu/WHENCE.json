@@ -1,0 +1,133 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "amdxdna",
+      "description": "AMD Inference processor",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "amdnpu/1502_00/npu.sbin.1.5.2.380"
+            },
+            {
+              "path": "amdnpu/17f0_10/npu.sbin.1.0.0.63"
+            },
+            {
+              "path": "amdnpu/17f0_11/npu.sbin.1.0.0.166"
+            },
+            {
+              "path": "amdnpu/1502_00/npu.sbin.1.5.5.391"
+            },
+            {
+              "path": "amdnpu/17f0_10/npu.sbin.1.1.2.64"
+            },
+            {
+              "path": "amdnpu/17f0_11/npu.sbin.1.1.2.65"
+            },
+            {
+              "path": "amdnpu/17f1_13/npu.rsa.sbin.2.24.2.238"
+            },
+            {
+              "path": "amdnpu/17f1_13/npu.mbin.2.24.2.238"
+            },
+            {
+              "path": "amdnpu/17f1_13/npu.sbin.2.24.2.238"
+            },
+            {
+              "path": "amdnpu/17f1_13/cert.rsa.sbin.1.12.1.53"
+            },
+            {
+              "path": "amdnpu/17f1_13/cert.lms.sbin.1.12.1.53"
+            },
+            {
+              "path": "amdnpu/17f1_13/cert.sbin.1.12.1.53"
+            }
+          ],
+          "links": [
+            {
+              "path": "amdnpu/1502_00/npu.sbin",
+              "target": "npu.sbin.1.5.2.380"
+            },
+            {
+              "path": "amdnpu/17f0_10/npu.sbin",
+              "target": "npu.sbin.1.0.0.63"
+            },
+            {
+              "path": "amdnpu/17f0_11/npu.sbin",
+              "target": "npu.sbin.1.0.0.166"
+            },
+            {
+              "path": "amdnpu/1502_00/npu_7.sbin",
+              "target": "npu.sbin.1.5.5.391"
+            },
+            {
+              "path": "amdnpu/17f0_10/npu_7.sbin",
+              "target": "npu.sbin.1.1.2.64"
+            },
+            {
+              "path": "amdnpu/17f0_11/npu_7.sbin",
+              "target": "npu.sbin.1.1.2.65"
+            },
+            {
+              "path": "amdnpu/17f1_13/npu.sbin",
+              "target": "npu.rsa.sbin.2.24.2.238"
+            },
+            {
+              "path": "amdnpu/17f1_13/npu_l.sbin",
+              "target": "npu.mbin.2.24.2.238"
+            },
+            {
+              "path": "amdnpu/17f1_13/npu_p.sbin",
+              "target": "npu.sbin.2.24.2.238"
+            },
+            {
+              "path": "amdnpu/17f1_13/cert.sbin",
+              "target": "cert.rsa.sbin.1.12.1.53"
+            },
+            {
+              "path": "amdnpu/17f1_13/cert_l.sbin",
+              "target": "cert.lms.sbin.1.12.1.53"
+            },
+            {
+              "path": "amdnpu/17f1_13/cert_p.sbin",
+              "target": "cert.sbin.1.12.1.53"
+            },
+            {
+              "path": "amdnpu/17f1_15/npu.sbin",
+              "target": "../17f1_13/npu.rsa.sbin.2.24.2.238"
+            },
+            {
+              "path": "amdnpu/17f1_15/npu_l.sbin",
+              "target": "../17f1_13/npu.mbin.2.24.2.238"
+            },
+            {
+              "path": "amdnpu/17f1_15/npu_p.sbin",
+              "target": "../17f1_13/npu.sbin.2.24.2.238"
+            },
+            {
+              "path": "amdnpu/17f1_15/cert.sbin",
+              "target": "../17f1_13/cert.rsa.sbin.1.12.1.53"
+            },
+            {
+              "path": "amdnpu/17f1_15/cert_l.sbin",
+              "target": "../17f1_13/cert.lms.sbin.1.12.1.53"
+            },
+            {
+              "path": "amdnpu/17f1_15/cert_p.sbin",
+              "target": "../17f1_13/cert.sbin.1.12.1.53"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.amdnpu for details.",
+            "files": [
+              "LICENSE.amdnpu"
+            ],
+            "spdx": "LicenseRef-LICENSE.amdnpu"
+          }
+        }
+      ]
+    }
+  ]
+}

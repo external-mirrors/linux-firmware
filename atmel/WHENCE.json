@@ -1,0 +1,43 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "wilc1000",
+      "description": "Atmel 802.11n WLAN driver for WILC1000 & WILC3000",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "atmel/wilc1000_fw.bin"
+            },
+            {
+              "path": "atmel/wilc1000_ap_fw.bin"
+            },
+            {
+              "path": "atmel/wilc1000_p2p_fw.bin"
+            },
+            {
+              "path": "atmel/wilc1000_wifi_firmware.bin"
+            },
+            {
+              "path": "atmel/wilc1000_wifi_firmware-1.bin",
+              "version": "16.5.2"
+            },
+            {
+              "path": "atmel/wilc3000_wifi_firmware-1.bin",
+              "version": "16.5.2"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.atmel for details",
+            "files": [
+              "LICENSE.atmel"
+            ],
+            "spdx": "LicenseRef-LICENSE.atmel"
+          }
+        }
+      ]
+    }
+  ]
+}

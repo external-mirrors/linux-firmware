@@ -1,0 +1,27 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "tehuti",
+      "description": "Tehuti Networks 10G Ethernet",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "tehuti/bdx.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.tehuti for details.",
+            "files": [
+              "LICENSE.tehuti"
+            ],
+            "spdx": "LicenseRef-LICENSE.tehuti"
+          },
+          "notes": "Found in hex form in kernel source."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2166 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "iwlwifi",
+      "description": "Intel Wireless Wifi",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "intel/iwlwifi/iwlwifi-3945-2.ucode",
+              "version": "15.32.2.9"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-4965-2.ucode",
+              "version": "228.61.2.24"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-5000-5.ucode",
+              "version": "8.83.5.1"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-5150-2.ucode",
+              "version": "8.24.2.2"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-1000-5.ucode",
+              "version": "39.31.5.1"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-6000-4.ucode",
+              "version": "9.221.4.1"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-6050-5.ucode",
+              "version": "41.28.5.1"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-6000g2a-6.ucode",
+              "version": "18.168.6.1"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-6000g2b-6.ucode",
+              "version": "18.168.6.1"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-135-6.ucode",
+              "version": "18.168.6.1"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-100-5.ucode",
+              "version": "39.31.5.1"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-105-6.ucode",
+              "version": "18.168.6.1"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-2030-6.ucode",
+              "version": "18.168.6.1"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-2000-6.ucode",
+              "version": "18.168.6.1"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-7260-17.ucode",
+              "version": "17.bfb58538.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-3160-17.ucode",
+              "version": "17.bfb58538.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-7265-17.ucode",
+              "version": "17.bfb58538.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-7265D-29.ucode",
+              "version": "29.9ef079ed.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-3168-29.ucode",
+              "version": "29.0bd893f3.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-8000C-36.ucode",
+              "version": "36.c8e8e144.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-8265-36.ucode",
+              "version": "36.c8e8e144.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-9000-pu-b0-jf-b0-46.ucode",
+              "version": "46.7e3e4b69.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-9260-th-b0-jf-b0-46.ucode",
+              "version": "46.7e3e4b69.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-cc-a0-59.ucode",
+              "version": "59.601f3a66.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-Qu-b0-hr-b0-59.ucode",
+              "version": "59.601f3a66.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-Qu-b0-jf-b0-59.ucode",
+              "version": "59.601f3a66.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-Qu-c0-hr-b0-59.ucode",
+              "version": "59.601f3a66.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-Qu-c0-jf-b0-59.ucode",
+              "version": "59.601f3a66.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-QuZ-a0-hr-b0-59.ucode",
+              "version": "59.601f3a66.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-QuZ-a0-jf-b0-59.ucode",
+              "version": "59.601f3a66.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-so-a0-gf-a0.pnvm"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-so-a0-gf4-a0.pnvm"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-ty-a0-gf-a0-59.ucode",
+              "version": "59.601f3a66.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-cc-a0-66.ucode",
+              "version": "66.f1c864e0.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-Qu-b0-hr-b0-66.ucode",
+              "version": "66.f1c864e0.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-Qu-b0-jf-b0-66.ucode",
+              "version": "66.f1c864e0.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-Qu-c0-hr-b0-66.ucode",
+              "version": "66.f1c864e0.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-Qu-c0-jf-b0-66.ucode",
+              "version": "66.f1c864e0.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-QuZ-a0-hr-b0-66.ucode",
+              "version": "66.f1c864e0.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-QuZ-a0-jf-b0-66.ucode",
+              "version": "66.f1c864e0.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-ty-a0-gf-a0-66.ucode",
+              "version": "66.f1c864e0.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-cc-a0-72.ucode",
+              "version": "72.daa05125.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-Qu-b0-hr-b0-72.ucode",
+              "version": "72.daa05125.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-Qu-b0-jf-b0-72.ucode",
+              "version": "72.daa05125.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-Qu-c0-hr-b0-72.ucode",
+              "version": "72.daa05125.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-Qu-c0-jf-b0-72.ucode",
+              "version": "72.daa05125.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-QuZ-a0-hr-b0-72.ucode",
+              "version": "72.daa05125.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-QuZ-a0-jf-b0-72.ucode",
+              "version": "72.daa05125.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-ty-a0-gf-a0-72.ucode",
+              "version": "72.a764baac.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-so-a0-gf4-a0-72.ucode",
+              "version": "72.a764baac.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-so-a0-gf-a0-72.ucode",
+              "version": "72.a764baac.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-so-a0-hr-b0-72.ucode",
+              "version": "72.daa05125.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-so-a0-jf-b0-72.ucode",
+              "version": "72.daa05125.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-cc-a0-77.ucode",
+              "version": "74.3cda2a2c.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-Qu-b0-hr-b0-77.ucode",
+              "version": "74.3cda2a2c.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-Qu-b0-jf-b0-77.ucode",
+              "version": "74.3cda2a2c.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-Qu-c0-hr-b0-77.ucode",
+              "version": "74.3cda2a2c.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-Qu-c0-jf-b0-77.ucode",
+              "version": "74.3cda2a2c.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-QuZ-a0-hr-b0-77.ucode",
+              "version": "74.3cda2a2c.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-QuZ-a0-jf-b0-77.ucode",
+              "version": "74.3cda2a2c.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-ty-a0-gf-a0-83.ucode",
+              "version": "80.e8f84e98.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-ty-a0-gf-a0-89.ucode",
+              "version": "86.5afa0ea1.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-so-a0-gf4-a0-83.ucode",
+              "version": "80.e8f84e98.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-so-a0-gf4-a0-89.ucode",
+              "version": "86.5afa0ea1.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-so-a0-gf-a0-83.ucode",
+              "version": "80.e8f84e98.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-so-a0-gf-a0-89.ucode",
+              "version": "86.5afa0ea1.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-so-a0-hr-b0-83.ucode",
+              "version": "80.e8f84e98.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-so-a0-hr-b0-89.ucode",
+              "version": "86.5afa0ea1.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-so-a0-jf-b0-77.ucode",
+              "version": "74.3cda2a2c.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-ty-a0-gf-a0.pnvm"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-bz-b0-hr-b0-93.ucode",
+              "version": "90.26a2cb89.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-bz-b0-hr-b0-100.ucode",
+              "version": "97.9fcd696f.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-bz-b0-hr-b0.pnvm"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-bz-b0-gf-a0-92.ucode",
+              "version": "89.7541f516.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-bz-b0-gf-a0-100.ucode",
+              "version": "97.9fcd696f.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-bz-b0-gf-a0.pnvm"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-gl-c0-fm-c0-83.ucode",
+              "version": "80.ec13314b.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-gl-c0-fm-c0-92.ucode",
+              "version": "89.67ce4588.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-gl-c0-fm-c0-101.ucode",
+              "version": "98.6ef20b19.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-gl-c0-fm-c0-c107.ucode",
+              "version": "107.1b444747.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-gl-c0-fm-c0-c109.ucode",
+              "version": "109.f89d7b0b.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-gl-c0-fm-c0-c110.ucode",
+              "version": "110.46551b69.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-gl-c0-fm-c0.pnvm"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-bz-b0-fm-c0-93.ucode",
+              "version": "90.26a2cb89.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-bz-b0-fm-c0-101.ucode",
+              "version": "98.6ef20b19.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-bz-b0-fm-c0-c107.ucode",
+              "version": "107.15d0f7d3k.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-bz-b0-fm-c0.pnvm"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-ma-b0-gf-a0-83.ucode",
+              "version": "80.d24e06ed.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-ma-b0-gf-a0-89.ucode",
+              "version": "86.5afa0ea1.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-ma-b0-gf-a0.pnvm"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-ma-b0-gf4-a0-83.ucode",
+              "version": "80.d24e06ed.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-ma-b0-gf4-a0-89.ucode",
+              "version": "86.5afa0ea1.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-ma-b0-gf4-a0.pnvm"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-ma-b0-hr-b0-83.ucode",
+              "version": "80.d24e06ed.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-ma-b0-hr-b0-89.ucode",
+              "version": "86.5afa0ea1.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-sc-a0-wh-b0-101.ucode",
+              "version": "98.80584591.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c107.ucode",
+              "version": "107.1b444747.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c109.ucode",
+              "version": "109.f89d7b0b.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c110.ucode",
+              "version": "110.46551b69.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-sc-a0-gf-a0-100.ucode",
+              "version": "97.9fcd696f.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c107.ucode",
+              "version": "107.1b444747.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c109.ucode",
+              "version": "109.b165461c.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c110.ucode",
+              "version": "110.46551b69.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c107.ucode",
+              "version": "107.1b444747.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-sc2-a0-wh-b0-c107.ucode",
+              "version": "107.b9e887a2.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c109.ucode",
+              "version": "109.f89d7b0b.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c110.ucode",
+              "version": "110.46551b69.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-sc2-a0-wh-b0-c109.ucode",
+              "version": "109.b165461c.0"
+            },
+            {
+              "path": "intel/iwlwifi/iwlwifi-sc2-a0-wh-b0-c110.ucode",
+              "version": "110.46551b69.0"
+            }
+          ],
+          "links": [
+            {
+              "path": "iwlwifi-3945-2.ucode",
+              "target": "intel/iwlwifi/iwlwifi-3945-2.ucode"
+            },
+            {
+              "path": "iwlwifi-4965-2.ucode",
+              "target": "intel/iwlwifi/iwlwifi-4965-2.ucode"
+            },
+            {
+              "path": "iwlwifi-5000-5.ucode",
+              "target": "intel/iwlwifi/iwlwifi-5000-5.ucode"
+            },
+            {
+              "path": "iwlwifi-5150-2.ucode",
+              "target": "intel/iwlwifi/iwlwifi-5150-2.ucode"
+            },
+            {
+              "path": "iwlwifi-1000-5.ucode",
+              "target": "intel/iwlwifi/iwlwifi-1000-5.ucode"
+            },
+            {
+              "path": "iwlwifi-6000-4.ucode",
+              "target": "intel/iwlwifi/iwlwifi-6000-4.ucode"
+            },
+            {
+              "path": "iwlwifi-6050-5.ucode",
+              "target": "intel/iwlwifi/iwlwifi-6050-5.ucode"
+            },
+            {
+              "path": "iwlwifi-6000g2a-6.ucode",
+              "target": "intel/iwlwifi/iwlwifi-6000g2a-6.ucode"
+            },
+            {
+              "path": "iwlwifi-6000g2b-6.ucode",
+              "target": "intel/iwlwifi/iwlwifi-6000g2b-6.ucode"
+            },
+            {
+              "path": "iwlwifi-135-6.ucode",
+              "target": "intel/iwlwifi/iwlwifi-135-6.ucode"
+            },
+            {
+              "path": "iwlwifi-100-5.ucode",
+              "target": "intel/iwlwifi/iwlwifi-100-5.ucode"
+            },
+            {
+              "path": "iwlwifi-105-6.ucode",
+              "target": "intel/iwlwifi/iwlwifi-105-6.ucode"
+            },
+            {
+              "path": "iwlwifi-2030-6.ucode",
+              "target": "intel/iwlwifi/iwlwifi-2030-6.ucode"
+            },
+            {
+              "path": "iwlwifi-2000-6.ucode",
+              "target": "intel/iwlwifi/iwlwifi-2000-6.ucode"
+            },
+            {
+              "path": "iwlwifi-7260-17.ucode",
+              "target": "intel/iwlwifi/iwlwifi-7260-17.ucode"
+            },
+            {
+              "path": "iwlwifi-3160-17.ucode",
+              "target": "intel/iwlwifi/iwlwifi-3160-17.ucode"
+            },
+            {
+              "path": "iwlwifi-7265-17.ucode",
+              "target": "intel/iwlwifi/iwlwifi-7265-17.ucode"
+            },
+            {
+              "path": "iwlwifi-7265D-29.ucode",
+              "target": "intel/iwlwifi/iwlwifi-7265D-29.ucode"
+            },
+            {
+              "path": "iwlwifi-3168-29.ucode",
+              "target": "intel/iwlwifi/iwlwifi-3168-29.ucode"
+            },
+            {
+              "path": "iwlwifi-8000C-36.ucode",
+              "target": "intel/iwlwifi/iwlwifi-8000C-36.ucode"
+            },
+            {
+              "path": "iwlwifi-8265-36.ucode",
+              "target": "intel/iwlwifi/iwlwifi-8265-36.ucode"
+            },
+            {
+              "path": "iwlwifi-9000-pu-b0-jf-b0-46.ucode",
+              "target": "intel/iwlwifi/iwlwifi-9000-pu-b0-jf-b0-46.ucode"
+            },
+            {
+              "path": "iwlwifi-9260-th-b0-jf-b0-46.ucode",
+              "target": "intel/iwlwifi/iwlwifi-9260-th-b0-jf-b0-46.ucode"
+            },
+            {
+              "path": "iwlwifi-cc-a0-59.ucode",
+              "target": "intel/iwlwifi/iwlwifi-cc-a0-59.ucode"
+            },
+            {
+              "path": "iwlwifi-Qu-b0-hr-b0-59.ucode",
+              "target": "intel/iwlwifi/iwlwifi-Qu-b0-hr-b0-59.ucode"
+            },
+            {
+              "path": "iwlwifi-Qu-b0-jf-b0-59.ucode",
+              "target": "intel/iwlwifi/iwlwifi-Qu-b0-jf-b0-59.ucode"
+            },
+            {
+              "path": "iwlwifi-Qu-c0-hr-b0-59.ucode",
+              "target": "intel/iwlwifi/iwlwifi-Qu-c0-hr-b0-59.ucode"
+            },
+            {
+              "path": "iwlwifi-Qu-c0-jf-b0-59.ucode",
+              "target": "intel/iwlwifi/iwlwifi-Qu-c0-jf-b0-59.ucode"
+            },
+            {
+              "path": "iwlwifi-QuZ-a0-hr-b0-59.ucode",
+              "target": "intel/iwlwifi/iwlwifi-QuZ-a0-hr-b0-59.ucode"
+            },
+            {
+              "path": "iwlwifi-QuZ-a0-jf-b0-59.ucode",
+              "target": "intel/iwlwifi/iwlwifi-QuZ-a0-jf-b0-59.ucode"
+            },
+            {
+              "path": "iwlwifi-so-a0-gf-a0.pnvm",
+              "target": "intel/iwlwifi/iwlwifi-so-a0-gf-a0.pnvm"
+            },
+            {
+              "path": "iwlwifi-so-a0-gf4-a0.pnvm",
+              "target": "intel/iwlwifi/iwlwifi-so-a0-gf4-a0.pnvm"
+            },
+            {
+              "path": "iwlwifi-ty-a0-gf-a0-59.ucode",
+              "target": "intel/iwlwifi/iwlwifi-ty-a0-gf-a0-59.ucode"
+            },
+            {
+              "path": "iwlwifi-cc-a0-66.ucode",
+              "target": "intel/iwlwifi/iwlwifi-cc-a0-66.ucode"
+            },
+            {
+              "path": "iwlwifi-Qu-b0-hr-b0-66.ucode",
+              "target": "intel/iwlwifi/iwlwifi-Qu-b0-hr-b0-66.ucode"
+            },
+            {
+              "path": "iwlwifi-Qu-b0-jf-b0-66.ucode",
+              "target": "intel/iwlwifi/iwlwifi-Qu-b0-jf-b0-66.ucode"
+            },
+            {
+              "path": "iwlwifi-Qu-c0-hr-b0-66.ucode",
+              "target": "intel/iwlwifi/iwlwifi-Qu-c0-hr-b0-66.ucode"
+            },
+            {
+              "path": "iwlwifi-Qu-c0-jf-b0-66.ucode",
+              "target": "intel/iwlwifi/iwlwifi-Qu-c0-jf-b0-66.ucode"
+            },
+            {
+              "path": "iwlwifi-QuZ-a0-hr-b0-66.ucode",
+              "target": "intel/iwlwifi/iwlwifi-QuZ-a0-hr-b0-66.ucode"
+            },
+            {
+              "path": "iwlwifi-QuZ-a0-jf-b0-66.ucode",
+              "target": "intel/iwlwifi/iwlwifi-QuZ-a0-jf-b0-66.ucode"
+            },
+            {
+              "path": "iwlwifi-ty-a0-gf-a0-66.ucode",
+              "target": "intel/iwlwifi/iwlwifi-ty-a0-gf-a0-66.ucode"
+            },
+            {
+              "path": "iwlwifi-cc-a0-72.ucode",
+              "target": "intel/iwlwifi/iwlwifi-cc-a0-72.ucode"
+            },
+            {
+              "path": "iwlwifi-Qu-b0-hr-b0-72.ucode",
+              "target": "intel/iwlwifi/iwlwifi-Qu-b0-hr-b0-72.ucode"
+            },
+            {
+              "path": "iwlwifi-Qu-b0-jf-b0-72.ucode",
+              "target": "intel/iwlwifi/iwlwifi-Qu-b0-jf-b0-72.ucode"
+            },
+            {
+              "path": "iwlwifi-Qu-c0-hr-b0-72.ucode",
+              "target": "intel/iwlwifi/iwlwifi-Qu-c0-hr-b0-72.ucode"
+            },
+            {
+              "path": "iwlwifi-Qu-c0-jf-b0-72.ucode",
+              "target": "intel/iwlwifi/iwlwifi-Qu-c0-jf-b0-72.ucode"
+            },
+            {
+              "path": "iwlwifi-QuZ-a0-hr-b0-72.ucode",
+              "target": "intel/iwlwifi/iwlwifi-QuZ-a0-hr-b0-72.ucode"
+            },
+            {
+              "path": "iwlwifi-QuZ-a0-jf-b0-72.ucode",
+              "target": "intel/iwlwifi/iwlwifi-QuZ-a0-jf-b0-72.ucode"
+            },
+            {
+              "path": "iwlwifi-ty-a0-gf-a0-72.ucode",
+              "target": "intel/iwlwifi/iwlwifi-ty-a0-gf-a0-72.ucode"
+            },
+            {
+              "path": "iwlwifi-so-a0-gf4-a0-72.ucode",
+              "target": "intel/iwlwifi/iwlwifi-so-a0-gf4-a0-72.ucode"
+            },
+            {
+              "path": "iwlwifi-so-a0-gf-a0-72.ucode",
+              "target": "intel/iwlwifi/iwlwifi-so-a0-gf-a0-72.ucode"
+            },
+            {
+              "path": "iwlwifi-so-a0-hr-b0-72.ucode",
+              "target": "intel/iwlwifi/iwlwifi-so-a0-hr-b0-72.ucode"
+            },
+            {
+              "path": "iwlwifi-so-a0-jf-b0-72.ucode",
+              "target": "intel/iwlwifi/iwlwifi-so-a0-jf-b0-72.ucode"
+            },
+            {
+              "path": "iwlwifi-cc-a0-77.ucode",
+              "target": "intel/iwlwifi/iwlwifi-cc-a0-77.ucode"
+            },
+            {
+              "path": "iwlwifi-Qu-b0-hr-b0-77.ucode",
+              "target": "intel/iwlwifi/iwlwifi-Qu-b0-hr-b0-77.ucode"
+            },
+            {
+              "path": "iwlwifi-Qu-b0-jf-b0-77.ucode",
+              "target": "intel/iwlwifi/iwlwifi-Qu-b0-jf-b0-77.ucode"
+            },
+            {
+              "path": "iwlwifi-Qu-c0-hr-b0-77.ucode",
+              "target": "intel/iwlwifi/iwlwifi-Qu-c0-hr-b0-77.ucode"
+            },
+            {
+              "path": "iwlwifi-Qu-c0-jf-b0-77.ucode",
+              "target": "intel/iwlwifi/iwlwifi-Qu-c0-jf-b0-77.ucode"
+            },
+            {
+              "path": "iwlwifi-QuZ-a0-hr-b0-77.ucode",
+              "target": "intel/iwlwifi/iwlwifi-QuZ-a0-hr-b0-77.ucode"
+            },
+            {
+              "path": "iwlwifi-QuZ-a0-jf-b0-77.ucode",
+              "target": "intel/iwlwifi/iwlwifi-QuZ-a0-jf-b0-77.ucode"
+            },
+            {
+              "path": "iwlwifi-ty-a0-gf-a0-83.ucode",
+              "target": "intel/iwlwifi/iwlwifi-ty-a0-gf-a0-83.ucode"
+            },
+            {
+              "path": "iwlwifi-ty-a0-gf-a0-89.ucode",
+              "target": "intel/iwlwifi/iwlwifi-ty-a0-gf-a0-89.ucode"
+            },
+            {
+              "path": "iwlwifi-so-a0-gf4-a0-83.ucode",
+              "target": "intel/iwlwifi/iwlwifi-so-a0-gf4-a0-83.ucode"
+            },
+            {
+              "path": "iwlwifi-so-a0-gf4-a0-89.ucode",
+              "target": "intel/iwlwifi/iwlwifi-so-a0-gf4-a0-89.ucode"
+            },
+            {
+              "path": "iwlwifi-so-a0-gf-a0-83.ucode",
+              "target": "intel/iwlwifi/iwlwifi-so-a0-gf-a0-83.ucode"
+            },
+            {
+              "path": "iwlwifi-so-a0-gf-a0-89.ucode",
+              "target": "intel/iwlwifi/iwlwifi-so-a0-gf-a0-89.ucode"
+            },
+            {
+              "path": "iwlwifi-so-a0-hr-b0-83.ucode",
+              "target": "intel/iwlwifi/iwlwifi-so-a0-hr-b0-83.ucode"
+            },
+            {
+              "path": "iwlwifi-so-a0-hr-b0-89.ucode",
+              "target": "intel/iwlwifi/iwlwifi-so-a0-hr-b0-89.ucode"
+            },
+            {
+              "path": "iwlwifi-so-a0-jf-b0-77.ucode",
+              "target": "intel/iwlwifi/iwlwifi-so-a0-jf-b0-77.ucode"
+            },
+            {
+              "path": "iwlwifi-ty-a0-gf-a0.pnvm",
+              "target": "intel/iwlwifi/iwlwifi-ty-a0-gf-a0.pnvm"
+            },
+            {
+              "path": "iwlwifi-bz-b0-hr-b0-93.ucode",
+              "target": "intel/iwlwifi/iwlwifi-bz-b0-hr-b0-93.ucode"
+            },
+            {
+              "path": "iwlwifi-bz-b0-hr-b0-100.ucode",
+              "target": "intel/iwlwifi/iwlwifi-bz-b0-hr-b0-100.ucode"
+            },
+            {
+              "path": "iwlwifi-bz-b0-hr-b0.pnvm",
+              "target": "intel/iwlwifi/iwlwifi-bz-b0-hr-b0.pnvm"
+            },
+            {
+              "path": "iwlwifi-bz-b0-gf-a0-92.ucode",
+              "target": "intel/iwlwifi/iwlwifi-bz-b0-gf-a0-92.ucode"
+            },
+            {
+              "path": "iwlwifi-bz-b0-gf-a0-100.ucode",
+              "target": "intel/iwlwifi/iwlwifi-bz-b0-gf-a0-100.ucode"
+            },
+            {
+              "path": "iwlwifi-bz-b0-gf-a0.pnvm",
+              "target": "intel/iwlwifi/iwlwifi-bz-b0-gf-a0.pnvm"
+            },
+            {
+              "path": "iwlwifi-gl-c0-fm-c0-83.ucode",
+              "target": "intel/iwlwifi/iwlwifi-gl-c0-fm-c0-83.ucode"
+            },
+            {
+              "path": "iwlwifi-gl-c0-fm-c0-92.ucode",
+              "target": "intel/iwlwifi/iwlwifi-gl-c0-fm-c0-92.ucode"
+            },
+            {
+              "path": "iwlwifi-gl-c0-fm-c0-101.ucode",
+              "target": "intel/iwlwifi/iwlwifi-gl-c0-fm-c0-101.ucode"
+            },
+            {
+              "path": "iwlwifi-gl-c0-fm-c0-c107.ucode",
+              "target": "intel/iwlwifi/iwlwifi-gl-c0-fm-c0-c107.ucode"
+            },
+            {
+              "path": "iwlwifi-gl-c0-fm-c0-c109.ucode",
+              "target": "intel/iwlwifi/iwlwifi-gl-c0-fm-c0-c109.ucode"
+            },
+            {
+              "path": "iwlwifi-gl-c0-fm-c0-c110.ucode",
+              "target": "intel/iwlwifi/iwlwifi-gl-c0-fm-c0-c110.ucode"
+            },
+            {
+              "path": "iwlwifi-gl-c0-fm-c0.pnvm",
+              "target": "intel/iwlwifi/iwlwifi-gl-c0-fm-c0.pnvm"
+            },
+            {
+              "path": "iwlwifi-bz-b0-fm-c0-93.ucode",
+              "target": "intel/iwlwifi/iwlwifi-bz-b0-fm-c0-93.ucode"
+            },
+            {
+              "path": "iwlwifi-bz-b0-fm-c0-101.ucode",
+              "target": "intel/iwlwifi/iwlwifi-bz-b0-fm-c0-101.ucode"
+            },
+            {
+              "path": "iwlwifi-bz-b0-fm-c0-c107.ucode",
+              "target": "intel/iwlwifi/iwlwifi-bz-b0-fm-c0-c107.ucode"
+            },
+            {
+              "path": "iwlwifi-bz-b0-fm-c0.pnvm",
+              "target": "intel/iwlwifi/iwlwifi-bz-b0-fm-c0.pnvm"
+            },
+            {
+              "path": "iwlwifi-ma-b0-gf-a0-83.ucode",
+              "target": "intel/iwlwifi/iwlwifi-ma-b0-gf-a0-83.ucode"
+            },
+            {
+              "path": "iwlwifi-ma-b0-gf-a0-89.ucode",
+              "target": "intel/iwlwifi/iwlwifi-ma-b0-gf-a0-89.ucode"
+            },
+            {
+              "path": "iwlwifi-ma-b0-gf-a0.pnvm",
+              "target": "intel/iwlwifi/iwlwifi-ma-b0-gf-a0.pnvm"
+            },
+            {
+              "path": "iwlwifi-ma-b0-gf4-a0-83.ucode",
+              "target": "intel/iwlwifi/iwlwifi-ma-b0-gf4-a0-83.ucode"
+            },
+            {
+              "path": "iwlwifi-ma-b0-gf4-a0-89.ucode",
+              "target": "intel/iwlwifi/iwlwifi-ma-b0-gf4-a0-89.ucode"
+            },
+            {
+              "path": "iwlwifi-ma-b0-gf4-a0.pnvm",
+              "target": "intel/iwlwifi/iwlwifi-ma-b0-gf4-a0.pnvm"
+            },
+            {
+              "path": "iwlwifi-ma-b0-hr-b0-83.ucode",
+              "target": "intel/iwlwifi/iwlwifi-ma-b0-hr-b0-83.ucode"
+            },
+            {
+              "path": "iwlwifi-ma-b0-hr-b0-89.ucode",
+              "target": "intel/iwlwifi/iwlwifi-ma-b0-hr-b0-89.ucode"
+            },
+            {
+              "path": "iwlwifi-sc-a0-wh-b0-101.ucode",
+              "target": "intel/iwlwifi/iwlwifi-sc-a0-wh-b0-101.ucode"
+            },
+            {
+              "path": "iwlwifi-sc-a0-wh-b0-c107.ucode",
+              "target": "intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c107.ucode"
+            },
+            {
+              "path": "iwlwifi-sc-a0-wh-b0-c109.ucode",
+              "target": "intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c109.ucode"
+            },
+            {
+              "path": "iwlwifi-sc-a0-wh-b0-c110.ucode",
+              "target": "intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c110.ucode"
+            },
+            {
+              "path": "iwlwifi-sc-a0-gf-a0-100.ucode",
+              "target": "intel/iwlwifi/iwlwifi-sc-a0-gf-a0-100.ucode"
+            },
+            {
+              "path": "iwlwifi-sc-a0-fm-c0-c107.ucode",
+              "target": "intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c107.ucode"
+            },
+            {
+              "path": "iwlwifi-sc-a0-fm-c0-c109.ucode",
+              "target": "intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c109.ucode"
+            },
+            {
+              "path": "iwlwifi-sc-a0-fm-c0-c110.ucode",
+              "target": "intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c110.ucode"
+            },
+            {
+              "path": "iwlwifi-bz-b0-wh-b0-c107.ucode",
+              "target": "intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c107.ucode"
+            },
+            {
+              "path": "iwlwifi-sc2-a0-wh-b0-c107.ucode",
+              "target": "intel/iwlwifi/iwlwifi-sc2-a0-wh-b0-c107.ucode"
+            },
+            {
+              "path": "iwlwifi-bz-b0-wh-b0-c109.ucode",
+              "target": "intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c109.ucode"
+            },
+            {
+              "path": "iwlwifi-bz-b0-wh-b0-c110.ucode",
+              "target": "intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c110.ucode"
+            },
+            {
+              "path": "iwlwifi-sc2-a0-wh-b0-c109.ucode",
+              "target": "intel/iwlwifi/iwlwifi-sc2-a0-wh-b0-c109.ucode"
+            },
+            {
+              "path": "iwlwifi-sc2-a0-wh-b0-c110.ucode",
+              "target": "intel/iwlwifi/iwlwifi-sc2-a0-wh-b0-c110.ucode"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.iwlwifi-firmware for details",
+            "files": [
+              "LICENCE.iwlwifi-firmware"
+            ],
+            "spdx": "LicenseRef-LICENCE.iwlwifi-firmware"
+          },
+          "notes": "Also available from http://wireless.kernel.org/en/users/Drivers/iwlwifi#Firmware"
+        }
+      ]
+    },
+    {
+      "driver": "atomisp",
+      "description": "Intel IPU2 (Image Processing Unit 2) driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "intel/ipu/shisp_2400b0_v21.bin",
+              "version": "irci_stable_candrpv_0415_20150423_1753"
+            },
+            {
+              "path": "intel/ipu/shisp_2401a0_v21.bin",
+              "version": "irci_stable_candrpv_0415_20150521_0458"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.ivsc for details",
+            "files": [
+              "LICENSE.ivsc"
+            ],
+            "spdx": "LicenseRef-LICENSE.ivsc"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "ipu3-imgu",
+      "description": "Intel IPU3 (3rd Gen Image Processing Unit) driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "intel/ipu/irci_irci_ecr-master_20161208_0213_20170112_1500.bin",
+              "version": "irci_irci_ecr-master_20161208_0213_20170112_1500",
+              "md5sum": "59abc311fce49c5a180b5a8a3917912d"
+            }
+          ],
+          "links": [
+            {
+              "path": "intel/ipu3-fw.bin",
+              "target": "ipu/irci_irci_ecr-master_20161208_0213_20170112_1500.bin"
+            },
+            {
+              "path": "intel/irci_irci_ecr-master_20161208_0213_20170112_1500.bin",
+              "target": "ipu/irci_irci_ecr-master_20161208_0213_20170112_1500.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.ipu3-firmware for details",
+            "files": [
+              "LICENSE.ipu3-firmware"
+            ],
+            "spdx": "LicenseRef-LICENSE.ipu3-firmware"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "intel-ipu6",
+      "description": "Intel IPU6 (Image Processing Unit 6) driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "intel/ipu/ipu6epadln_fw.bin"
+            },
+            {
+              "path": "intel/ipu/ipu6ep_fw.bin"
+            },
+            {
+              "path": "intel/ipu/ipu6epmtl_fw.bin"
+            },
+            {
+              "path": "intel/ipu/ipu6_fw.bin",
+              "version": "scci_master_20230926_0007"
+            },
+            {
+              "path": "intel/ipu/ipu6se_fw.bin",
+              "version": "scci_master_20210502_1459"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.ivsc for details",
+            "files": [
+              "LICENSE.ivsc"
+            ],
+            "spdx": "LicenseRef-LICENSE.ivsc"
+          }
+        },
+        {
+          "files": [
+            {
+              "path": "intel/ipu/ipu7_fw.bin",
+              "version": "master_release_20240628_1854"
+            },
+            {
+              "path": "intel/ipu/ipu7ptl_fw.bin",
+              "version": "1.2.1.20251215_224531"
+            },
+            {
+              "path": "intel/ipu/ipu8_fw.bin",
+              "version": "1.0.15.20260909_223533"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.intel for details",
+            "files": [
+              "LICENSE.intel"
+            ],
+            "spdx": "LicenseRef-LICENSE.intel"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "mei-vsc-hw",
+      "description": "Intel Visual Sensing Controller",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "intel/vsc/ivsc_fw.bin"
+            },
+            {
+              "path": "intel/vsc/ivsc_pkg_hi556_0.bin"
+            },
+            {
+              "path": "intel/vsc/ivsc_pkg_himx11b1_0.bin"
+            },
+            {
+              "path": "intel/vsc/ivsc_pkg_himx2170_0.bin"
+            },
+            {
+              "path": "intel/vsc/ivsc_pkg_himx2172_0.bin"
+            },
+            {
+              "path": "intel/vsc/ivsc_pkg_ovti01a0_0.bin"
+            },
+            {
+              "path": "intel/vsc/ivsc_pkg_ovti02c1_0.bin"
+            },
+            {
+              "path": "intel/vsc/ivsc_pkg_ovti02e1_0.bin"
+            },
+            {
+              "path": "intel/vsc/ivsc_pkg_ovti2740_0.bin"
+            },
+            {
+              "path": "intel/vsc/ivsc_pkg_ovti5678_0.bin"
+            },
+            {
+              "path": "intel/vsc/ivsc_pkg_ovti9734_0.bin"
+            },
+            {
+              "path": "intel/vsc/ivsc_pkg_ovti9738_0.bin"
+            },
+            {
+              "path": "intel/vsc/ivsc_skucfg_hi556_0_1.bin"
+            },
+            {
+              "path": "intel/vsc/ivsc_skucfg_himx11b1_0_1.bin"
+            },
+            {
+              "path": "intel/vsc/ivsc_skucfg_himx2170_0_1.bin"
+            },
+            {
+              "path": "intel/vsc/ivsc_skucfg_himx2172_0_1.bin"
+            },
+            {
+              "path": "intel/vsc/ivsc_skucfg_ovti01a0_0_1.bin"
+            },
+            {
+              "path": "intel/vsc/ivsc_skucfg_ovti02c1_0_1.bin"
+            },
+            {
+              "path": "intel/vsc/ivsc_skucfg_ovti02e1_0_1.bin"
+            },
+            {
+              "path": "intel/vsc/ivsc_skucfg_ovti2740_0_1.bin"
+            },
+            {
+              "path": "intel/vsc/ivsc_skucfg_ovti5678_0_1.bin"
+            },
+            {
+              "path": "intel/vsc/ivsc_skucfg_ovti9734_0_1.bin"
+            }
+          ],
+          "links": [
+            {
+              "path": "intel/vsc/ivsc_pkg_int3537_0.bin",
+              "target": "ivsc_pkg_hi556_0.bin"
+            },
+            {
+              "path": "intel/vsc/ivsc_pkg_ovti01af_0.bin",
+              "target": "ivsc_pkg_ovti01a0_0.bin"
+            },
+            {
+              "path": "intel/vsc/ivsc_pkg_ovti01as_0.bin",
+              "target": "ivsc_pkg_ovti01a0_0.bin"
+            },
+            {
+              "path": "intel/vsc/ivsc_skucfg_int3537_0_1.bin",
+              "target": "ivsc_skucfg_hi556_0_1.bin"
+            },
+            {
+              "path": "intel/vsc/ivsc_skucfg_ovti01af_0_1.bin",
+              "target": "ivsc_skucfg_ovti01a0_0_1.bin"
+            },
+            {
+              "path": "intel/vsc/ivsc_skucfg_ovti01as_0_1.bin",
+              "target": "ivsc_skucfg_ovti01a0_0_1.bin"
+            },
+            {
+              "path": "intel/vsc/ivsc_skucfg_ovti9738_0_1.bin",
+              "target": "ivsc_skucfg_ovti2740_0_1.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.ivsc for details",
+            "files": [
+              "LICENSE.ivsc"
+            ],
+            "spdx": "LicenseRef-LICENSE.ivsc"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "btusb",
+      "description": "Bluetooth USB driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "intel/ibt-hw-37.7.bseq",
+              "version": "1316.02.00"
+            },
+            {
+              "path": "intel/ibt-hw-37.7.10-fw-1.80.2.3.d.bseq",
+              "version": "BT_WilkinsPeak_B3_REL_87_0001"
+            },
+            {
+              "path": "intel/ibt-hw-37.7.10-fw-1.0.2.3.d.bseq",
+              "version": "BT_WilkinsPeak_B3_REL_87_0001"
+            },
+            {
+              "path": "intel/ibt-hw-37.7.10-fw-1.80.1.2d.d.bseq",
+              "version": "BT_WilkinsPeak_B5_REL_42_0001"
+            },
+            {
+              "path": "intel/ibt-hw-37.7.10-fw-1.0.1.2d.d.bseq",
+              "version": "BT_WilkinsPeak_B5_REL_42_0001"
+            },
+            {
+              "path": "intel/ibt-hw-37.8.bseq",
+              "version": "1339_02.00"
+            },
+            {
+              "path": "intel/ibt-hw-37.8.10-fw-1.10.2.27.d.bseq",
+              "version": "BT_StonePeak_C0_REL_59_0001"
+            },
+            {
+              "path": "intel/ibt-hw-37.8.10-fw-1.10.3.11.e.bseq",
+              "version": "BT_StonePeak_D0_REL_50_0002"
+            },
+            {
+              "path": "intel/ibt-hw-37.8.10-fw-22.50.19.14.f.bseq",
+              "version": "BT_StonePeak_D1_REL_67_1278"
+            },
+            {
+              "path": "intel/ibt-11-5.ddc",
+              "version": "LnP/SfP_REL1294"
+            },
+            {
+              "path": "intel/ibt-11-5.sfi",
+              "version": "BT_LightningPeak_REL0487"
+            },
+            {
+              "path": "intel/ibt-12-16.ddc",
+              "version": "BT_WindStormPeak_REL1299"
+            },
+            {
+              "path": "intel/ibt-12-16.sfi",
+              "version": "BT_WindStormPeak_REL1299"
+            },
+            {
+              "path": "intel/ibt-17-16-1.sfi"
+            },
+            {
+              "path": "intel/ibt-17-16-1.ddc"
+            },
+            {
+              "path": "intel/ibt-18-16-1.sfi"
+            },
+            {
+              "path": "intel/ibt-18-16-1.ddc",
+              "version": "BT_Pulsar_REL20425_22.20.2412.20425"
+            },
+            {
+              "path": "intel/ibt-17-0-1.sfi"
+            },
+            {
+              "path": "intel/ibt-17-0-1.ddc",
+              "version": "BT_JeffersonPeak_A0_B0_REL0201"
+            },
+            {
+              "path": "intel/ibt-18-0-1.sfi"
+            },
+            {
+              "path": "intel/ibt-18-0-1.ddc",
+              "version": "BT_ThunderPeak_A0_B0_REL0201"
+            },
+            {
+              "path": "intel/ibt-20-0-3.sfi",
+              "version": "BT_CyclonePeak_A0_REL53636"
+            },
+            {
+              "path": "intel/ibt-20-0-3.ddc",
+              "version": "BT_CyclonePeak_A0_REL53636"
+            },
+            {
+              "path": "intel/ibt-20-1-3.sfi",
+              "version": "BT_CyclonePeak_A0_REL53636"
+            },
+            {
+              "path": "intel/ibt-20-1-3.ddc",
+              "version": "BT_CyclonePeak_A0_REL53636"
+            },
+            {
+              "path": "intel/ibt-20-1-4.sfi",
+              "version": "BT_CyclonePeak_A0_REL53636"
+            },
+            {
+              "path": "intel/ibt-20-1-4.ddc",
+              "version": "BT_CyclonePeak_A0_REL53636"
+            },
+            {
+              "path": "intel/ibt-19-0-4.sfi"
+            },
+            {
+              "path": "intel/ibt-19-0-4.ddc",
+              "version": "BT_Quasar_REL53843_22.180.2607.53843"
+            },
+            {
+              "path": "intel/ibt-0041-0041.sfi"
+            },
+            {
+              "path": "intel/ibt-0041-0041.ddc"
+            },
+            {
+              "path": "intel/ibt-0040-0041.sfi"
+            },
+            {
+              "path": "intel/ibt-0040-0041.ddc"
+            },
+            {
+              "path": "intel/ibt-1040-0041.sfi"
+            },
+            {
+              "path": "intel/ibt-1040-0041.ddc",
+              "version": "BT_Solar_REL82251_23.50.26393.82251"
+            },
+            {
+              "path": "intel/ibt-0040-1020.sfi"
+            },
+            {
+              "path": "intel/ibt-0040-1020.ddc"
+            },
+            {
+              "path": "intel/ibt-1040-1020.sfi"
+            },
+            {
+              "path": "intel/ibt-1040-1020.ddc",
+              "version": "BT_SolarJfp_REL151_22.180.2405.151"
+            },
+            {
+              "path": "intel/ibt-0093-0041.sfi"
+            },
+            {
+              "path": "intel/ibt-0093-0041.ddc"
+            },
+            {
+              "path": "intel/ibt-0093-4150.sfi"
+            },
+            {
+              "path": "intel/ibt-0093-4150.ddc"
+            },
+            {
+              "path": "intel/ibt-0093-1050.sfi"
+            },
+            {
+              "path": "intel/ibt-0093-1050.ddc",
+              "version": "BT_BlazaruHrpGfp_S_REL471_24.00.26393.471"
+            },
+            {
+              "path": "intel/ibt-0291-0291.sfi"
+            },
+            {
+              "path": "intel/ibt-0291-0291.ddc",
+              "version": "BT_BlazarU_S_REL131287_24.90.26441.131287"
+            },
+            {
+              "path": "intel/ibt-0093-0291.sfi"
+            },
+            {
+              "path": "intel/ibt-0093-0291.ddc",
+              "version": "BT_BlazaruFmpArl_S_REL137_24.70.26415.137"
+            },
+            {
+              "path": "intel/ibt-0180-0041.sfi"
+            },
+            {
+              "path": "intel/ibt-0180-0041.ddc"
+            },
+            {
+              "path": "intel/ibt-0180-4150.sfi"
+            },
+            {
+              "path": "intel/ibt-0180-4150.ddc"
+            },
+            {
+              "path": "intel/ibt-0180-1050.sfi"
+            },
+            {
+              "path": "intel/ibt-0180-1050.ddc",
+              "version": "BT_Magnetar_REL104078_23.50.26393.104078"
+            },
+            {
+              "path": "intel/ibt-0190-0291.sfi"
+            },
+            {
+              "path": "intel/ibt-0190-0291.ddc",
+              "version": "BT_BlazariGfp_S_REL233_24.00.26071.233"
+            },
+            {
+              "path": "intel/ibt-1190-0041-iml.sfi"
+            },
+            {
+              "path": "intel/ibt-0190-0041-iml.sfi"
+            },
+            {
+              "path": "intel/ibt-0190-0041-pci.ddc"
+            },
+            {
+              "path": "intel/ibt-0190-0041-pci.sfi"
+            },
+            {
+              "path": "intel/ibt-0190-0041-usb.ddc"
+            },
+            {
+              "path": "intel/ibt-0190-0041-usb.sfi"
+            },
+            {
+              "path": "intel/ibt-1190-0041-pci.ddc"
+            },
+            {
+              "path": "intel/ibt-1190-0041-pci.sfi"
+            },
+            {
+              "path": "intel/ibt-1190-0041-usb.sfi"
+            },
+            {
+              "path": "intel/ibt-1190-0041-usb.ddc",
+              "version": "BT_BlazariGfp_S_REL349_24.00.26304.349"
+            },
+            {
+              "path": "intel/ibt-0190-0291-iml.sfi"
+            },
+            {
+              "path": "intel/ibt-0190-0291-usb.ddc"
+            },
+            {
+              "path": "intel/ibt-0190-0291-usb.sfi"
+            },
+            {
+              "path": "intel/ibt-0190-0291-pci.ddc"
+            },
+            {
+              "path": "intel/ibt-0190-0291-pci.sfi",
+              "version": "BT_BlazariFmp_S_REL143_24.70.26415.143"
+            },
+            {
+              "path": "intel/ibt-1190-01a1-iml.sfi"
+            },
+            {
+              "path": "intel/ibt-1190-01a1-pci.ddc"
+            },
+            {
+              "path": "intel/ibt-1190-01a1-pci.sfi",
+              "version": "BT_BlazarI_S_REL138496_24.90.26441.138496"
+            },
+            {
+              "path": "intel/ibt-00a0-01a1-iml.sfi"
+            },
+            {
+              "path": "intel/ibt-00a0-01a1-pci.ddc"
+            },
+            {
+              "path": "intel/ibt-00a0-01a1-pci.sfi"
+            },
+            {
+              "path": "intel/ibt-00a0-0291-iml.sfi"
+            },
+            {
+              "path": "intel/ibt-00a0-0291-pci.ddc"
+            },
+            {
+              "path": "intel/ibt-00a0-0291-pci.sfi",
+              "version": "BT_Scorpius_S_REL108142_24.90.26441.108142"
+            },
+            {
+              "path": "intel/ibt-00a0-0041-iml.sfi"
+            },
+            {
+              "path": "intel/ibt-00a0-0041-pci.ddc"
+            },
+            {
+              "path": "intel/ibt-00a0-0041-pci.sfi",
+              "version": "BT_ScorpiusGfp_S_REL455_24.00.26393.455"
+            },
+            {
+              "path": "intel/ibt-02a2-01a1-iml.sfi"
+            },
+            {
+              "path": "intel/ibt-02a2-01a1.sfi"
+            },
+            {
+              "path": "intel/ibt-02a2-01a1.ddc",
+              "version": "BT_Scorpius2_S_REL92087_24.90.26441.92087"
+            }
+          ],
+          "links": [
+            {
+              "path": "intel/ibt-17-2.sfi",
+              "target": "ibt-17-16-1.sfi"
+            },
+            {
+              "path": "intel/ibt-17-2.ddc",
+              "target": "ibt-17-16-1.ddc"
+            },
+            {
+              "path": "intel/ibt-18-2.sfi",
+              "target": "ibt-18-16-1.sfi"
+            },
+            {
+              "path": "intel/ibt-18-2.ddc",
+              "target": "ibt-18-16-1.ddc"
+            },
+            {
+              "path": "intel/ibt-17-1.sfi",
+              "target": "ibt-17-0-1.sfi"
+            },
+            {
+              "path": "intel/ibt-17-1.ddc",
+              "target": "ibt-17-0-1.ddc"
+            },
+            {
+              "path": "intel/ibt-18-1.sfi",
+              "target": "ibt-18-0-1.sfi"
+            },
+            {
+              "path": "intel/ibt-18-1.ddc",
+              "target": "ibt-18-0-1.ddc"
+            },
+            {
+              "path": "intel/ibt-19-0-0.sfi",
+              "target": "ibt-19-0-4.sfi"
+            },
+            {
+              "path": "intel/ibt-19-0-0.ddc",
+              "target": "ibt-19-0-4.ddc"
+            },
+            {
+              "path": "intel/ibt-19-0-1.sfi",
+              "target": "ibt-19-0-4.sfi"
+            },
+            {
+              "path": "intel/ibt-19-0-1.ddc",
+              "target": "ibt-19-0-4.ddc"
+            },
+            {
+              "path": "intel/ibt-19-0-3.sfi",
+              "target": "ibt-19-0-4.sfi"
+            },
+            {
+              "path": "intel/ibt-19-0-3.ddc",
+              "target": "ibt-19-0-4.ddc"
+            },
+            {
+              "path": "intel/ibt-19-16-4.sfi",
+              "target": "ibt-19-0-4.sfi"
+            },
+            {
+              "path": "intel/ibt-19-16-4.ddc",
+              "target": "ibt-19-0-4.ddc"
+            },
+            {
+              "path": "intel/ibt-19-32-1.sfi",
+              "target": "ibt-19-0-4.sfi"
+            },
+            {
+              "path": "intel/ibt-19-32-1.ddc",
+              "target": "ibt-19-0-4.ddc"
+            },
+            {
+              "path": "intel/ibt-19-32-0.sfi",
+              "target": "ibt-19-0-4.sfi"
+            },
+            {
+              "path": "intel/ibt-19-32-0.ddc",
+              "target": "ibt-19-0-4.ddc"
+            },
+            {
+              "path": "intel/ibt-19-32-4.sfi",
+              "target": "ibt-19-0-4.sfi"
+            },
+            {
+              "path": "intel/ibt-19-32-4.ddc",
+              "target": "ibt-19-0-4.ddc"
+            },
+            {
+              "path": "intel/ibt-19-240-1.sfi",
+              "target": "ibt-19-0-4.sfi"
+            },
+            {
+              "path": "intel/ibt-19-240-1.ddc",
+              "target": "ibt-19-0-4.ddc"
+            },
+            {
+              "path": "intel/ibt-19-240-4.sfi",
+              "target": "ibt-19-0-4.sfi"
+            },
+            {
+              "path": "intel/ibt-19-240-4.ddc",
+              "target": "ibt-19-0-4.ddc"
+            },
+            {
+              "path": "intel/ibt-0040-4150.sfi",
+              "target": "ibt-0040-0041.sfi"
+            },
+            {
+              "path": "intel/ibt-0040-4150.ddc",
+              "target": "ibt-0040-0041.ddc"
+            },
+            {
+              "path": "intel/ibt-1040-4150.sfi",
+              "target": "ibt-1040-0041.sfi"
+            },
+            {
+              "path": "intel/ibt-1040-4150.ddc",
+              "target": "ibt-1040-0041.ddc"
+            },
+            {
+              "path": "intel/ibt-0040-1050.sfi",
+              "target": "ibt-0040-0041.sfi"
+            },
+            {
+              "path": "intel/ibt-0040-1050.ddc",
+              "target": "ibt-0040-0041.ddc"
+            },
+            {
+              "path": "intel/ibt-1040-1050.sfi",
+              "target": "ibt-1040-0041.sfi"
+            },
+            {
+              "path": "intel/ibt-1040-1050.ddc",
+              "target": "ibt-1040-0041.ddc"
+            },
+            {
+              "path": "intel/ibt-0040-2120.sfi",
+              "target": "ibt-0040-1020.sfi"
+            },
+            {
+              "path": "intel/ibt-0040-2120.ddc",
+              "target": "ibt-0040-1020.ddc"
+            },
+            {
+              "path": "intel/ibt-1040-2120.sfi",
+              "target": "ibt-1040-1020.sfi"
+            },
+            {
+              "path": "intel/ibt-1040-2120.ddc",
+              "target": "ibt-1040-1020.ddc"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.ibt-firmware for details",
+            "files": [
+              "LICENCE.ibt-firmware"
+            ],
+            "spdx": "LicenseRef-LICENCE.ibt-firmware"
+          },
+          "notes": "#Below fw files are for BlazarIW for WCL"
+        }
+      ]
+    },
+    {
+      "driver": "qat",
+      "description": "Intel(R) QAT crypto accelerator",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "intel/qat/qat_895xcc.bin"
+            },
+            {
+              "path": "intel/qat/qat_895xcc_mmp.bin"
+            },
+            {
+              "path": "intel/qat/qat_c3xxx.bin"
+            },
+            {
+              "path": "intel/qat/qat_c3xxx_mmp.bin"
+            },
+            {
+              "path": "intel/qat/qat_c62x.bin"
+            },
+            {
+              "path": "intel/qat/qat_c62x_mmp.bin"
+            },
+            {
+              "path": "intel/qat/qat_4xxx.bin",
+              "version": "1.2.91"
+            },
+            {
+              "path": "intel/qat/qat_4xxx_mmp.bin"
+            },
+            {
+              "path": "intel/qat/qat_402xx.bin",
+              "version": "1.2.91"
+            },
+            {
+              "path": "intel/qat/qat_402xx_mmp.bin"
+            },
+            {
+              "path": "intel/qat/qat_420xx.bin",
+              "version": "1.0.0"
+            },
+            {
+              "path": "intel/qat/qat_420xx_mmp.bin"
+            }
+          ],
+          "links": [
+            {
+              "path": "qat_895xcc.bin",
+              "target": "intel/qat/qat_895xcc.bin"
+            },
+            {
+              "path": "qat_895xcc_mmp.bin",
+              "target": "intel/qat/qat_895xcc_mmp.bin"
+            },
+            {
+              "path": "qat_mmp.bin",
+              "target": "intel/qat/qat_895xcc_mmp.bin"
+            },
+            {
+              "path": "intel/qat/qat_mmp.bin",
+              "target": "qat_895xcc_mmp.bin"
+            },
+            {
+              "path": "qat_c3xxx.bin",
+              "target": "intel/qat/qat_c3xxx.bin"
+            },
+            {
+              "path": "qat_c3xxx_mmp.bin",
+              "target": "intel/qat/qat_c3xxx_mmp.bin"
+            },
+            {
+              "path": "qat_c62x.bin",
+              "target": "intel/qat/qat_c62x.bin"
+            },
+            {
+              "path": "qat_c62x_mmp.bin",
+              "target": "intel/qat/qat_c62x_mmp.bin"
+            },
+            {
+              "path": "qat_4xxx.bin",
+              "target": "intel/qat/qat_4xxx.bin"
+            },
+            {
+              "path": "qat_4xxx_mmp.bin",
+              "target": "intel/qat/qat_4xxx_mmp.bin"
+            },
+            {
+              "path": "qat_402xx.bin",
+              "target": "intel/qat/qat_402xx.bin"
+            },
+            {
+              "path": "qat_402xx_mmp.bin",
+              "target": "intel/qat/qat_402xx_mmp.bin"
+            },
+            {
+              "path": "qat_420xx.bin",
+              "target": "intel/qat/qat_420xx.bin"
+            },
+            {
+              "path": "qat_420xx_mmp.bin",
+              "target": "intel/qat/qat_420xx_mmp.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.qat-firmware for details",
+            "files": [
+              "LICENCE.qat-firmware"
+            ],
+            "spdx": "LicenseRef-LICENCE.qat-firmware"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "snd_soc_sst_acpi",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "intel/fw_sst_0f28.bin-48kHz_i2s_master"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.fw-sst-0f28 for details",
+            "files": [
+              "LICENCE.fw-sst-0f28"
+            ],
+            "spdx": "LicenseRef-LICENCE.fw-sst-0f28"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "snd_soc_catpt",
+      "description": "Intel AudioDSP driver for HSW/BDW platforms",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "intel/catpt/bdw/dsp_basefw.bin",
+              "version": "039b7b566e35f96de8fda81f75706b6ae8c4b8b9"
+            }
+          ],
+          "links": [
+            {
+              "path": "intel/IntcSST2.bin",
+              "target": "catpt/bdw/dsp_basefw.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.IntcSST2 for details",
+            "files": [
+              "LICENCE.IntcSST2"
+            ],
+            "spdx": "LicenseRef-LICENCE.IntcSST2"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "snd_soc_avs",
+      "description": "Intel AudioDSP driver for cAVS platforms",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "intel/avs/skl/dsp_basefw.bin"
+            },
+            {
+              "path": "intel/avs/skl/dsp_mod_7CAD0808-AB10-CD23-EF45-12AB34CD56EF.bin",
+              "version": "9.21.00.5020"
+            },
+            {
+              "path": "intel/avs/apl/dsp_basefw.bin",
+              "version": "9.22.01.5018"
+            },
+            {
+              "path": "intel/avs/cnl/dsp_basefw.bin",
+              "version": "10.23.00.8551"
+            },
+            {
+              "path": "intel/avs/lkf/dsp_basefw.bin",
+              "version": "10.28.00.12823"
+            },
+            {
+              "path": "intel/avs/adl/dsp_basefw.bin",
+              "version": "10.35.00.11681"
+            },
+            {
+              "path": "intel/avs/adl_n/dsp_basefw.bin",
+              "version": "10.35.00.11681"
+            }
+          ],
+          "links": [
+            {
+              "path": "intel/dsp_fw_release.bin",
+              "target": "avs/skl/dsp_basefw.bin"
+            },
+            {
+              "path": "intel/dsp_fw_kbl.bin",
+              "target": "avs/skl/dsp_basefw.bin"
+            },
+            {
+              "path": "intel/dsp_fw_bxtn.bin",
+              "target": "avs/apl/dsp_basefw.bin"
+            },
+            {
+              "path": "intel/dsp_fw_glk.bin",
+              "target": "avs/apl/dsp_basefw.bin"
+            },
+            {
+              "path": "intel/dsp_fw_cnl.bin",
+              "target": "avs/cnl/dsp_basefw.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.adsp-sst for details",
+            "files": [
+              "LICENCE.adsp-sst"
+            ],
+            "spdx": "LicenseRef-LICENCE.adsp-sst"
+          }
+        },
+        {
+          "files": [
+            {
+              "path": "intel/avs/da7219-tplg.bin"
+            },
+            {
+              "path": "intel/avs/dmic-tplg.bin"
+            },
+            {
+              "path": "intel/avs/hda-808628xx-3ep-tplg.bin"
+            },
+            {
+              "path": "intel/avs/hda-generic-1ep-tplg.bin"
+            },
+            {
+              "path": "intel/avs/max98357a-tplg.bin"
+            },
+            {
+              "path": "intel/avs/max98373-tplg.bin"
+            },
+            {
+              "path": "intel/avs/max98927-tplg.bin"
+            },
+            {
+              "path": "intel/avs/nau8825-tplg.bin"
+            },
+            {
+              "path": "intel/avs/rt274-tplg.bin"
+            },
+            {
+              "path": "intel/avs/rt286-tplg.bin"
+            },
+            {
+              "path": "intel/avs/rt298-tplg.bin"
+            },
+            {
+              "path": "intel/avs/rt5514-tplg.bin"
+            },
+            {
+              "path": "intel/avs/rt5640-tplg.bin"
+            },
+            {
+              "path": "intel/avs/rt5663-tplg.bin"
+            },
+            {
+              "path": "intel/avs/ssm4567-tplg.bin"
+            }
+          ],
+          "links": [
+            {
+              "path": "intel/avs/hda-8086-generic-tplg.bin",
+              "target": "hda-808628xx-3ep-tplg.bin"
+            },
+            {
+              "path": "intel/avs/hda-generic-tplg.bin",
+              "target": "hda-generic-1ep-tplg.bin"
+            }
+          ],
+          "license": {
+            "text": "Apache-2.0. See Apache-2.0 for details.",
+            "files": [
+              "Apache-2.0"
+            ],
+            "spdx": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "snd_intel_sst_core",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "intel/fw_sst_0f28.bin"
+            },
+            {
+              "path": "intel/fw_sst_0f28_ssp0.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.fw-sst-0f28 for details",
+            "files": [
+              "LICENCE.fw-sst-0f28"
+            ],
+            "spdx": "LicenseRef-LICENCE.fw-sst-0f28"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "snd_intel_sst_core",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "intel/fw_sst_22a8.bin",
+              "version": "01.0B.02.02"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.fw-sst-0f28 for details",
+            "files": [
+              "LICENCE.fw-sst-0f28"
+            ],
+            "spdx": "LicenseRef-LICENCE.fw-sst-0f28"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "snd-soc-skl",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "intel/dsp_fw_release_v969.bin",
+              "version": "8.20.00.969"
+            },
+            {
+              "path": "intel/dsp_fw_release_v3402.bin",
+              "version": "9.21.00.3402_161"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.adsp-sst for details",
+            "files": [
+              "LICENCE.adsp-sst"
+            ],
+            "spdx": "LicenseRef-LICENCE.adsp-sst"
+          }
+        },
+        {
+          "files": [
+            {
+              "path": "intel/dsp_fw_bxtn_v2219.bin",
+              "version": "9.22.01.2219_64"
+            },
+            {
+              "path": "intel/dsp_fw_bxtn_v3366.bin",
+              "version": "9.22.01.3366_157"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.adsp-sst for details",
+            "files": [
+              "LICENCE.adsp-sst"
+            ],
+            "spdx": "LicenseRef-LICENCE.adsp-sst"
+          }
+        },
+        {
+          "files": [
+            {
+              "path": "intel/dsp_fw_kbl_v701.bin",
+              "version": "9.21.00.701"
+            },
+            {
+              "path": "intel/dsp_fw_kbl_v1037.bin",
+              "version": "09.21.00.1037"
+            },
+            {
+              "path": "intel/dsp_fw_kbl_v2042.bin",
+              "version": "9.21.00.2042_46"
+            },
+            {
+              "path": "intel/dsp_fw_kbl_v2630.bin",
+              "version": "9.21.00.2630_97"
+            },
+            {
+              "path": "intel/dsp_fw_kbl_v3266.bin",
+              "version": "9.21.00.3266_144"
+            },
+            {
+              "path": "intel/dsp_fw_kbl_v3420.bin",
+              "version": "9.21.00.3420_163"
+            },
+            {
+              "path": "intel/dsp_fw_kbl_v3402.bin",
+              "version": "9.21.00.3402_161"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.adsp-sst for details",
+            "files": [
+              "LICENCE.adsp-sst"
+            ],
+            "spdx": "LicenseRef-LICENCE.adsp-sst"
+          }
+        },
+        {
+          "files": [
+            {
+              "path": "intel/dsp_fw_glk_v1814.bin",
+              "version": "9.92.01.1814"
+            },
+            {
+              "path": "intel/dsp_fw_glk_v2880.bin",
+              "version": "9.22.00.2880"
+            },
+            {
+              "path": "intel/dsp_fw_glk_v2768.bin",
+              "version": "9.22.01.2768"
+            },
+            {
+              "path": "intel/dsp_fw_glk_v3366.bin",
+              "version": "9.22.01.3366_157"
+            },
+            {
+              "path": "intel/dsp_fw_cnl_v1191.bin",
+              "version": "10.00.00.1191"
+            },
+            {
+              "path": "intel/dsp_fw_cnl_v1858.bin",
+              "version": "10.23.00.1858"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.adsp-sst for details",
+            "files": [
+              "LICENCE.adsp-sst"
+            ],
+            "spdx": "LicenseRef-LICENCE.adsp-sst"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "ice",
+      "description": "Intel(R) Ethernet Connection E800 Series",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "intel/ice/ddp/ice-1.3.59.0.pkg"
+            },
+            {
+              "path": "intel/ice/ddp-lag/ice_lag-1.3.2.0.pkg"
+            }
+          ],
+          "links": [
+            {
+              "path": "intel/ice/ddp/ice.pkg",
+              "target": "ice-1.3.59.0.pkg"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.ice for details",
+            "files": [
+              "LICENSE.ice"
+            ],
+            "spdx": "LicenseRef-LICENSE.ice"
+          }
+        },
+        {
+          "files": [
+            {
+              "path": "intel/ice/ddp-comms/ice_comms-1.3.55.0.pkg"
+            },
+            {
+              "path": "intel/ice/ddp-wireless_edge/ice_wireless_edge-1.3.23.0.pkg"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.ice-enhanced for details",
+            "files": [
+              "LICENSE.ice-enhanced"
+            ],
+            "spdx": "LicenseRef-LICENSE.ice-enhanced"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "ish",
+      "description": "Intel Integrated Sensor Hub",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "intel/ish/ish_lnlm.bin",
+              "version": "5.8.0.7716"
+            },
+            {
+              "path": "intel/ish/ish_ptl.bin",
+              "version": "5.8.1.7778"
+            },
+            {
+              "path": "intel/ish/ish_wcl.bin",
+              "version": "5.8.4.7784"
+            },
+            {
+              "path": "intel/ish/ish_nvlh.bin",
+              "version": "5.8.2.7822"
+            },
+            {
+              "path": "intel/ish/ish_nvls.bin",
+              "version": "5.8.3.7819"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.intel for details",
+            "files": [
+              "LICENSE.intel"
+            ],
+            "spdx": "LicenseRef-LICENSE.intel"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "intel_vpu",
+      "description": "Intel NPU driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "intel/vpu/vpu_37xx_v1.bin",
+              "version": "20261028*MTL_CLIENT_SILICON-NVR+NN-deployment*743046b1a1bd1fb278261547c4b4458172fc3bd0*743046b1a1bd1fb278261547c4b4458172fc3bd0*743046b"
+            },
+            {
+              "path": "intel/vpu/vpu_40xx_v1.bin",
+              "version": "Oct 28 2026*NPU40xx**743046b1a1bd1fb278261547c4b4458172fc3bd0"
+            },
+            {
+              "path": "intel/vpu/vpu_50xx_v1.bin",
+              "version": "Oct 28 2026*NPU50xx**743046b1a1bd1fb278261547c4b4458172fc3bd0"
+            },
+            {
+              "path": "intel/vpu/vpu_60xx_v1.bin",
+              "version": "Oct 28 2026*NPU60xx**743046b1a1bd1fb278261547c4b4458172fc3bd0"
+            }
+          ],
+          "links": [
+            {
+              "path": "intel/vpu/vpu_37xx_v0.0.bin",
+              "target": "vpu_37xx_v1.bin"
+            },
+            {
+              "path": "intel/vpu/vpu_40xx_v0.0.bin",
+              "target": "vpu_40xx_v1.bin"
+            },
+            {
+              "path": "intel/vpu/vpu_50xx_v0.0.bin",
+              "target": "vpu_50xx_v1.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.intel-vpu for details",
+            "files": [
+              "LICENSE.intel-vpu"
+            ],
+            "spdx": "LicenseRef-LICENSE.intel-vpu"
+          }
+        }
+      ]
+    }
+  ]
+}

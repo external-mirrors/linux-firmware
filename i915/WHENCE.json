@@ -1,0 +1,543 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "i915",
+      "description": "Intel Graphics driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "i915/skl_dmc_ver1_23.bin"
+            },
+            {
+              "path": "i915/skl_dmc_ver1_26.bin"
+            },
+            {
+              "path": "i915/skl_dmc_ver1_27.bin",
+              "version": "DMC API/ABI ver 1 - release 27 for Skylake"
+            },
+            {
+              "path": "i915/bxt_dmc_ver1_07.bin",
+              "version": "DMC API/ABI ver 1 - release 07 for Broxton"
+            },
+            {
+              "path": "i915/kbl_dmc_ver1_01.bin",
+              "version": "DMC API/ABI ver 1 - release 01 for Kabylake"
+            },
+            {
+              "path": "i915/kbl_dmc_ver1_04.bin",
+              "version": "DMC API/ABI ver 1 - release 04 for Kabylake"
+            },
+            {
+              "path": "i915/skl_guc_ver1.bin",
+              "version": "Guc API/ABI ver 1 - release 1059 for Skylake"
+            },
+            {
+              "path": "i915/skl_guc_ver4.bin",
+              "version": "Guc API/ABI ver 4 - release 3 for Skylake"
+            },
+            {
+              "path": "i915/skl_guc_ver6_1.bin",
+              "version": "Guc API/ABI ver 6 - release 1 for Skylake"
+            },
+            {
+              "path": "i915/skl_guc_ver9_33.bin",
+              "version": "Guc API/ABI ver 9 - release 33 for Skylake"
+            },
+            {
+              "path": "i915/skl_guc_32.0.3.bin",
+              "version": "Guc API/ABI ver 32 - release 0 for Skylake"
+            },
+            {
+              "path": "i915/skl_guc_33.0.0.bin",
+              "version": "Guc API/ABI ver 33 - release 0 for Skylake"
+            },
+            {
+              "path": "i915/skl_guc_49.0.1.bin",
+              "version": "Guc API/ABI ver 49 - release 0 for Skylake"
+            },
+            {
+              "path": "i915/skl_guc_62.0.0.bin",
+              "version": "GuC API/APB ver 62.0.0 for Skylake"
+            },
+            {
+              "path": "i915/skl_guc_69.0.3.bin",
+              "version": "GuC API/APB ver 69.0.3 for Skylake"
+            },
+            {
+              "path": "i915/skl_guc_70.1.1.bin",
+              "version": "GuC API/APB ver 70.1.1 for Skylake"
+            },
+            {
+              "path": "i915/skl_huc_ver01_07_1398.bin",
+              "version": "HuC API/ABI ver 1 - release 7 for Skylake"
+            },
+            {
+              "path": "i915/skl_huc_2.0.0.bin",
+              "version": "HuC API/ABI ver 2 - release 0 for Skylake"
+            },
+            {
+              "path": "i915/bxt_huc_ver01_07_1398.bin",
+              "version": "HuC API/APB ver 1 - release 7 for Broxton"
+            },
+            {
+              "path": "i915/bxt_huc_ver01_8_2893.bin",
+              "version": "HuC API/APB ver 1 - release 8 for Broxton"
+            },
+            {
+              "path": "i915/bxt_huc_2.0.0.bin",
+              "version": "HuC API/APB ver 2 - release 0 for Broxton"
+            },
+            {
+              "path": "i915/kbl_huc_ver02_00_1810.bin",
+              "version": "HuC API/APB ver 2 - for Kabylake"
+            },
+            {
+              "path": "i915/kbl_huc_4.0.0.bin",
+              "version": "HuC API/APB ver 4 - for Kabylake"
+            },
+            {
+              "path": "i915/bxt_guc_ver8_7.bin",
+              "version": "Guc API/APB ver 8 - release 7 for Broxton"
+            },
+            {
+              "path": "i915/bxt_guc_ver9_29.bin",
+              "version": "Guc API/APB ver 9 - release 29 for Broxton"
+            },
+            {
+              "path": "i915/bxt_guc_32.0.3.bin",
+              "version": "Guc API/APB ver 32 - release 0 for Broxton"
+            },
+            {
+              "path": "i915/bxt_guc_33.0.0.bin",
+              "version": "Guc API/APB ver 33 - release 0 for Broxton"
+            },
+            {
+              "path": "i915/bxt_guc_49.0.1.bin",
+              "version": "Guc API/APB ver 49 - release 0 for Broxton"
+            },
+            {
+              "path": "i915/bxt_guc_62.0.0.bin",
+              "version": "GuC API/APB ver 62.0.0 for Broxton"
+            },
+            {
+              "path": "i915/bxt_guc_69.0.3.bin",
+              "version": "GuC API/APB ver 69.0.3 for Broxton"
+            },
+            {
+              "path": "i915/bxt_guc_70.1.1.bin",
+              "version": "GuC API/APB ver 70.1.1 for Broxton"
+            },
+            {
+              "path": "i915/kbl_guc_ver9_14.bin",
+              "version": "Guc API/APB ver 9 release 14 for Kabylake"
+            },
+            {
+              "path": "i915/cml_guc_33.0.0.bin",
+              "version": "Guc API/APB ver 33 release 0 for Comet Lake"
+            },
+            {
+              "path": "i915/cml_guc_49.0.1.bin",
+              "version": "Guc API/APB ver 49 release 0 for Comet Lake"
+            },
+            {
+              "path": "i915/cml_guc_62.0.0.bin",
+              "version": "GuC API/APB ver 62.0.0 for Comet Lake"
+            },
+            {
+              "path": "i915/cml_guc_69.0.3.bin",
+              "version": "GuC API/APB ver 69.0.3 for Comet Lake"
+            },
+            {
+              "path": "i915/cml_guc_70.1.1.bin",
+              "version": "GuC API/APB ver 70.1.1 for Comet Lake"
+            },
+            {
+              "path": "i915/kbl_guc_ver9_39.bin",
+              "version": "Guc API/APB ver 9 release 39 for Kabylake"
+            },
+            {
+              "path": "i915/kbl_guc_32.0.3.bin",
+              "version": "Guc API/APB ver 32 release 0 for Kabylake"
+            },
+            {
+              "path": "i915/kbl_guc_33.0.0.bin",
+              "version": "Guc API/APB ver 33 release 0 for Kabylake"
+            },
+            {
+              "path": "i915/kbl_guc_49.0.1.bin",
+              "version": "Guc API/APB ver 49 release 0 for Kabylake"
+            },
+            {
+              "path": "i915/kbl_guc_62.0.0.bin",
+              "version": "GuC API/APB ver 62.0.0 for Kabylake"
+            },
+            {
+              "path": "i915/kbl_guc_69.0.3.bin",
+              "version": "GuC API/APB ver 69.0.3 for Kabylake"
+            },
+            {
+              "path": "i915/kbl_guc_70.1.1.bin",
+              "version": "GuC API/APB ver 70.1.1 for Kabylake"
+            },
+            {
+              "path": "i915/glk_guc_32.0.3.bin",
+              "version": "Guc API/APB ver 32 release 0 for Geminilake"
+            },
+            {
+              "path": "i915/glk_guc_33.0.0.bin",
+              "version": "Guc API/APB ver 33 release 0 for Geminilake"
+            },
+            {
+              "path": "i915/glk_guc_49.0.1.bin",
+              "version": "Guc API/APB ver 49 release 0 for Geminilake"
+            },
+            {
+              "path": "i915/glk_guc_62.0.0.bin",
+              "version": "GuC API/APB ver 62.0.0 for Geminilake"
+            },
+            {
+              "path": "i915/glk_guc_69.0.3.bin",
+              "version": "GuC API/APB ver 69.0.3 for Geminilake"
+            },
+            {
+              "path": "i915/glk_guc_70.1.1.bin",
+              "version": "GuC API/APB ver 70.1.1 for Geminilake"
+            },
+            {
+              "path": "i915/glk_huc_ver03_01_2893.bin",
+              "version": "Huc API/APB ver 3 release 1 for Geminilake"
+            },
+            {
+              "path": "i915/glk_huc_4.0.0.bin",
+              "version": "Huc API/APB ver 4 release 0 for Geminilake"
+            },
+            {
+              "path": "i915/glk_dmc_ver1_04.bin",
+              "version": "DMC API/ABI ver 1 - release 04 for Geminilake"
+            },
+            {
+              "path": "i915/cml_huc_4.0.0.bin",
+              "version": "HuC API/ABI ver 4 - release 0 for Cometlake"
+            },
+            {
+              "path": "i915/cnl_dmc_ver1_06.bin",
+              "version": "DMC API/ABI ver 1 - release 06 for Cannonlake"
+            },
+            {
+              "path": "i915/cnl_dmc_ver1_07.bin",
+              "version": "DMC API/ABI ver 1 - release 07 for Cannonlake"
+            },
+            {
+              "path": "i915/icl_dmc_ver1_07.bin",
+              "version": "DMC API/ABI ver 1 - release 07 for icelake"
+            },
+            {
+              "path": "i915/icl_dmc_ver1_09.bin",
+              "version": "DMC API/ABI ver 1 - release 09 for icelake"
+            },
+            {
+              "path": "i915/icl_guc_32.0.3.bin",
+              "version": "Guc API/APB ver 32 release 0 for Icelake"
+            },
+            {
+              "path": "i915/icl_guc_33.0.0.bin",
+              "version": "Guc API/APB ver 33 release 0 for Icelake"
+            },
+            {
+              "path": "i915/icl_guc_49.0.1.bin",
+              "version": "Guc API/APB ver 49 release 0 for Icelake"
+            },
+            {
+              "path": "i915/icl_guc_62.0.0.bin",
+              "version": "GuC API/APB ver 62.0.0 for Icelake"
+            },
+            {
+              "path": "i915/icl_guc_69.0.3.bin",
+              "version": "GuC API/APB ver 69.0.3 for Icelake"
+            },
+            {
+              "path": "i915/icl_guc_70.1.1.bin",
+              "version": "GuC API/APB ver 70.1.1 for Icelake"
+            },
+            {
+              "path": "i915/icl_huc_ver8_4_3238.bin",
+              "version": "Huc API/APB ver 8 release 4 for Icelake"
+            },
+            {
+              "path": "i915/tgl_dmc_ver2_04.bin",
+              "version": "DMC API/APB ver 2 release 4 for Tigerlake"
+            },
+            {
+              "path": "i915/tgl_dmc_ver2_06.bin",
+              "version": "DMC API/APB ver 2 release 6 for Tigerlake"
+            },
+            {
+              "path": "i915/tgl_dmc_ver2_08.bin",
+              "version": "DMC API/APB ver 2 release 8 for Tigerlake"
+            },
+            {
+              "path": "i915/tgl_dmc_ver2_12.bin",
+              "version": "DMC API/APB ver 2 release 12 for Tigerlake"
+            },
+            {
+              "path": "i915/icl_huc_9.0.0.bin",
+              "version": "Huc API/APB ver 9 release 0 for Icelake"
+            },
+            {
+              "path": "i915/ehl_guc_33.0.4.bin",
+              "version": "Guc API/APB ver 33 release 0 for Elkhartlake"
+            },
+            {
+              "path": "i915/ehl_guc_49.0.1.bin",
+              "version": "Guc API/APB ver 49 release 0 for Elkhartlake"
+            },
+            {
+              "path": "i915/ehl_guc_62.0.0.bin",
+              "version": "GuC API/APB ver 62.0.0 for Elkhartlake"
+            },
+            {
+              "path": "i915/ehl_guc_69.0.3.bin",
+              "version": "GuC API/APB ver 69.0.3 for Elkhartlake"
+            },
+            {
+              "path": "i915/ehl_guc_70.1.1.bin",
+              "version": "GuC API/APB ver 70.1.1 for Elkhartlake"
+            },
+            {
+              "path": "i915/ehl_huc_9.0.0.bin",
+              "version": "Huc API/APB ver 9 release 0 for Elkhartlake"
+            },
+            {
+              "path": "i915/tgl_guc_35.2.0.bin",
+              "version": "Guc API/APB ver 35 release 2 for Tigerlake"
+            },
+            {
+              "path": "i915/tgl_guc_49.0.1.bin",
+              "version": "Guc API/APB ver 49 release 0 for Tigerlake"
+            },
+            {
+              "path": "i915/tgl_guc_62.0.0.bin",
+              "version": "GuC API/APB ver 62.0.0 for Tigerlake"
+            },
+            {
+              "path": "i915/tgl_guc_69.0.3.bin",
+              "version": "GuC API/APB ver 69.0.3 for Tigerlake"
+            },
+            {
+              "path": "i915/tgl_guc_70.1.1.bin",
+              "version": "GuC API/APB ver 70.1.1 for Tigerlake"
+            },
+            {
+              "path": "i915/tgl_guc_70.bin",
+              "version": "GuC API/APB ver 70.49.5 for Tigerlake"
+            },
+            {
+              "path": "i915/tgl_huc_7.0.3.bin",
+              "version": "Huc API/APB ver 7 release 0 for Tigerlake"
+            },
+            {
+              "path": "i915/tgl_huc_7.0.12.bin",
+              "version": "Huc API/APB ver 7 release 0 for Tigerlake"
+            },
+            {
+              "path": "i915/tgl_huc_7.5.0.bin",
+              "version": "Huc API/APB ver 7 release 5 for Tigerlake"
+            },
+            {
+              "path": "i915/tgl_huc_7.9.3.bin",
+              "version": "HuC API/APB ver 7.9.3 for Tigerlake"
+            },
+            {
+              "path": "i915/tgl_huc.bin",
+              "version": "HuC API/APB ver 7.9.3 for Tigerlake"
+            },
+            {
+              "path": "i915/rkl_dmc_ver2_02.bin",
+              "version": "DMC API/APB ver 2 release 2 for Rocketlake"
+            },
+            {
+              "path": "i915/rkl_dmc_ver2_03.bin",
+              "version": "DMC API/APB ver 2 release 3 for Rocketlake"
+            },
+            {
+              "path": "i915/dg1_dmc_ver2_02.bin",
+              "version": "DMC API/APB ver 2 release 2 for DG1"
+            },
+            {
+              "path": "i915/dg1_guc_49.0.1.bin",
+              "version": "Guc API/APB ver 49 release 0 for DG1"
+            },
+            {
+              "path": "i915/dg1_guc_62.0.0.bin",
+              "version": "GuC API/APB ver 62.0.0 for DG1"
+            },
+            {
+              "path": "i915/dg1_guc_69.0.3.bin",
+              "version": "GuC API/APB ver 69.0.3 for DG1"
+            },
+            {
+              "path": "i915/dg1_guc_70.1.1.bin",
+              "version": "GuC API/APB ver 70.1.1 for DG1"
+            },
+            {
+              "path": "i915/dg1_guc_70.bin",
+              "version": "GuC API/APB ver 70.49.5 for DG1"
+            },
+            {
+              "path": "i915/dg1_huc_7.7.1.bin",
+              "version": "Huc API/APB ver 7 release 1 for DG1"
+            },
+            {
+              "path": "i915/dg1_huc_7.9.3.bin",
+              "version": "HuC API/APB ver 7.9.3 for DG1"
+            },
+            {
+              "path": "i915/dg1_huc.bin",
+              "version": "HuC API/APB ver 7.9.3 for DG1"
+            },
+            {
+              "path": "i915/adls_dmc_ver2_01.bin",
+              "version": "DMC API/APB ver 2 release 1 for Alderlake S"
+            },
+            {
+              "path": "i915/adlp_dmc_ver2_09.bin",
+              "version": "DMC API/APB ver 2 release 9 for Alderlake P"
+            },
+            {
+              "path": "i915/adlp_dmc_ver2_10.bin",
+              "version": "DMC API/APB ver 2 release 10 for Alderlake P"
+            },
+            {
+              "path": "i915/adlp_dmc_ver2_12.bin",
+              "version": "DMC API/APB ver 2 release 12 for Alderlake P"
+            },
+            {
+              "path": "i915/adlp_dmc_ver2_14.bin",
+              "version": "DMC API/APB ver 2 release 14 for Alderlake P"
+            },
+            {
+              "path": "i915/adlp_dmc_ver2_16.bin",
+              "version": "DMC API/APB ver 2 release 16 for Alderlake P"
+            },
+            {
+              "path": "i915/adlp_dmc.bin",
+              "version": "DMC API/APB ver 2 release 20 for Alderlake P"
+            },
+            {
+              "path": "i915/adlp_guc_62.0.3.bin",
+              "version": "GuC API/APB ver 62.0.3 for Alderlake P"
+            },
+            {
+              "path": "i915/adlp_guc_69.0.3.bin",
+              "version": "GuC API/APB ver 69.0.3 for Alderlake P"
+            },
+            {
+              "path": "i915/adlp_guc_70.1.1.bin",
+              "version": "GuC API/APB ver 70.1.1 for Alderlake P"
+            },
+            {
+              "path": "i915/adlp_guc_70.bin",
+              "version": "GuC API/APB ver 70.49.5 for Alderlake P"
+            },
+            {
+              "path": "i915/dg2_guc_70.1.2.bin",
+              "version": "GuC API/APB ver 70.1.2 for DG2"
+            },
+            {
+              "path": "i915/dg2_guc_70.4.1.bin",
+              "version": "GuC API/APB ver 70.4.1 for DG2"
+            },
+            {
+              "path": "i915/dg2_guc_70.bin",
+              "version": "GuC API/APB ver 70.83.0 for DG2"
+            },
+            {
+              "path": "i915/dg2_huc_gsc.bin",
+              "version": "HuC API/APB ver 7.10.16 for DG2"
+            },
+            {
+              "path": "i915/dg2_dmc_ver2_06.bin",
+              "version": "DMC API/APB ver 2 release 6 for DG2"
+            },
+            {
+              "path": "i915/dg2_dmc_ver2_07.bin",
+              "version": "DMC API/APB ver 2 release 7 for DG2"
+            },
+            {
+              "path": "i915/dg2_dmc_ver2_08.bin",
+              "version": "DMC API/APB ver 2 release 8 for DG2"
+            },
+            {
+              "path": "i915/mtl_dmc_ver2_10.bin",
+              "version": "DMC API/APB ver 2 release 10 for Meteorlake"
+            },
+            {
+              "path": "i915/mtl_dmc.bin",
+              "version": "DMC API/APB ver 2 release 23 for Meteorlake"
+            },
+            {
+              "path": "i915/mtl_guc_70.bin",
+              "version": "GuC API/APB ver 70.83.0 for Meteorlake"
+            },
+            {
+              "path": "i915/mtl_huc_gsc.bin",
+              "version": "HuC API/APB ver 8.5.4 for Meteorlake"
+            },
+            {
+              "path": "i915/mtl_gsc_1.bin",
+              "version": "GSC API/APB v1.0, release 102.1.15.1926, SVN 1 for Meteorlake"
+            },
+            {
+              "path": "i915/bmg_dmc.bin",
+              "version": "DMC API/APB ver 2 release 6 for Battlemage"
+            },
+            {
+              "path": "i915/xe2lpd_dmc.bin",
+              "version": "DMC API/APB ver 2 release 29 for Xe2LPD"
+            },
+            {
+              "path": "i915/xe3lpd_dmc.bin",
+              "version": "DMC API/APB ver 2 release 38 for Xe3LPD"
+            },
+            {
+              "path": "i915/xe3lpd_3002_dmc.bin",
+              "version": "DMC API/APB ver 2 release 33 for Xe3LPD_3002"
+            },
+            {
+              "path": "i915/xe3p_lpd_dmc.bin",
+              "version": "DMC API/APB ver 2 release 44 for Xe3p_LPD"
+            }
+          ],
+          "links": [
+            {
+              "path": "i915/skl_dmc_ver1.bin",
+              "target": "skl_dmc_ver1_26.bin"
+            },
+            {
+              "path": "i915/bxt_dmc_ver1.bin",
+              "target": "bxt_dmc_ver1_07.bin"
+            },
+            {
+              "path": "i915/kbl_dmc_ver1.bin",
+              "target": "kbl_dmc_ver1_01.bin"
+            },
+            {
+              "path": "i915/skl_guc_ver6.bin",
+              "target": "skl_guc_ver6_1.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.i915 for details",
+            "files": [
+              "LICENSE.i915"
+            ],
+            "spdx": "LicenseRef-LICENSE.i915"
+          }
+        }
+      ]
+    }
+  ]
+}

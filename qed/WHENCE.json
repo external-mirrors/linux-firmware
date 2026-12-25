@@ -1,0 +1,32 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "qed",
+      "description": "QLogic 4xxxx Ethernet Driver Core Module.",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "qed/qed_init_values-8.40.33.0.bin"
+            },
+            {
+              "path": "qed/qed_init_values_zipped-8.42.2.0.bin"
+            },
+            {
+              "path": "qed/qed_init_values_zipped-8.59.1.0.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.qed for details.",
+            "files": [
+              "LICENSE.qed"
+            ],
+            "spdx": "LicenseRef-LICENSE.qed"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/main/whence.schema.json",
+  "title": "linux-firmware WHENCE Manifest",
+  "description": "Machine-readable manifest describing firmware provenance, licensing, symlinks, sources, and host CPU architecture metadata for linux-firmware. Supports both the root WHENCE.json (which may reference per-directory sub-manifests via directories.<dir>.whence) and per-directory WHENCE.json sub-manifests.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "description": "Optional reference to this JSON Schema file."
+    },
+    "schema_version": {
+      "const": 2,
+      "description": "Manifest schema version."
+    },
+    "notes": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Optional manifest-level notes or comments."
+    },
+    "directories": {
+      "type": "object",
+      "description": "Directory-level metadata defaults and optional pointers to per-directory WHENCE.json sub-manifests. Firmware files inherit metadata (such as architectures) from the most-specific matching ancestor directory unless overridden on the file itself.",
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^(?!/)(?!\\.$)(?!.*//)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*[\t\r\n]).*[^/]$"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/directory"
+      }
+    },
+    "entries": {
+      "type": "array",
+      "description": "Ordered list of driver firmware entries.",
+      "items": {
+        "$ref": "#/$defs/entry"
+      }
+    }
+  },
+  "$defs": {
+    "archList": {
+      "description": "Host CPU architectures for which the firmware is intended (aligned with Linux kernel supported architectures). Either [\"all\"] or one or more specific architectures without duplicates.",
+      "oneOf": [
+        {
+          "type": "array",
+          "items": {
+            "const": "all"
+          },
+          "minItems": 1,
+          "maxItems": 1
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "alpha",
+              "arc",
+              "arm",
+              "aarch64",
+              "csky",
+              "hexagon",
+              "i386",
+              "loongarch32",
+              "loongarch64",
+              "m68k",
+              "microblaze",
+              "mips",
+              "mipsel",
+              "mips64",
+              "mips64el",
+              "nios2",
+              "openrisc",
+              "parisc",
+              "parisc64",
+              "ppc",
+              "ppc64",
+              "ppc64le",
+              "powernv",
+              "riscv32",
+              "riscv64",
+              "s390",
+              "s390x",
+              "sh",
+              "sparc",
+              "sparc64",
+              "um",
+              "x86_64",
+              "xtensa"
+            ]
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      ]
+    },
+    "subsystem": {
+      "type": "string",
+      "description": "Canonical Linux kernel subsystem.",
+      "enum": [
+        "accel",
+        "audio",
+        "bluetooth",
+        "comedi",
+        "crypto",
+        "dma",
+        "gpu",
+        "hid",
+        "ieee802154",
+        "iio",
+        "infiniband",
+        "media",
+        "misc",
+        "net",
+        "pci",
+        "phy",
+        "platform",
+        "serial",
+        "soc",
+        "storage",
+        "ucode",
+        "usb",
+        "wireless",
+        "wwan"
+      ]
+    },
+    "relPath": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^(?!/)(?!\\.$)(?!.*//)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*[\t\r\n]).*[^/]$",
+      "description": "Clean relative file path inside the repository (no leading/trailing slash, no tabs or newlines)."
+    },
+    "sourcePath": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*[\t\r\n]).+$",
+      "description": "Relative path to a source file or source directory (ending with '/')."
+    },
+    "linkTarget": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^(?!/)(?!.*[\t\r\n]).+$",
+      "description": "Relative symlink target resolved relative to the link's parent directory."
+    },
+    "directory": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "architectures"
+      ],
+      "properties": {
+        "architectures": {
+          "$ref": "#/$defs/archList"
+        },
+        "whence": {
+          "$ref": "#/$defs/relPath",
+          "description": "Optional relative path to a per-directory WHENCE.json sub-manifest containing entries for this directory."
+        },
+        "vendor": {
+          "type": "string",
+          "minLength": 1
+        },
+        "subsystem": {
+          "$ref": "#/$defs/subsystem"
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "driver",
+        "sections"
+      ],
+      "properties": {
+        "driver": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Kernel driver name or hardware family identifier."
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Human-readable description of the driver or hardware."
+        },
+        "vendor": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Optional vendor name."
+        },
+        "subsystem": {
+          "$ref": "#/$defs/subsystem",
+          "description": "Optional Linux kernel subsystem."
+        },
+        "upstream_url": {
+          "type": "string",
+          "format": "uri",
+          "minLength": 1,
+          "description": "Optional upstream project or firmware release URL."
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Optional driver-level notes."
+        },
+        "sections": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/section"
+          }
+        }
+      }
+    },
+    "section": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "license"
+      ],
+      "properties": {
+        "files": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/file"
+          }
+        },
+        "links": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/link"
+          }
+        },
+        "sources": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/sourcePath"
+          }
+        },
+        "license": {
+          "$ref": "#/$defs/license"
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Optional section-level notes, provenance details, or remarks."
+        }
+      }
+    },
+    "file": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path"
+      ],
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/relPath"
+        },
+        "raw": {
+          "type": "boolean",
+          "description": "When true, the file must be installed verbatim without compression (former RawFile)."
+        },
+        "architectures": {
+          "$ref": "#/$defs/archList",
+          "description": "Optional per-file host architecture override; inherits from directories if omitted."
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "info": {
+          "type": "string",
+          "minLength": 1
+        },
+        "origin": {
+          "type": "string",
+          "minLength": 1
+        },
+        "md5sum": {
+          "type": "string",
+          "minLength": 1
+        },
+        "min_kernel": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Optional minimum Linux kernel version that consumes this firmware."
+        },
+        "deprecated": {
+          "type": "boolean",
+          "description": "Optional flag indicating the firmware is deprecated."
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "link": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "target"
+      ],
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/relPath"
+        },
+        "target": {
+          "$ref": "#/$defs/linkTarget"
+        },
+        "architectures": {
+          "$ref": "#/$defs/archList",
+          "description": "Optional per-link host architecture override; inherits from resolved target if omitted."
+        },
+        "deprecated": {
+          "type": "boolean"
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "license": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "text"
+      ],
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Human-readable license statement."
+        },
+        "files": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[^/\t\r\n]+$"
+          },
+          "description": "Bare filenames inside LICENSES/ that apply to this section."
+        },
+        "spdx": {
+          "type": "string",
+          "minLength": 1,
+          "description": "SPDX license expression (may reference LicenseRef-<filename> in LICENSES/)."
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Optional notes about the license or provenance."
+        }
+      }
+    }
+  }
+}

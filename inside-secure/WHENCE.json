@@ -1,0 +1,29 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "inside-secure",
+      "description": "Inside Secure EIP197 crypto driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "inside-secure/eip197_minifw/ipue.bin"
+            },
+            {
+              "path": "inside-secure/eip197_minifw/ifpp.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.inside-secure for details.",
+            "files": [
+              "LICENCE.inside-secure"
+            ],
+            "spdx": "LicenseRef-LICENCE.inside-secure"
+          }
+        }
+      ]
+    }
+  ]
+}

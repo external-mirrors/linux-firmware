@@ -1,0 +1,60 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "bnx2x",
+      "description": "Broadcom Everest",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "bnx2x/bnx2x-e1-7.13.1.0.fw"
+            },
+            {
+              "path": "bnx2x/bnx2x-e1-7.13.11.0.fw"
+            },
+            {
+              "path": "bnx2x/bnx2x-e1-7.13.15.0.fw"
+            },
+            {
+              "path": "bnx2x/bnx2x-e1-7.13.21.0.fw"
+            },
+            {
+              "path": "bnx2x/bnx2x-e1h-7.13.1.0.fw"
+            },
+            {
+              "path": "bnx2x/bnx2x-e1h-7.13.11.0.fw"
+            },
+            {
+              "path": "bnx2x/bnx2x-e1h-7.13.15.0.fw"
+            },
+            {
+              "path": "bnx2x/bnx2x-e1h-7.13.21.0.fw"
+            },
+            {
+              "path": "bnx2x/bnx2x-e2-7.13.1.0.fw"
+            },
+            {
+              "path": "bnx2x/bnx2x-e2-7.13.11.0.fw"
+            },
+            {
+              "path": "bnx2x/bnx2x-e2-7.13.15.0.fw"
+            },
+            {
+              "path": "bnx2x/bnx2x-e2-7.13.21.0.fw"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.bnx2x for details.",
+            "files": [
+              "LICENCE.bnx2x"
+            ],
+            "spdx": "LicenseRef-LICENCE.bnx2x"
+          },
+          "notes": "Found in hex form in kernel source."
+        }
+      ]
+    }
+  ]
+}

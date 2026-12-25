@@ -1,0 +1,94 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "nxp-sr1xx",
+      "description": "NXP Ultra Wide Band driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "nxp/sr150_fw.bin",
+              "version": "44.00.02"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.nxp for details",
+            "files": [
+              "LICENSE.nxp"
+            ],
+            "spdx": "LicenseRef-LICENSE.nxp"
+          },
+          "notes": "Originates from https://github.com/NXP/uwb-NXPUWB-FW.git"
+        }
+      ]
+    },
+    {
+      "driver": "nxpwifi",
+      "description": "NXP wireless LAN driver.",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "nxp/sd_w61x_v1.bin.se",
+              "version": "18.99.3.p26.7"
+            },
+            {
+              "path": "nxp/sd_iw610.bin.se",
+              "version": "18.99.8.p136"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.nxp for details",
+            "files": [
+              "LICENSE.nxp"
+            ],
+            "spdx": "LicenseRef-LICENSE.nxp"
+          },
+          "notes": "Originates from\nhttps://github.com/nxp-imx/imx-firmware/tree/lf-6.12.34_2.1.0\n\nOriginates from\nhttps://github.com/nxp-imx/imx-firmware/tree/lf-6.18.37_2.1.0"
+        }
+      ]
+    },
+    {
+      "driver": "btnxpuart",
+      "description": "NXP BT UART driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "nxp/uartuart8997_bt_v4.bin"
+            },
+            {
+              "path": "nxp/uartiw416_bt_v0.bin"
+            },
+            {
+              "path": "nxp/helper_uart_3000000.bin",
+              "version": "16.92.21.p81"
+            },
+            {
+              "path": "nxp/uartuart8987_bt.bin",
+              "version": "16.92.21.p76.5"
+            },
+            {
+              "path": "nxp/uartuart9098_bt_v1.bin",
+              "version": "17.92.1.p136.24"
+            },
+            {
+              "path": "nxp/uartspi_n61x_v1.bin.se",
+              "version": "18.99.1.p154.40"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.nxp for details",
+            "files": [
+              "LICENSE.nxp"
+            ],
+            "spdx": "LicenseRef-LICENSE.nxp"
+          },
+          "notes": "Originates from https://github.com/nxp-imx/imx-firmware/tree/lf-6.1.22_2.0.0/nxp"
+        }
+      ]
+    }
+  ]
+}

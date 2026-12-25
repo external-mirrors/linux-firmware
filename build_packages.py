@@ -28,7 +28,9 @@ def prep_tree(package) -> tuple:
     os.makedirs(fwdir, exist_ok=False)
 
     subprocess.check_output(["./copy-firmware.sh", fwdir])
-    shutil.copy("WHENCE", os.path.join(builddir, "WHENCE"))
+    subprocess.check_call(
+        ["./check_whence.py", "--generate", os.path.join(builddir, "WHENCE.json")]
+    )
 
     return (tmpdir, builddir, fwdir, targetdir)
 
@@ -60,7 +62,7 @@ def build_deb_package(package, builddir) -> None:
         w.write("updates lib/firmware\n")
 
     with open(os.path.join(builddir, "debian", "docs"), "w") as w:
-        w.write("WHENCE\n")
+        w.write("WHENCE.json\n")
 
     with open(os.path.join(builddir, "debian", "rules"), "w") as w:
         w.write("#!/usr/bin/make -f\n")

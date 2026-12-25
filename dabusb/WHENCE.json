@@ -1,0 +1,29 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "dabusb",
+      "description": "Digital Audio Broadcasting (DAB) Receiver for USB and Linux",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "dabusb/firmware.fw"
+            },
+            {
+              "path": "dabusb/bitstream.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.dabusb for details",
+            "files": [
+              "LICENCE.dabusb"
+            ],
+            "spdx": "LicenseRef-LICENCE.dabusb"
+          }
+        }
+      ]
+    }
+  ]
+}

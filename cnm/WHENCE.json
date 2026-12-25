@@ -1,0 +1,46 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "wave5",
+      "description": "Chips&Media, Inc. Wave5 video codec driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "cnm/wave521c_k3_codec_fw.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.cnm for details.",
+            "files": [
+              "LICENCE.cnm"
+            ],
+            "spdx": "LicenseRef-LICENCE.cnm"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "wave6",
+      "description": "Chips&Media, Inc. Wave6 video codec driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "cnm/wave633c_imx9_codec_fw.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.cnm for details.",
+            "files": [
+              "LICENCE.cnm"
+            ],
+            "spdx": "LicenseRef-LICENCE.cnm"
+          }
+        }
+      ]
+    }
+  ]
+}

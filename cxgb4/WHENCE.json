@@ -1,0 +1,91 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "cxgb4",
+      "description": "Chelsio Terminator 4/5/6 1/10/25/40/100G Ethernet adapter",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "cxgb4/t4fw-1.14.4.0.bin"
+            },
+            {
+              "path": "cxgb4/t4fw-1.15.37.0.bin"
+            },
+            {
+              "path": "cxgb4/t4fw-1.27.5.0.bin"
+            },
+            {
+              "path": "cxgb4/t5fw-1.14.4.0.bin"
+            },
+            {
+              "path": "cxgb4/t5fw-1.15.37.0.bin"
+            },
+            {
+              "path": "cxgb4/t5fw-1.27.5.0.bin"
+            },
+            {
+              "path": "cxgb4/t6fw-1.27.5.0.bin"
+            },
+            {
+              "path": "cxgb4/aq1202_fw.cld"
+            },
+            {
+              "path": "cxgb4/bcm8483.bin"
+            },
+            {
+              "path": "cxgb4/configs/t4-config-default.txt"
+            },
+            {
+              "path": "cxgb4/configs/t5-config-default.txt"
+            },
+            {
+              "path": "cxgb4/configs/t6-config-default.txt"
+            },
+            {
+              "path": "cxgb4/configs/t5-config-hashfilter.txt"
+            },
+            {
+              "path": "cxgb4/configs/t6-config-hashfilter.txt"
+            }
+          ],
+          "links": [
+            {
+              "path": "cxgb4/t4fw.bin",
+              "target": "t4fw-1.27.5.0.bin"
+            },
+            {
+              "path": "cxgb4/t5fw.bin",
+              "target": "t5fw-1.27.5.0.bin"
+            },
+            {
+              "path": "cxgb4/t6fw.bin",
+              "target": "t6fw-1.27.5.0.bin"
+            },
+            {
+              "path": "cxgb4/t4-config.txt",
+              "target": "configs/t4-config-default.txt"
+            },
+            {
+              "path": "cxgb4/t5-config.txt",
+              "target": "configs/t5-config-default.txt"
+            },
+            {
+              "path": "cxgb4/t6-config.txt",
+              "target": "configs/t6-config-default.txt"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.chelsio-firmware for details",
+            "files": [
+              "LICENCE.chelsio-firmware"
+            ],
+            "spdx": "LicenseRef-LICENCE.chelsio-firmware"
+          }
+        }
+      ]
+    }
+  ]
+}

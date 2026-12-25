@@ -1,0 +1,80 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "panthor",
+      "description": "Arm Mali CSF firmware",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "arm/mali/arch10.8/mali_csffw.bin",
+              "version": "arch10.8"
+            },
+            {
+              "path": "arm/mali/arch10.10/mali_csffw.bin",
+              "version": "arch10.10"
+            },
+            {
+              "path": "arm/mali/arch10.12/mali_csffw.bin",
+              "version": "arch10.12"
+            },
+            {
+              "path": "arm/mali/arch11.8/mali_csffw.bin",
+              "version": "arch11.8"
+            },
+            {
+              "path": "arm/mali/arch12.8/mali_csffw.bin",
+              "version": "arch12.8"
+            },
+            {
+              "path": "arm/mali/arch13.8/mali_csffw.bin",
+              "version": "arch13.8"
+            },
+            {
+              "path": "arm/mali/arch14.8/mali_csffw.bin",
+              "version": "arch14.8"
+            },
+            {
+              "path": "arm/mali/arch15.8/mali_csffw.bin",
+              "version": "arch15.8"
+            },
+            {
+              "path": "arm/mali/arch15.14/mali_csffw.bin",
+              "version": "arch15.14"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.mali-csffw-vpu for details",
+            "files": [
+              "LICENCE.mali-csffw-vpu"
+            ],
+            "spdx": "LicenseRef-LICENCE.mali-csffw-vpu"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "mali-vpu",
+      "description": "Arm Mali video codec accelerator",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "arm/mali-vpu/V76/h264dec.fwb",
+              "version": "1.0.0"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.mali-csffw-vpu for details.",
+            "files": [
+              "LICENCE.mali-csffw-vpu"
+            ],
+            "spdx": "LicenseRef-LICENCE.mali-csffw-vpu"
+          }
+        }
+      ]
+    }
+  ]
+}

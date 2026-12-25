@@ -1,0 +1,46 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "amd_pmf",
+      "description": "AMD Platform Management Framework TA",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "amdtee/773bd96f-b83f-4d52-b12dc529b13d8543.bin"
+            },
+            {
+              "path": "amdtee/f29bb3d9-bd66-5441-afb88acc2b2b60d6.bin"
+            },
+            {
+              "path": "amdtee/64ad1cf5-14ea-8947-b6ae89ec7a1b8b94.bin"
+            }
+          ],
+          "links": [
+            {
+              "path": "amdtee/amd_pmf_v3.bin",
+              "target": "773bd96f-b83f-4d52-b12dc529b13d8543.bin"
+            },
+            {
+              "path": "amdtee/amd_pmf_v3_1.bin",
+              "target": "f29bb3d9-bd66-5441-afb88acc2b2b60d6.bin"
+            },
+            {
+              "path": "amdtee/amd_pmf_v4.bin",
+              "target": "64ad1cf5-14ea-8947-b6ae89ec7a1b8b94.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.amd-pmf for details.",
+            "files": [
+              "LICENSE.amd-pmf"
+            ],
+            "spdx": "LicenseRef-LICENSE.amd-pmf"
+          }
+        }
+      ]
+    }
+  ]
+}

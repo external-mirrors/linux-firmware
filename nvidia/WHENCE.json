@@ -1,0 +1,1916 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "xhci-tegra",
+      "description": "NVIDIA Tegra XHCI driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "nvidia/tegra124/xusb.bin",
+              "version": "v45.46"
+            },
+            {
+              "path": "nvidia/tegra210/xusb.bin",
+              "version": "v50.24"
+            },
+            {
+              "path": "nvidia/tegra186/xusb.bin",
+              "version": "v55.15"
+            },
+            {
+              "path": "nvidia/tegra194/xusb.bin",
+              "version": "l4t-r35.6.5"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.nvidia for details",
+            "files": [
+              "LICENCE.nvidia"
+            ],
+            "spdx": "LicenseRef-LICENCE.nvidia"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "tegra-vic",
+      "description": "NVIDIA Tegra VIC driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "nvidia/tegra124/vic03_ucode.bin",
+              "version": "l4t-r21.8.0"
+            },
+            {
+              "path": "nvidia/tegra210/vic04_ucode.bin",
+              "version": "l4t-r32.7.6"
+            },
+            {
+              "path": "nvidia/tegra186/vic04_ucode.bin",
+              "version": "l4t-r32.7.6"
+            },
+            {
+              "path": "nvidia/tegra194/vic.bin",
+              "version": "l4t-r35.6.5"
+            },
+            {
+              "path": "nvidia/tegra234/vic.bin",
+              "version": "l4t-r39.2.1"
+            },
+            {
+              "path": "nvidia/tegra264/vic.bin"
+            },
+            {
+              "path": "nvidia/tegra264/vic.bin.desc",
+              "version": "l4t-r39.2.1"
+            }
+          ],
+          "links": [
+            {
+              "path": "nvidia/tegra124/vic.bin",
+              "target": "vic03_ucode.bin"
+            },
+            {
+              "path": "nvidia/tegra210/vic.bin",
+              "target": "vic04_ucode.bin"
+            },
+            {
+              "path": "nvidia/tegra186/vic.bin",
+              "target": "vic04_ucode.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.nvidia for details",
+            "files": [
+              "LICENCE.nvidia"
+            ],
+            "spdx": "LicenseRef-LICENCE.nvidia"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "tegra-nvenc",
+      "description": "NVIDIA Tegra NVENC driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "nvidia/tegra124/nvenc.bin",
+              "version": "l4t-r21.8.0"
+            },
+            {
+              "path": "nvidia/tegra210/nvenc.bin",
+              "version": "l4t-r32.7.6"
+            },
+            {
+              "path": "nvidia/tegra186/nvenc.bin",
+              "version": "l4t-r32.7.6"
+            },
+            {
+              "path": "nvidia/tegra194/nvenc.bin",
+              "version": "l4t-r35.6.5"
+            },
+            {
+              "path": "nvidia/tegra234/nvenc.bin",
+              "version": "l4t-r39.2.1"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.nvidia for details",
+            "files": [
+              "LICENCE.nvidia"
+            ],
+            "spdx": "LicenseRef-LICENCE.nvidia"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "tegra-nvdec",
+      "description": "NVIDIA Tegra NVDEC driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "nvidia/tegra210/nvdec.bin",
+              "version": "l4t-r32.7.6"
+            },
+            {
+              "path": "nvidia/tegra186/nvdec.bin",
+              "version": "l4t-r32.7.6"
+            },
+            {
+              "path": "nvidia/tegra194/nvdec.bin",
+              "version": "l4t-r35.6.5"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.nvidia for details",
+            "files": [
+              "LICENCE.nvidia"
+            ],
+            "spdx": "LicenseRef-LICENCE.nvidia"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "tegra-nvjpg",
+      "description": "NVIDIA Tegra NVJPG driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "nvidia/tegra210/nvjpg.bin",
+              "version": "l4t-r32.7.6"
+            },
+            {
+              "path": "nvidia/tegra186/nvjpg.bin",
+              "version": "l4t-r32.7.6"
+            },
+            {
+              "path": "nvidia/tegra194/nvjpg.bin",
+              "version": "l4t-r35.6.5"
+            },
+            {
+              "path": "nvidia/tegra234/nvjpg.bin",
+              "version": "l4t-r39.2.1"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.nvidia for details",
+            "files": [
+              "LICENCE.nvidia"
+            ],
+            "spdx": "LicenseRef-LICENCE.nvidia"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "tegra-ofa",
+      "description": "NVIDIA Tegra OFA driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "nvidia/tegra234/ofa.bin",
+              "version": "l4t-r39.2.1"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.nvidia for details",
+            "files": [
+              "LICENCE.nvidia"
+            ],
+            "spdx": "LicenseRef-LICENCE.nvidia"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "nouveau",
+      "description": "NVIDIA GPU driver",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "nvidia/gk20a/fecs_data.bin"
+            },
+            {
+              "path": "nvidia/gk20a/fecs_inst.bin"
+            },
+            {
+              "path": "nvidia/gk20a/gpccs_data.bin"
+            },
+            {
+              "path": "nvidia/gk20a/gpccs_inst.bin"
+            },
+            {
+              "path": "nvidia/gk20a/sw_bundle_init.bin"
+            },
+            {
+              "path": "nvidia/gk20a/sw_ctx.bin"
+            },
+            {
+              "path": "nvidia/gk20a/sw_method_init.bin"
+            },
+            {
+              "path": "nvidia/gk20a/sw_nonctx.bin"
+            },
+            {
+              "path": "nvidia/gm200/acr/bl.bin"
+            },
+            {
+              "path": "nvidia/gm200/acr/ucode_load.bin"
+            },
+            {
+              "path": "nvidia/gm200/acr/ucode_unload.bin"
+            },
+            {
+              "path": "nvidia/gm200/gr/fecs_bl.bin"
+            },
+            {
+              "path": "nvidia/gm200/gr/fecs_data.bin"
+            },
+            {
+              "path": "nvidia/gm200/gr/fecs_inst.bin"
+            },
+            {
+              "path": "nvidia/gm200/gr/fecs_sig.bin"
+            },
+            {
+              "path": "nvidia/gm200/gr/gpccs_bl.bin"
+            },
+            {
+              "path": "nvidia/gm200/gr/gpccs_data.bin"
+            },
+            {
+              "path": "nvidia/gm200/gr/gpccs_inst.bin"
+            },
+            {
+              "path": "nvidia/gm200/gr/gpccs_sig.bin"
+            },
+            {
+              "path": "nvidia/gm200/gr/sw_bundle_init.bin"
+            },
+            {
+              "path": "nvidia/gm200/gr/sw_ctx.bin"
+            },
+            {
+              "path": "nvidia/gm200/gr/sw_method_init.bin"
+            },
+            {
+              "path": "nvidia/gm200/gr/sw_nonctx.bin"
+            },
+            {
+              "path": "nvidia/gm204/gr/fecs_data.bin"
+            },
+            {
+              "path": "nvidia/gm204/gr/fecs_sig.bin"
+            },
+            {
+              "path": "nvidia/gm204/gr/gpccs_data.bin"
+            },
+            {
+              "path": "nvidia/gm204/gr/gpccs_sig.bin"
+            },
+            {
+              "path": "nvidia/gm206/acr/ucode_load.bin"
+            },
+            {
+              "path": "nvidia/gm206/acr/ucode_unload.bin"
+            },
+            {
+              "path": "nvidia/gm206/gr/fecs_data.bin"
+            },
+            {
+              "path": "nvidia/gm206/gr/fecs_sig.bin"
+            },
+            {
+              "path": "nvidia/gm206/gr/gpccs_data.bin"
+            },
+            {
+              "path": "nvidia/gm206/gr/gpccs_sig.bin"
+            },
+            {
+              "path": "nvidia/gm20b/acr/bl.bin"
+            },
+            {
+              "path": "nvidia/gm20b/acr/ucode_load.bin"
+            },
+            {
+              "path": "nvidia/gm20b/gr/fecs_bl.bin"
+            },
+            {
+              "path": "nvidia/gm20b/gr/fecs_data.bin"
+            },
+            {
+              "path": "nvidia/gm20b/gr/fecs_inst.bin"
+            },
+            {
+              "path": "nvidia/gm20b/gr/fecs_sig.bin"
+            },
+            {
+              "path": "nvidia/gm20b/gr/gpccs_data.bin"
+            },
+            {
+              "path": "nvidia/gm20b/gr/gpccs_inst.bin"
+            },
+            {
+              "path": "nvidia/gm20b/gr/sw_bundle_init.bin"
+            },
+            {
+              "path": "nvidia/gm20b/gr/sw_ctx.bin"
+            },
+            {
+              "path": "nvidia/gm20b/gr/sw_nonctx.bin"
+            },
+            {
+              "path": "nvidia/gm20b/pmu/desc.bin"
+            },
+            {
+              "path": "nvidia/gm20b/pmu/image.bin"
+            },
+            {
+              "path": "nvidia/gm20b/pmu/sig.bin"
+            },
+            {
+              "path": "nvidia/gp100/acr/bl.bin"
+            },
+            {
+              "path": "nvidia/gp100/acr/ucode_load.bin"
+            },
+            {
+              "path": "nvidia/gp100/acr/ucode_unload.bin"
+            },
+            {
+              "path": "nvidia/gp100/gr/fecs_data.bin"
+            },
+            {
+              "path": "nvidia/gp100/gr/fecs_inst.bin"
+            },
+            {
+              "path": "nvidia/gp100/gr/fecs_sig.bin"
+            },
+            {
+              "path": "nvidia/gp100/gr/gpccs_data.bin"
+            },
+            {
+              "path": "nvidia/gp100/gr/gpccs_inst.bin"
+            },
+            {
+              "path": "nvidia/gp100/gr/gpccs_sig.bin"
+            },
+            {
+              "path": "nvidia/gp100/gr/sw_bundle_init.bin"
+            },
+            {
+              "path": "nvidia/gp100/gr/sw_ctx.bin"
+            },
+            {
+              "path": "nvidia/gp100/gr/sw_method_init.bin"
+            },
+            {
+              "path": "nvidia/gp100/gr/sw_nonctx.bin"
+            },
+            {
+              "path": "nvidia/gp102/acr/bl.bin"
+            },
+            {
+              "path": "nvidia/gp102/acr/ucode_load.bin"
+            },
+            {
+              "path": "nvidia/gp102/acr/ucode_unload.bin"
+            },
+            {
+              "path": "nvidia/gp102/acr/unload_bl.bin"
+            },
+            {
+              "path": "nvidia/gp102/gr/fecs_data.bin"
+            },
+            {
+              "path": "nvidia/gp102/gr/fecs_inst.bin"
+            },
+            {
+              "path": "nvidia/gp102/gr/fecs_sig.bin"
+            },
+            {
+              "path": "nvidia/gp102/gr/gpccs_data.bin"
+            },
+            {
+              "path": "nvidia/gp102/gr/gpccs_inst.bin"
+            },
+            {
+              "path": "nvidia/gp102/gr/gpccs_sig.bin"
+            },
+            {
+              "path": "nvidia/gp102/gr/sw_bundle_init.bin"
+            },
+            {
+              "path": "nvidia/gp102/gr/sw_ctx.bin"
+            },
+            {
+              "path": "nvidia/gp102/gr/sw_method_init.bin"
+            },
+            {
+              "path": "nvidia/gp102/gr/sw_nonctx.bin"
+            },
+            {
+              "path": "nvidia/gp102/nvdec/scrubber.bin"
+            },
+            {
+              "path": "nvidia/gp102/sec2/desc.bin"
+            },
+            {
+              "path": "nvidia/gp102/sec2/image.bin"
+            },
+            {
+              "path": "nvidia/gp102/sec2/sig.bin"
+            },
+            {
+              "path": "nvidia/gp102/sec2/desc-1.bin"
+            },
+            {
+              "path": "nvidia/gp102/sec2/image-1.bin"
+            },
+            {
+              "path": "nvidia/gp102/sec2/sig-1.bin"
+            },
+            {
+              "path": "nvidia/gp104/gr/fecs_data.bin"
+            },
+            {
+              "path": "nvidia/gp104/gr/fecs_inst.bin"
+            },
+            {
+              "path": "nvidia/gp104/gr/fecs_sig.bin"
+            },
+            {
+              "path": "nvidia/gp104/gr/gpccs_data.bin"
+            },
+            {
+              "path": "nvidia/gp104/gr/gpccs_inst.bin"
+            },
+            {
+              "path": "nvidia/gp104/gr/gpccs_sig.bin"
+            },
+            {
+              "path": "nvidia/gp106/gr/fecs_data.bin"
+            },
+            {
+              "path": "nvidia/gp106/gr/fecs_sig.bin"
+            },
+            {
+              "path": "nvidia/gp106/gr/gpccs_data.bin"
+            },
+            {
+              "path": "nvidia/gp106/gr/gpccs_sig.bin"
+            },
+            {
+              "path": "nvidia/gp107/gr/fecs_bl.bin"
+            },
+            {
+              "path": "nvidia/gp107/gr/fecs_data.bin"
+            },
+            {
+              "path": "nvidia/gp107/gr/fecs_inst.bin"
+            },
+            {
+              "path": "nvidia/gp107/gr/fecs_sig.bin"
+            },
+            {
+              "path": "nvidia/gp107/gr/gpccs_bl.bin"
+            },
+            {
+              "path": "nvidia/gp107/gr/gpccs_data.bin"
+            },
+            {
+              "path": "nvidia/gp107/gr/gpccs_inst.bin"
+            },
+            {
+              "path": "nvidia/gp107/gr/gpccs_sig.bin"
+            },
+            {
+              "path": "nvidia/gp107/gr/sw_ctx.bin"
+            },
+            {
+              "path": "nvidia/gp107/gr/sw_nonctx.bin"
+            },
+            {
+              "path": "nvidia/gp10b/acr/bl.bin"
+            },
+            {
+              "path": "nvidia/gp10b/acr/ucode_load.bin"
+            },
+            {
+              "path": "nvidia/gp10b/gr/fecs_bl.bin"
+            },
+            {
+              "path": "nvidia/gp10b/gr/fecs_data.bin"
+            },
+            {
+              "path": "nvidia/gp10b/gr/fecs_inst.bin"
+            },
+            {
+              "path": "nvidia/gp10b/gr/fecs_sig.bin"
+            },
+            {
+              "path": "nvidia/gp10b/gr/gpccs_bl.bin"
+            },
+            {
+              "path": "nvidia/gp10b/gr/gpccs_data.bin"
+            },
+            {
+              "path": "nvidia/gp10b/gr/gpccs_inst.bin"
+            },
+            {
+              "path": "nvidia/gp10b/gr/gpccs_sig.bin"
+            },
+            {
+              "path": "nvidia/gp10b/gr/sw_bundle_init.bin"
+            },
+            {
+              "path": "nvidia/gp10b/gr/sw_ctx.bin"
+            },
+            {
+              "path": "nvidia/gp10b/gr/sw_method_init.bin"
+            },
+            {
+              "path": "nvidia/gp10b/gr/sw_nonctx.bin"
+            },
+            {
+              "path": "nvidia/gp10b/pmu/desc.bin"
+            },
+            {
+              "path": "nvidia/gp10b/pmu/image.bin"
+            },
+            {
+              "path": "nvidia/gp10b/pmu/sig.bin"
+            },
+            {
+              "path": "nvidia/gp108/gr/fecs_bl.bin"
+            },
+            {
+              "path": "nvidia/gp108/gr/fecs_data.bin"
+            },
+            {
+              "path": "nvidia/gp108/gr/fecs_inst.bin"
+            },
+            {
+              "path": "nvidia/gp108/gr/fecs_sig.bin"
+            },
+            {
+              "path": "nvidia/gp108/gr/gpccs_bl.bin"
+            },
+            {
+              "path": "nvidia/gp108/gr/gpccs_data.bin"
+            },
+            {
+              "path": "nvidia/gp108/gr/gpccs_inst.bin"
+            },
+            {
+              "path": "nvidia/gp108/gr/gpccs_sig.bin"
+            },
+            {
+              "path": "nvidia/gp108/gr/sw_bundle_init.bin"
+            },
+            {
+              "path": "nvidia/gp108/gr/sw_ctx.bin"
+            },
+            {
+              "path": "nvidia/gp108/gr/sw_method_init.bin"
+            },
+            {
+              "path": "nvidia/gp108/gr/sw_nonctx.bin"
+            },
+            {
+              "path": "nvidia/gv100/acr/bl.bin"
+            },
+            {
+              "path": "nvidia/gv100/acr/ucode_load.bin"
+            },
+            {
+              "path": "nvidia/gv100/acr/ucode_unload.bin"
+            },
+            {
+              "path": "nvidia/gv100/acr/unload_bl.bin"
+            },
+            {
+              "path": "nvidia/gv100/gr/fecs_bl.bin"
+            },
+            {
+              "path": "nvidia/gv100/gr/fecs_data.bin"
+            },
+            {
+              "path": "nvidia/gv100/gr/fecs_inst.bin"
+            },
+            {
+              "path": "nvidia/gv100/gr/fecs_sig.bin"
+            },
+            {
+              "path": "nvidia/gv100/gr/gpccs_bl.bin"
+            },
+            {
+              "path": "nvidia/gv100/gr/gpccs_data.bin"
+            },
+            {
+              "path": "nvidia/gv100/gr/gpccs_inst.bin"
+            },
+            {
+              "path": "nvidia/gv100/gr/gpccs_sig.bin"
+            },
+            {
+              "path": "nvidia/gv100/gr/sw_bundle_init.bin"
+            },
+            {
+              "path": "nvidia/gv100/gr/sw_ctx.bin"
+            },
+            {
+              "path": "nvidia/gv100/gr/sw_method_init.bin"
+            },
+            {
+              "path": "nvidia/gv100/gr/sw_nonctx.bin"
+            },
+            {
+              "path": "nvidia/gv100/nvdec/scrubber.bin"
+            },
+            {
+              "path": "nvidia/gv100/sec2/desc.bin"
+            },
+            {
+              "path": "nvidia/gv100/sec2/image.bin"
+            },
+            {
+              "path": "nvidia/gv100/sec2/sig.bin"
+            },
+            {
+              "path": "nvidia/gv11b/acr/ucode_load.bin"
+            },
+            {
+              "path": "nvidia/gv11b/gr/fecs_bl.bin"
+            },
+            {
+              "path": "nvidia/gv11b/gr/fecs_data.bin"
+            },
+            {
+              "path": "nvidia/gv11b/gr/fecs_inst.bin"
+            },
+            {
+              "path": "nvidia/gv11b/gr/fecs_sig.bin"
+            },
+            {
+              "path": "nvidia/gv11b/gr/gpccs_bl.bin"
+            },
+            {
+              "path": "nvidia/gv11b/gr/gpccs_data.bin"
+            },
+            {
+              "path": "nvidia/gv11b/gr/gpccs_inst.bin"
+            },
+            {
+              "path": "nvidia/gv11b/gr/gpccs_sig.bin"
+            },
+            {
+              "path": "nvidia/gv11b/gr/sw_bundle_init.bin"
+            },
+            {
+              "path": "nvidia/gv11b/gr/sw_ctx.bin"
+            },
+            {
+              "path": "nvidia/gv11b/gr/sw_nonctx.bin"
+            },
+            {
+              "path": "nvidia/gv11b/pmu/desc.bin"
+            },
+            {
+              "path": "nvidia/gv11b/pmu/image.bin"
+            },
+            {
+              "path": "nvidia/gv11b/pmu/sig.bin",
+              "version": "l4t-r35.7.0"
+            },
+            {
+              "path": "nvidia/tu102/acr/bl.bin"
+            },
+            {
+              "path": "nvidia/tu102/acr/ucode_ahesasc.bin"
+            },
+            {
+              "path": "nvidia/tu102/acr/ucode_asb.bin"
+            },
+            {
+              "path": "nvidia/tu102/acr/unload_bl.bin"
+            },
+            {
+              "path": "nvidia/tu102/acr/ucode_unload.bin"
+            },
+            {
+              "path": "nvidia/tu102/gr/fecs_bl.bin"
+            },
+            {
+              "path": "nvidia/tu102/gr/fecs_data.bin"
+            },
+            {
+              "path": "nvidia/tu102/gr/fecs_inst.bin"
+            },
+            {
+              "path": "nvidia/tu102/gr/fecs_sig.bin"
+            },
+            {
+              "path": "nvidia/tu102/gr/gpccs_bl.bin"
+            },
+            {
+              "path": "nvidia/tu102/gr/gpccs_data.bin"
+            },
+            {
+              "path": "nvidia/tu102/gr/gpccs_inst.bin"
+            },
+            {
+              "path": "nvidia/tu102/gr/gpccs_sig.bin"
+            },
+            {
+              "path": "nvidia/tu102/gr/sw_bundle_init.bin"
+            },
+            {
+              "path": "nvidia/tu102/gr/sw_ctx.bin"
+            },
+            {
+              "path": "nvidia/tu102/gr/sw_method_init.bin"
+            },
+            {
+              "path": "nvidia/tu102/gr/sw_nonctx.bin"
+            },
+            {
+              "path": "nvidia/tu102/gr/sw_veid_bundle_init.bin"
+            },
+            {
+              "path": "nvidia/tu102/nvdec/scrubber.bin"
+            },
+            {
+              "path": "nvidia/tu102/sec2/desc.bin"
+            },
+            {
+              "path": "nvidia/tu102/sec2/image.bin"
+            },
+            {
+              "path": "nvidia/tu102/sec2/sig.bin"
+            },
+            {
+              "path": "nvidia/tu104/gr/fecs_data.bin"
+            },
+            {
+              "path": "nvidia/tu104/gr/fecs_inst.bin"
+            },
+            {
+              "path": "nvidia/tu104/gr/fecs_sig.bin"
+            },
+            {
+              "path": "nvidia/tu104/gr/gpccs_data.bin"
+            },
+            {
+              "path": "nvidia/tu104/gr/gpccs_inst.bin"
+            },
+            {
+              "path": "nvidia/tu104/gr/gpccs_sig.bin"
+            },
+            {
+              "path": "nvidia/tu104/gr/sw_bundle_init.bin"
+            },
+            {
+              "path": "nvidia/tu104/gr/sw_ctx.bin"
+            },
+            {
+              "path": "nvidia/tu104/gr/sw_method_init.bin"
+            },
+            {
+              "path": "nvidia/tu104/gr/sw_nonctx.bin"
+            },
+            {
+              "path": "nvidia/tu104/gr/sw_veid_bundle_init.bin"
+            },
+            {
+              "path": "nvidia/tu106/gr/fecs_data.bin"
+            },
+            {
+              "path": "nvidia/tu106/gr/fecs_inst.bin"
+            },
+            {
+              "path": "nvidia/tu106/gr/fecs_sig.bin"
+            },
+            {
+              "path": "nvidia/tu106/gr/gpccs_data.bin"
+            },
+            {
+              "path": "nvidia/tu106/gr/gpccs_inst.bin"
+            },
+            {
+              "path": "nvidia/tu106/gr/gpccs_sig.bin"
+            },
+            {
+              "path": "nvidia/tu106/gr/sw_bundle_init.bin"
+            },
+            {
+              "path": "nvidia/tu106/gr/sw_ctx.bin"
+            },
+            {
+              "path": "nvidia/tu106/gr/sw_method_init.bin"
+            },
+            {
+              "path": "nvidia/tu106/gr/sw_nonctx.bin"
+            },
+            {
+              "path": "nvidia/tu106/gr/sw_veid_bundle_init.bin"
+            },
+            {
+              "path": "nvidia/tu116/acr/bl.bin"
+            },
+            {
+              "path": "nvidia/tu116/acr/ucode_ahesasc.bin"
+            },
+            {
+              "path": "nvidia/tu116/acr/ucode_asb.bin"
+            },
+            {
+              "path": "nvidia/tu116/acr/ucode_unload.bin"
+            },
+            {
+              "path": "nvidia/tu116/acr/unload_bl.bin"
+            },
+            {
+              "path": "nvidia/tu116/gr/fecs_bl.bin"
+            },
+            {
+              "path": "nvidia/tu116/gr/fecs_data.bin"
+            },
+            {
+              "path": "nvidia/tu116/gr/fecs_inst.bin"
+            },
+            {
+              "path": "nvidia/tu116/gr/fecs_sig.bin"
+            },
+            {
+              "path": "nvidia/tu116/gr/gpccs_bl.bin"
+            },
+            {
+              "path": "nvidia/tu116/gr/gpccs_data.bin"
+            },
+            {
+              "path": "nvidia/tu116/gr/gpccs_inst.bin"
+            },
+            {
+              "path": "nvidia/tu116/gr/gpccs_sig.bin"
+            },
+            {
+              "path": "nvidia/tu116/gr/sw_bundle_init.bin"
+            },
+            {
+              "path": "nvidia/tu116/gr/sw_ctx.bin"
+            },
+            {
+              "path": "nvidia/tu116/gr/sw_method_init.bin"
+            },
+            {
+              "path": "nvidia/tu116/gr/sw_nonctx.bin"
+            },
+            {
+              "path": "nvidia/tu116/gr/sw_veid_bundle_init.bin"
+            },
+            {
+              "path": "nvidia/tu116/nvdec/scrubber.bin"
+            },
+            {
+              "path": "nvidia/tu116/sec2/desc.bin"
+            },
+            {
+              "path": "nvidia/tu116/sec2/image.bin"
+            },
+            {
+              "path": "nvidia/tu116/sec2/sig.bin"
+            },
+            {
+              "path": "nvidia/tu117/gr/fecs_data.bin"
+            },
+            {
+              "path": "nvidia/tu117/gr/fecs_inst.bin"
+            },
+            {
+              "path": "nvidia/tu117/gr/fecs_sig.bin"
+            },
+            {
+              "path": "nvidia/tu117/gr/gpccs_data.bin"
+            },
+            {
+              "path": "nvidia/tu117/gr/gpccs_inst.bin"
+            },
+            {
+              "path": "nvidia/tu117/gr/gpccs_sig.bin"
+            },
+            {
+              "path": "nvidia/tu117/gr/sw_bundle_init.bin"
+            },
+            {
+              "path": "nvidia/tu117/gr/sw_ctx.bin"
+            },
+            {
+              "path": "nvidia/tu117/gr/sw_method_init.bin"
+            },
+            {
+              "path": "nvidia/tu117/gr/sw_nonctx.bin"
+            },
+            {
+              "path": "nvidia/tu117/gr/sw_veid_bundle_init.bin"
+            },
+            {
+              "path": "nvidia/ga102/acr/ucode_ahesasc.bin"
+            },
+            {
+              "path": "nvidia/ga102/acr/ucode_asb.bin"
+            },
+            {
+              "path": "nvidia/ga102/acr/ucode_unload.bin"
+            },
+            {
+              "path": "nvidia/ga102/gr/fecs_bl.bin"
+            },
+            {
+              "path": "nvidia/ga102/gr/fecs_sig.bin"
+            },
+            {
+              "path": "nvidia/ga102/gr/gpccs_bl.bin"
+            },
+            {
+              "path": "nvidia/ga102/gr/gpccs_sig.bin"
+            },
+            {
+              "path": "nvidia/ga102/gr/NET_img.bin"
+            },
+            {
+              "path": "nvidia/ga102/nvdec/scrubber.bin"
+            },
+            {
+              "path": "nvidia/ga102/sec2/desc.bin"
+            },
+            {
+              "path": "nvidia/ga102/sec2/hs_bl_sig.bin"
+            },
+            {
+              "path": "nvidia/ga102/sec2/image.bin"
+            },
+            {
+              "path": "nvidia/ga102/sec2/sig.bin"
+            },
+            {
+              "path": "nvidia/ga103/gr/fecs_bl.bin"
+            },
+            {
+              "path": "nvidia/ga103/gr/fecs_sig.bin"
+            },
+            {
+              "path": "nvidia/ga103/gr/gpccs_bl.bin"
+            },
+            {
+              "path": "nvidia/ga103/gr/gpccs_sig.bin"
+            },
+            {
+              "path": "nvidia/ga103/gr/NET_img.bin"
+            },
+            {
+              "path": "nvidia/ga104/gr/fecs_bl.bin"
+            },
+            {
+              "path": "nvidia/ga104/gr/fecs_sig.bin"
+            },
+            {
+              "path": "nvidia/ga104/gr/gpccs_bl.bin"
+            },
+            {
+              "path": "nvidia/ga104/gr/gpccs_sig.bin"
+            },
+            {
+              "path": "nvidia/ga104/gr/NET_img.bin"
+            },
+            {
+              "path": "nvidia/ga106/gr/fecs_bl.bin"
+            },
+            {
+              "path": "nvidia/ga106/gr/fecs_sig.bin"
+            },
+            {
+              "path": "nvidia/ga106/gr/gpccs_bl.bin"
+            },
+            {
+              "path": "nvidia/ga106/gr/gpccs_sig.bin"
+            },
+            {
+              "path": "nvidia/ga106/gr/NET_img.bin"
+            },
+            {
+              "path": "nvidia/ga107/gr/fecs_bl.bin"
+            },
+            {
+              "path": "nvidia/ga107/gr/fecs_sig.bin"
+            },
+            {
+              "path": "nvidia/ga107/gr/gpccs_bl.bin"
+            },
+            {
+              "path": "nvidia/ga107/gr/gpccs_sig.bin"
+            },
+            {
+              "path": "nvidia/ga107/gr/NET_img.bin"
+            },
+            {
+              "path": "nvidia/tu10x/typec/ccg_primary.cyacd"
+            },
+            {
+              "path": "nvidia/tu10x/typec/ccg_secondary.cyacd"
+            },
+            {
+              "path": "nvidia/tu10x/typec/ccg_boot.cyacd"
+            },
+            {
+              "path": "nvidia/tu102/gsp/bootloader-535.113.01.bin"
+            },
+            {
+              "path": "nvidia/tu102/gsp/booter_load-535.113.01.bin"
+            },
+            {
+              "path": "nvidia/tu102/gsp/booter_unload-535.113.01.bin"
+            },
+            {
+              "path": "nvidia/tu116/gsp/booter_load-535.113.01.bin"
+            },
+            {
+              "path": "nvidia/tu116/gsp/booter_unload-535.113.01.bin"
+            },
+            {
+              "path": "nvidia/ga100/gsp/bootloader-535.113.01.bin"
+            },
+            {
+              "path": "nvidia/ga100/gsp/booter_load-535.113.01.bin"
+            },
+            {
+              "path": "nvidia/ga100/gsp/booter_unload-535.113.01.bin"
+            },
+            {
+              "path": "nvidia/ga102/gsp/bootloader-535.113.01.bin"
+            },
+            {
+              "path": "nvidia/ga102/gsp/booter_load-535.113.01.bin"
+            },
+            {
+              "path": "nvidia/ga102/gsp/booter_unload-535.113.01.bin"
+            },
+            {
+              "path": "nvidia/ad102/gsp/bootloader-535.113.01.bin"
+            },
+            {
+              "path": "nvidia/ad102/gsp/booter_load-535.113.01.bin"
+            },
+            {
+              "path": "nvidia/ad102/gsp/booter_unload-535.113.01.bin"
+            },
+            {
+              "path": "nvidia/tu102/gsp/gsp-535.113.01.bin",
+              "origin": "gsp_tu10x.bin from NVIDIA-Linux-x86_64-535.113.01.run"
+            },
+            {
+              "path": "nvidia/ga102/gsp/gsp-535.113.01.bin",
+              "origin": "gsp_ga10x.bin from NVIDIA-Linux-x86_64-535.113.01.run"
+            },
+            {
+              "path": "nvidia/tu102/gsp/gen_bootloader-570.144.bin"
+            },
+            {
+              "path": "nvidia/tu102/gsp/bootloader-570.144.bin"
+            },
+            {
+              "path": "nvidia/tu102/gsp/booter_load-570.144.bin"
+            },
+            {
+              "path": "nvidia/tu102/gsp/booter_unload-570.144.bin"
+            },
+            {
+              "path": "nvidia/tu116/gsp/booter_load-570.144.bin"
+            },
+            {
+              "path": "nvidia/tu116/gsp/booter_unload-570.144.bin"
+            },
+            {
+              "path": "nvidia/ga100/gsp/bootloader-570.144.bin"
+            },
+            {
+              "path": "nvidia/ga100/gsp/booter_load-570.144.bin"
+            },
+            {
+              "path": "nvidia/ga100/gsp/booter_unload-570.144.bin"
+            },
+            {
+              "path": "nvidia/ga102/gsp/bootloader-570.144.bin"
+            },
+            {
+              "path": "nvidia/ga102/gsp/booter_load-570.144.bin"
+            },
+            {
+              "path": "nvidia/ga102/gsp/booter_unload-570.144.bin"
+            },
+            {
+              "path": "nvidia/ad102/gsp/bootloader-570.144.bin"
+            },
+            {
+              "path": "nvidia/ad102/gsp/booter_load-570.144.bin"
+            },
+            {
+              "path": "nvidia/ad102/gsp/booter_unload-570.144.bin"
+            },
+            {
+              "path": "nvidia/ad102/gsp/scrubber-570.144.bin"
+            },
+            {
+              "path": "nvidia/gh100/gsp/bootloader-570.144.bin"
+            },
+            {
+              "path": "nvidia/gh100/gsp/fmc-570.144.bin"
+            },
+            {
+              "path": "nvidia/gb100/gsp/bootloader-570.144.bin"
+            },
+            {
+              "path": "nvidia/gb100/gsp/fmc-570.144.bin"
+            },
+            {
+              "path": "nvidia/gb202/gsp/bootloader-570.144.bin"
+            },
+            {
+              "path": "nvidia/gb202/gsp/fmc-570.144.bin"
+            },
+            {
+              "path": "nvidia/tu102/gsp/gsp-570.144.bin",
+              "origin": "gsp_tu10x.bin from NVIDIA-Linux-x86_64-570.144.run"
+            },
+            {
+              "path": "nvidia/ga102/gsp/gsp-570.144.bin",
+              "origin": "gsp_ga10x.bin from NVIDIA-Linux-x86_64-570.144.run"
+            }
+          ],
+          "links": [
+            {
+              "path": "nvidia/gm204/acr/bl.bin",
+              "target": "../../gm200/acr/bl.bin"
+            },
+            {
+              "path": "nvidia/gm204/acr/ucode_load.bin",
+              "target": "../../gm200/acr/ucode_load.bin"
+            },
+            {
+              "path": "nvidia/gm204/acr/ucode_unload.bin",
+              "target": "../../gm200/acr/ucode_unload.bin"
+            },
+            {
+              "path": "nvidia/gm204/gr/fecs_bl.bin",
+              "target": "../../gm200/gr/fecs_bl.bin"
+            },
+            {
+              "path": "nvidia/gm204/gr/fecs_inst.bin",
+              "target": "../../gm200/gr/fecs_inst.bin"
+            },
+            {
+              "path": "nvidia/gm204/gr/gpccs_bl.bin",
+              "target": "../../gm200/gr/gpccs_bl.bin"
+            },
+            {
+              "path": "nvidia/gm204/gr/gpccs_inst.bin",
+              "target": "../../gm200/gr/gpccs_inst.bin"
+            },
+            {
+              "path": "nvidia/gm204/gr/sw_bundle_init.bin",
+              "target": "../../gm200/gr/sw_bundle_init.bin"
+            },
+            {
+              "path": "nvidia/gm204/gr/sw_ctx.bin",
+              "target": "../../gm200/gr/sw_ctx.bin"
+            },
+            {
+              "path": "nvidia/gm204/gr/sw_method_init.bin",
+              "target": "../../gm200/gr/sw_method_init.bin"
+            },
+            {
+              "path": "nvidia/gm204/gr/sw_nonctx.bin",
+              "target": "../../gm200/gr/sw_nonctx.bin"
+            },
+            {
+              "path": "nvidia/gm206/acr/bl.bin",
+              "target": "../../gm200/acr/bl.bin"
+            },
+            {
+              "path": "nvidia/gm206/gr/fecs_bl.bin",
+              "target": "../../gm200/gr/fecs_bl.bin"
+            },
+            {
+              "path": "nvidia/gm206/gr/fecs_inst.bin",
+              "target": "../../gm200/gr/fecs_inst.bin"
+            },
+            {
+              "path": "nvidia/gm206/gr/gpccs_bl.bin",
+              "target": "../../gm200/gr/gpccs_bl.bin"
+            },
+            {
+              "path": "nvidia/gm206/gr/gpccs_inst.bin",
+              "target": "../../gm200/gr/gpccs_inst.bin"
+            },
+            {
+              "path": "nvidia/gm206/gr/sw_bundle_init.bin",
+              "target": "../../gm200/gr/sw_bundle_init.bin"
+            },
+            {
+              "path": "nvidia/gm206/gr/sw_ctx.bin",
+              "target": "../../gm200/gr/sw_ctx.bin"
+            },
+            {
+              "path": "nvidia/gm206/gr/sw_method_init.bin",
+              "target": "../../gm200/gr/sw_method_init.bin"
+            },
+            {
+              "path": "nvidia/gm206/gr/sw_nonctx.bin",
+              "target": "../../gm200/gr/sw_nonctx.bin"
+            },
+            {
+              "path": "nvidia/gm20b/gr/sw_method_init.bin",
+              "target": "../../gm200/gr/sw_method_init.bin"
+            },
+            {
+              "path": "nvidia/gp100/gr/fecs_bl.bin",
+              "target": "../../gm200/gr/fecs_bl.bin"
+            },
+            {
+              "path": "nvidia/gp100/gr/gpccs_bl.bin",
+              "target": "../../gm200/gr/gpccs_bl.bin"
+            },
+            {
+              "path": "nvidia/gp102/gr/fecs_bl.bin",
+              "target": "../../gm200/gr/fecs_bl.bin"
+            },
+            {
+              "path": "nvidia/gp102/gr/gpccs_bl.bin",
+              "target": "../../gm200/gr/gpccs_bl.bin"
+            },
+            {
+              "path": "nvidia/gp104/acr/bl.bin",
+              "target": "../../gp102/acr/bl.bin"
+            },
+            {
+              "path": "nvidia/gp104/acr/ucode_load.bin",
+              "target": "../../gp102/acr/ucode_load.bin"
+            },
+            {
+              "path": "nvidia/gp104/acr/ucode_unload.bin",
+              "target": "../../gp102/acr/ucode_unload.bin"
+            },
+            {
+              "path": "nvidia/gp104/acr/unload_bl.bin",
+              "target": "../../gp102/acr/unload_bl.bin"
+            },
+            {
+              "path": "nvidia/gp104/gr/fecs_bl.bin",
+              "target": "../../gm200/gr/fecs_bl.bin"
+            },
+            {
+              "path": "nvidia/gp104/gr/gpccs_bl.bin",
+              "target": "../../gm200/gr/gpccs_bl.bin"
+            },
+            {
+              "path": "nvidia/gp104/gr/sw_bundle_init.bin",
+              "target": "../../gp102/gr/sw_bundle_init.bin"
+            },
+            {
+              "path": "nvidia/gp104/gr/sw_ctx.bin",
+              "target": "../../gp102/gr/sw_ctx.bin"
+            },
+            {
+              "path": "nvidia/gp104/gr/sw_method_init.bin",
+              "target": "../../gp102/gr/sw_method_init.bin"
+            },
+            {
+              "path": "nvidia/gp104/gr/sw_nonctx.bin",
+              "target": "../../gp102/gr/sw_nonctx.bin"
+            },
+            {
+              "path": "nvidia/gp104/nvdec/scrubber.bin",
+              "target": "../../gp102/nvdec/scrubber.bin"
+            },
+            {
+              "path": "nvidia/gp104/sec2/desc.bin",
+              "target": "../../gp102/sec2/desc.bin"
+            },
+            {
+              "path": "nvidia/gp104/sec2/image.bin",
+              "target": "../../gp102/sec2/image.bin"
+            },
+            {
+              "path": "nvidia/gp104/sec2/sig.bin",
+              "target": "../../gp102/sec2/sig.bin"
+            },
+            {
+              "path": "nvidia/gp104/sec2/desc-1.bin",
+              "target": "../../gp102/sec2/desc-1.bin"
+            },
+            {
+              "path": "nvidia/gp104/sec2/image-1.bin",
+              "target": "../../gp102/sec2/image-1.bin"
+            },
+            {
+              "path": "nvidia/gp104/sec2/sig-1.bin",
+              "target": "../../gp102/sec2/sig-1.bin"
+            },
+            {
+              "path": "nvidia/gp106/acr/bl.bin",
+              "target": "../../gp102/acr/bl.bin"
+            },
+            {
+              "path": "nvidia/gp106/acr/ucode_load.bin",
+              "target": "../../gp102/acr/ucode_load.bin"
+            },
+            {
+              "path": "nvidia/gp106/acr/ucode_unload.bin",
+              "target": "../../gp102/acr/ucode_unload.bin"
+            },
+            {
+              "path": "nvidia/gp106/acr/unload_bl.bin",
+              "target": "../../gp102/acr/unload_bl.bin"
+            },
+            {
+              "path": "nvidia/gp106/gr/fecs_bl.bin",
+              "target": "../../gm200/gr/fecs_bl.bin"
+            },
+            {
+              "path": "nvidia/gp106/gr/fecs_inst.bin",
+              "target": "../../gp102/gr/fecs_inst.bin"
+            },
+            {
+              "path": "nvidia/gp106/gr/gpccs_bl.bin",
+              "target": "../../gm200/gr/gpccs_bl.bin"
+            },
+            {
+              "path": "nvidia/gp106/gr/gpccs_inst.bin",
+              "target": "../../gp102/gr/gpccs_inst.bin"
+            },
+            {
+              "path": "nvidia/gp106/gr/sw_bundle_init.bin",
+              "target": "../../gp102/gr/sw_bundle_init.bin"
+            },
+            {
+              "path": "nvidia/gp106/gr/sw_ctx.bin",
+              "target": "../../gp102/gr/sw_ctx.bin"
+            },
+            {
+              "path": "nvidia/gp106/gr/sw_method_init.bin",
+              "target": "../../gp102/gr/sw_method_init.bin"
+            },
+            {
+              "path": "nvidia/gp106/gr/sw_nonctx.bin",
+              "target": "../../gp102/gr/sw_nonctx.bin"
+            },
+            {
+              "path": "nvidia/gp106/nvdec/scrubber.bin",
+              "target": "../../gp102/nvdec/scrubber.bin"
+            },
+            {
+              "path": "nvidia/gp106/sec2/desc.bin",
+              "target": "../../gp102/sec2/desc.bin"
+            },
+            {
+              "path": "nvidia/gp106/sec2/image.bin",
+              "target": "../../gp102/sec2/image.bin"
+            },
+            {
+              "path": "nvidia/gp106/sec2/sig.bin",
+              "target": "../../gp102/sec2/sig.bin"
+            },
+            {
+              "path": "nvidia/gp106/sec2/desc-1.bin",
+              "target": "../../gp102/sec2/desc-1.bin"
+            },
+            {
+              "path": "nvidia/gp106/sec2/image-1.bin",
+              "target": "../../gp102/sec2/image-1.bin"
+            },
+            {
+              "path": "nvidia/gp106/sec2/sig-1.bin",
+              "target": "../../gp102/sec2/sig-1.bin"
+            },
+            {
+              "path": "nvidia/gp107/acr/bl.bin",
+              "target": "../../gp102/acr/bl.bin"
+            },
+            {
+              "path": "nvidia/gp107/acr/ucode_load.bin",
+              "target": "../../gp102/acr/ucode_load.bin"
+            },
+            {
+              "path": "nvidia/gp107/acr/ucode_unload.bin",
+              "target": "../../gp102/acr/ucode_unload.bin"
+            },
+            {
+              "path": "nvidia/gp107/acr/unload_bl.bin",
+              "target": "../../gp102/acr/unload_bl.bin"
+            },
+            {
+              "path": "nvidia/gp107/gr/sw_bundle_init.bin",
+              "target": "../../gp102/gr/sw_bundle_init.bin"
+            },
+            {
+              "path": "nvidia/gp107/gr/sw_method_init.bin",
+              "target": "../../gp102/gr/sw_method_init.bin"
+            },
+            {
+              "path": "nvidia/gp107/nvdec/scrubber.bin",
+              "target": "../../gp102/nvdec/scrubber.bin"
+            },
+            {
+              "path": "nvidia/gp107/sec2/desc.bin",
+              "target": "../../gp102/sec2/desc.bin"
+            },
+            {
+              "path": "nvidia/gp107/sec2/image.bin",
+              "target": "../../gp102/sec2/image.bin"
+            },
+            {
+              "path": "nvidia/gp107/sec2/sig.bin",
+              "target": "../../gp102/sec2/sig.bin"
+            },
+            {
+              "path": "nvidia/gp107/sec2/desc-1.bin",
+              "target": "../../gp102/sec2/desc-1.bin"
+            },
+            {
+              "path": "nvidia/gp107/sec2/image-1.bin",
+              "target": "../../gp102/sec2/image-1.bin"
+            },
+            {
+              "path": "nvidia/gp107/sec2/sig-1.bin",
+              "target": "../../gp102/sec2/sig-1.bin"
+            },
+            {
+              "path": "nvidia/gp108/acr/bl.bin",
+              "target": "../../gp102/acr/bl.bin"
+            },
+            {
+              "path": "nvidia/gp108/acr/ucode_load.bin",
+              "target": "../../gp102/acr/ucode_load.bin"
+            },
+            {
+              "path": "nvidia/gp108/acr/ucode_unload.bin",
+              "target": "../../gp102/acr/ucode_unload.bin"
+            },
+            {
+              "path": "nvidia/gp108/acr/unload_bl.bin",
+              "target": "../../gp102/acr/unload_bl.bin"
+            },
+            {
+              "path": "nvidia/gp108/nvdec/scrubber.bin",
+              "target": "../../gp102/nvdec/scrubber.bin"
+            },
+            {
+              "path": "nvidia/gp108/sec2/desc.bin",
+              "target": "../../gp102/sec2/desc-1.bin"
+            },
+            {
+              "path": "nvidia/gp108/sec2/image.bin",
+              "target": "../../gp102/sec2/image-1.bin"
+            },
+            {
+              "path": "nvidia/gp108/sec2/sig.bin",
+              "target": "../../gp102/sec2/sig-1.bin"
+            },
+            {
+              "path": "nvidia/gv11b/acr/bl.bin",
+              "target": "../../gv100/acr/unload_bl.bin"
+            },
+            {
+              "path": "nvidia/gv11b/gr/sw_method_init.bin",
+              "target": "../../gv100/gr/sw_method_init.bin"
+            },
+            {
+              "path": "nvidia/gv11b/gr/sw_veid_bundle_init.bin",
+              "target": "../../tu102/gr/sw_veid_bundle_init.bin"
+            },
+            {
+              "path": "nvidia/tu104/acr/bl.bin",
+              "target": "../../tu102/acr/bl.bin"
+            },
+            {
+              "path": "nvidia/tu104/acr/ucode_ahesasc.bin",
+              "target": "../../tu102/acr/ucode_ahesasc.bin"
+            },
+            {
+              "path": "nvidia/tu104/acr/ucode_asb.bin",
+              "target": "../../tu102/acr/ucode_asb.bin"
+            },
+            {
+              "path": "nvidia/tu104/acr/unload_bl.bin",
+              "target": "../../tu102/acr/unload_bl.bin"
+            },
+            {
+              "path": "nvidia/tu104/acr/ucode_unload.bin",
+              "target": "../../tu102/acr/ucode_unload.bin"
+            },
+            {
+              "path": "nvidia/tu104/gr/fecs_bl.bin",
+              "target": "../../tu102/gr/fecs_bl.bin"
+            },
+            {
+              "path": "nvidia/tu104/gr/gpccs_bl.bin",
+              "target": "../../tu102/gr/gpccs_bl.bin"
+            },
+            {
+              "path": "nvidia/tu104/nvdec/scrubber.bin",
+              "target": "../../tu102/nvdec/scrubber.bin"
+            },
+            {
+              "path": "nvidia/tu104/sec2/desc.bin",
+              "target": "../../tu102/sec2/desc.bin"
+            },
+            {
+              "path": "nvidia/tu104/sec2/image.bin",
+              "target": "../../tu102/sec2/image.bin"
+            },
+            {
+              "path": "nvidia/tu104/sec2/sig.bin",
+              "target": "../../tu102/sec2/sig.bin"
+            },
+            {
+              "path": "nvidia/tu106/acr/bl.bin",
+              "target": "../../tu102/acr/bl.bin"
+            },
+            {
+              "path": "nvidia/tu106/acr/ucode_ahesasc.bin",
+              "target": "../../tu102/acr/ucode_ahesasc.bin"
+            },
+            {
+              "path": "nvidia/tu106/acr/ucode_asb.bin",
+              "target": "../../tu102/acr/ucode_asb.bin"
+            },
+            {
+              "path": "nvidia/tu106/acr/unload_bl.bin",
+              "target": "../../tu102/acr/unload_bl.bin"
+            },
+            {
+              "path": "nvidia/tu106/acr/ucode_unload.bin",
+              "target": "../../tu102/acr/ucode_unload.bin"
+            },
+            {
+              "path": "nvidia/tu106/gr/fecs_bl.bin",
+              "target": "../../tu102/gr/fecs_bl.bin"
+            },
+            {
+              "path": "nvidia/tu106/gr/gpccs_bl.bin",
+              "target": "../../tu102/gr/gpccs_bl.bin"
+            },
+            {
+              "path": "nvidia/tu106/nvdec/scrubber.bin",
+              "target": "../../tu102/nvdec/scrubber.bin"
+            },
+            {
+              "path": "nvidia/tu106/sec2/desc.bin",
+              "target": "../../tu102/sec2/desc.bin"
+            },
+            {
+              "path": "nvidia/tu106/sec2/image.bin",
+              "target": "../../tu102/sec2/image.bin"
+            },
+            {
+              "path": "nvidia/tu106/sec2/sig.bin",
+              "target": "../../tu102/sec2/sig.bin"
+            },
+            {
+              "path": "nvidia/tu117/acr/bl.bin",
+              "target": "../../tu116/acr/bl.bin"
+            },
+            {
+              "path": "nvidia/tu117/acr/ucode_ahesasc.bin",
+              "target": "../../tu116/acr/ucode_ahesasc.bin"
+            },
+            {
+              "path": "nvidia/tu117/acr/ucode_asb.bin",
+              "target": "../../tu116/acr/ucode_asb.bin"
+            },
+            {
+              "path": "nvidia/tu117/acr/ucode_unload.bin",
+              "target": "../../tu116/acr/ucode_unload.bin"
+            },
+            {
+              "path": "nvidia/tu117/acr/unload_bl.bin",
+              "target": "../../tu116/acr/unload_bl.bin"
+            },
+            {
+              "path": "nvidia/tu117/gr/fecs_bl.bin",
+              "target": "../../tu116/gr/fecs_bl.bin"
+            },
+            {
+              "path": "nvidia/tu117/gr/gpccs_bl.bin",
+              "target": "../../tu116/gr/gpccs_bl.bin"
+            },
+            {
+              "path": "nvidia/tu117/nvdec/scrubber.bin",
+              "target": "../../tu116/nvdec/scrubber.bin"
+            },
+            {
+              "path": "nvidia/tu117/sec2/desc.bin",
+              "target": "../../tu116/sec2/desc.bin"
+            },
+            {
+              "path": "nvidia/tu117/sec2/image.bin",
+              "target": "../../tu116/sec2/image.bin"
+            },
+            {
+              "path": "nvidia/tu117/sec2/sig.bin",
+              "target": "../../tu116/sec2/sig.bin"
+            },
+            {
+              "path": "nvidia/ga100/acr/bl.bin",
+              "target": "../../tu102/acr/bl.bin"
+            },
+            {
+              "path": "nvidia/ga103/acr/ucode_ahesasc.bin",
+              "target": "../../ga102/acr/ucode_ahesasc.bin"
+            },
+            {
+              "path": "nvidia/ga103/acr/ucode_asb.bin",
+              "target": "../../ga102/acr/ucode_asb.bin"
+            },
+            {
+              "path": "nvidia/ga103/acr/ucode_unload.bin",
+              "target": "../../ga102/acr/ucode_unload.bin"
+            },
+            {
+              "path": "nvidia/ga103/nvdec/scrubber.bin",
+              "target": "../../ga102/nvdec/scrubber.bin"
+            },
+            {
+              "path": "nvidia/ga103/sec2/desc.bin",
+              "target": "../../ga102/sec2/desc.bin"
+            },
+            {
+              "path": "nvidia/ga103/sec2/hs_bl_sig.bin",
+              "target": "../../ga102/sec2/hs_bl_sig.bin"
+            },
+            {
+              "path": "nvidia/ga103/sec2/image.bin",
+              "target": "../../ga102/sec2/image.bin"
+            },
+            {
+              "path": "nvidia/ga103/sec2/sig.bin",
+              "target": "../../ga102/sec2/sig.bin"
+            },
+            {
+              "path": "nvidia/ga104/acr/ucode_ahesasc.bin",
+              "target": "../../ga102/acr/ucode_ahesasc.bin"
+            },
+            {
+              "path": "nvidia/ga104/acr/ucode_asb.bin",
+              "target": "../../ga102/acr/ucode_asb.bin"
+            },
+            {
+              "path": "nvidia/ga104/acr/ucode_unload.bin",
+              "target": "../../ga102/acr/ucode_unload.bin"
+            },
+            {
+              "path": "nvidia/ga104/nvdec/scrubber.bin",
+              "target": "../../ga102/nvdec/scrubber.bin"
+            },
+            {
+              "path": "nvidia/ga104/sec2/desc.bin",
+              "target": "../../ga102/sec2/desc.bin"
+            },
+            {
+              "path": "nvidia/ga104/sec2/hs_bl_sig.bin",
+              "target": "../../ga102/sec2/hs_bl_sig.bin"
+            },
+            {
+              "path": "nvidia/ga104/sec2/image.bin",
+              "target": "../../ga102/sec2/image.bin"
+            },
+            {
+              "path": "nvidia/ga104/sec2/sig.bin",
+              "target": "../../ga102/sec2/sig.bin"
+            },
+            {
+              "path": "nvidia/ga106/acr/ucode_ahesasc.bin",
+              "target": "../../ga102/acr/ucode_ahesasc.bin"
+            },
+            {
+              "path": "nvidia/ga106/acr/ucode_asb.bin",
+              "target": "../../ga102/acr/ucode_asb.bin"
+            },
+            {
+              "path": "nvidia/ga106/acr/ucode_unload.bin",
+              "target": "../../ga102/acr/ucode_unload.bin"
+            },
+            {
+              "path": "nvidia/ga106/nvdec/scrubber.bin",
+              "target": "../../ga102/nvdec/scrubber.bin"
+            },
+            {
+              "path": "nvidia/ga106/sec2/desc.bin",
+              "target": "../../ga102/sec2/desc.bin"
+            },
+            {
+              "path": "nvidia/ga106/sec2/hs_bl_sig.bin",
+              "target": "../../ga102/sec2/hs_bl_sig.bin"
+            },
+            {
+              "path": "nvidia/ga106/sec2/image.bin",
+              "target": "../../ga102/sec2/image.bin"
+            },
+            {
+              "path": "nvidia/ga106/sec2/sig.bin",
+              "target": "../../ga102/sec2/sig.bin"
+            },
+            {
+              "path": "nvidia/ga107/acr/ucode_ahesasc.bin",
+              "target": "../../ga102/acr/ucode_ahesasc.bin"
+            },
+            {
+              "path": "nvidia/ga107/acr/ucode_asb.bin",
+              "target": "../../ga102/acr/ucode_asb.bin"
+            },
+            {
+              "path": "nvidia/ga107/acr/ucode_unload.bin",
+              "target": "../../ga102/acr/ucode_unload.bin"
+            },
+            {
+              "path": "nvidia/ga107/nvdec/scrubber.bin",
+              "target": "../../ga102/nvdec/scrubber.bin"
+            },
+            {
+              "path": "nvidia/ga107/sec2/desc.bin",
+              "target": "../../ga102/sec2/desc.bin"
+            },
+            {
+              "path": "nvidia/ga107/sec2/hs_bl_sig.bin",
+              "target": "../../ga102/sec2/hs_bl_sig.bin"
+            },
+            {
+              "path": "nvidia/ga107/sec2/image.bin",
+              "target": "../../ga102/sec2/image.bin"
+            },
+            {
+              "path": "nvidia/ga107/sec2/sig.bin",
+              "target": "../../ga102/sec2/sig.bin"
+            },
+            {
+              "path": "nvidia/tu116/gsp/bootloader-535.113.01.bin",
+              "target": "../../tu102/gsp/bootloader-535.113.01.bin"
+            },
+            {
+              "path": "nvidia/tu116/gsp/gsp-535.113.01.bin",
+              "target": "../../tu102/gsp/gsp-535.113.01.bin"
+            },
+            {
+              "path": "nvidia/ga100/gsp/gsp-535.113.01.bin",
+              "target": "../../tu102/gsp/gsp-535.113.01.bin"
+            },
+            {
+              "path": "nvidia/ad102/gsp/gsp-535.113.01.bin",
+              "target": "../../ga102/gsp/gsp-535.113.01.bin"
+            },
+            {
+              "path": "nvidia/tu116/gsp/gen_bootloader-570.144.bin",
+              "target": "../../tu102/gsp/gen_bootloader-570.144.bin"
+            },
+            {
+              "path": "nvidia/tu116/gsp/bootloader-570.144.bin",
+              "target": "../../tu102/gsp/bootloader-570.144.bin"
+            },
+            {
+              "path": "nvidia/ga100/gsp/gen_bootloader-570.144.bin",
+              "target": "../../tu102/gsp/gen_bootloader-570.144.bin"
+            },
+            {
+              "path": "nvidia/tu116/gsp/gsp-570.144.bin",
+              "target": "../../tu102/gsp/gsp-570.144.bin"
+            },
+            {
+              "path": "nvidia/ga100/gsp/gsp-570.144.bin",
+              "target": "../../tu102/gsp/gsp-570.144.bin"
+            },
+            {
+              "path": "nvidia/ad102/gsp/gsp-570.144.bin",
+              "target": "../../ga102/gsp/gsp-570.144.bin"
+            },
+            {
+              "path": "nvidia/gh100/gsp/gsp-570.144.bin",
+              "target": "../../ga102/gsp/gsp-570.144.bin"
+            },
+            {
+              "path": "nvidia/gb100/gsp/gsp-570.144.bin",
+              "target": "../../ga102/gsp/gsp-570.144.bin"
+            },
+            {
+              "path": "nvidia/gb202/gsp/gsp-570.144.bin",
+              "target": "../../ga102/gsp/gsp-570.144.bin"
+            },
+            {
+              "path": "nvidia/tu104/gsp",
+              "target": "../tu102/gsp"
+            },
+            {
+              "path": "nvidia/tu106/gsp",
+              "target": "../tu102/gsp"
+            },
+            {
+              "path": "nvidia/tu117/gsp",
+              "target": "../tu116/gsp"
+            },
+            {
+              "path": "nvidia/ga103/gsp",
+              "target": "../ga102/gsp"
+            },
+            {
+              "path": "nvidia/ga104/gsp",
+              "target": "../ga102/gsp"
+            },
+            {
+              "path": "nvidia/ga106/gsp",
+              "target": "../ga102/gsp"
+            },
+            {
+              "path": "nvidia/ga107/gsp",
+              "target": "../ga102/gsp"
+            },
+            {
+              "path": "nvidia/ad103",
+              "target": "ad102"
+            },
+            {
+              "path": "nvidia/ad104",
+              "target": "ad102"
+            },
+            {
+              "path": "nvidia/ad106",
+              "target": "ad102"
+            },
+            {
+              "path": "nvidia/ad107",
+              "target": "ad102"
+            },
+            {
+              "path": "nvidia/gb102",
+              "target": "gb100"
+            },
+            {
+              "path": "nvidia/gb203",
+              "target": "gb202"
+            },
+            {
+              "path": "nvidia/gb205",
+              "target": "gb202"
+            },
+            {
+              "path": "nvidia/gb206",
+              "target": "gb202"
+            },
+            {
+              "path": "nvidia/gb207",
+              "target": "gb202"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.nvidia for details",
+            "files": [
+              "LICENCE.nvidia"
+            ],
+            "spdx": "LicenseRef-LICENCE.nvidia"
+          },
+          "notes": "Firmware images needed for GSP-RM:"
+        }
+      ]
+    }
+  ]
+}

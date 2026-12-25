@@ -1,0 +1,196 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "r8169",
+      "description": "RealTek 8169/8168/8101 ethernet driver.",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "rtl_nic/rtl8168d-1.fw"
+            },
+            {
+              "path": "rtl_nic/rtl8168d-2.fw"
+            },
+            {
+              "path": "rtl_nic/rtl8105e-1.fw"
+            },
+            {
+              "path": "rtl_nic/rtl8168e-1.fw"
+            },
+            {
+              "path": "rtl_nic/rtl8168e-2.fw"
+            },
+            {
+              "path": "rtl_nic/rtl8168e-3.fw",
+              "version": "0.0.4"
+            },
+            {
+              "path": "rtl_nic/rtl8168f-1.fw",
+              "version": "0.0.5"
+            },
+            {
+              "path": "rtl_nic/rtl8168f-2.fw",
+              "version": "0.0.4"
+            },
+            {
+              "path": "rtl_nic/rtl8411-1.fw",
+              "version": "0.0.3"
+            },
+            {
+              "path": "rtl_nic/rtl8411-2.fw",
+              "version": "0.0.1"
+            },
+            {
+              "path": "rtl_nic/rtl8402-1.fw",
+              "version": "0.0.1"
+            },
+            {
+              "path": "rtl_nic/rtl8106e-1.fw",
+              "version": "0.0.1"
+            },
+            {
+              "path": "rtl_nic/rtl8106e-2.fw",
+              "version": "0.0.1"
+            },
+            {
+              "path": "rtl_nic/rtl8168g-1.fw",
+              "version": "0.0.3"
+            },
+            {
+              "path": "rtl_nic/rtl8168g-2.fw",
+              "version": "0.0.1"
+            },
+            {
+              "path": "rtl_nic/rtl8168g-3.fw",
+              "version": "0.0.1"
+            },
+            {
+              "path": "rtl_nic/rtl8168h-1.fw",
+              "version": "0.0.2"
+            },
+            {
+              "path": "rtl_nic/rtl8168h-2.fw",
+              "version": "0.0.2"
+            },
+            {
+              "path": "rtl_nic/rtl8168fp-3.fw",
+              "version": "0.0.1"
+            },
+            {
+              "path": "rtl_nic/rtl8107e-1.fw",
+              "version": "0.0.2"
+            },
+            {
+              "path": "rtl_nic/rtl8107e-2.fw",
+              "version": "0.0.2"
+            },
+            {
+              "path": "rtl_nic/rtl8125a-3.fw",
+              "version": "0.0.1"
+            },
+            {
+              "path": "rtl_nic/rtl8125b-1.fw",
+              "version": "0.0.2"
+            },
+            {
+              "path": "rtl_nic/rtl8125b-2.fw",
+              "version": "0.0.2"
+            },
+            {
+              "path": "rtl_nic/rtl8125d-1.fw",
+              "version": "0.0.7"
+            },
+            {
+              "path": "rtl_nic/rtl8125d-2.fw",
+              "version": "0.0.4"
+            },
+            {
+              "path": "rtl_nic/rtl8125k-1.fw",
+              "version": "0.0.1"
+            },
+            {
+              "path": "rtl_nic/rtl8125cp-1.fw",
+              "version": "0.0.1"
+            },
+            {
+              "path": "rtl_nic/rtl9151a-1.fw",
+              "version": "0.0.1"
+            },
+            {
+              "path": "rtl_nic/rtl8126a-2.fw",
+              "version": "0.0.2"
+            },
+            {
+              "path": "rtl_nic/rtl8125bp-2.fw",
+              "version": "0.0.4"
+            },
+            {
+              "path": "rtl_nic/rtl8126a-3.fw",
+              "version": "0.0.5"
+            },
+            {
+              "path": "rtl_nic/rtl8127a-1.fw",
+              "version": "0.0.5"
+            },
+            {
+              "path": "rtl_nic/rtl8261c.bin",
+              "version": "0.0.1"
+            },
+            {
+              "path": "rtl_nic/rtl8261d.bin",
+              "version": "0.0.1"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.r8169 for details.",
+            "files": [
+              "LICENSE.r8169"
+            ],
+            "spdx": "LicenseRef-LICENSE.r8169"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "r8152",
+      "description": "Realtek RTL8152/RTL8153 Based USB Ethernet Adapters",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "rtl_nic/rtl8153a-2.fw"
+            },
+            {
+              "path": "rtl_nic/rtl8153a-3.fw"
+            },
+            {
+              "path": "rtl_nic/rtl8153a-4.fw"
+            },
+            {
+              "path": "rtl_nic/rtl8153b-2.fw"
+            },
+            {
+              "path": "rtl_nic/rtl8153c-1.fw"
+            },
+            {
+              "path": "rtl_nic/rtl8156a-2.fw"
+            },
+            {
+              "path": "rtl_nic/rtl8156b-2.fw"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.rtlwifi-firmware.txt for details.",
+            "files": [
+              "LICENCE.rtlwifi-firmware.txt"
+            ],
+            "spdx": "LicenseRef-LICENCE.rtlwifi-firmware.txt"
+          }
+        }
+      ]
+    }
+  ]
+}

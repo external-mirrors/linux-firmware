@@ -1,0 +1,1747 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "venus",
+      "description": "Qualcomm Venus video codec accelerator",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "qcom/venus-1.8/venus.mbn",
+              "version": "VIDEO.VE.1.8-00109"
+            },
+            {
+              "path": "qcom/venus-4.2/venus.mbn",
+              "version": "VIDEO.VE.4.0-00119"
+            },
+            {
+              "path": "qcom/venus-5.2/venus.mbn",
+              "version": "VIDEO.VE.5.2-00023-PROD-2"
+            },
+            {
+              "path": "qcom/vpu/vpu20_p1.mbn",
+              "version": "VIDEO.VPU.2.0-00055-PROD-1"
+            }
+          ],
+          "links": [
+            {
+              "path": "qcom/venus-1.8/venus.mdt",
+              "target": "venus.mbn"
+            },
+            {
+              "path": "qcom/venus-4.2/venus.mdt",
+              "target": "venus.mbn"
+            },
+            {
+              "path": "qcom/venus-5.2/venus.mdt",
+              "target": "venus.mbn"
+            },
+            {
+              "path": "qcom/vpu-2.0/venus.mbn",
+              "target": "../vpu/vpu20_p1.mbn"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.qcom and NOTICE.qcom for details",
+            "files": [
+              "LICENSE.qcom",
+              "NOTICE.qcom"
+            ],
+            "spdx": "LicenseRef-LICENSE.qcom"
+          }
+        },
+        {
+          "files": [
+            {
+              "path": "qcom/venus-5.4/venus.mbn",
+              "version": "VIDEO.VE.5.4-00064-PROD-1"
+            },
+            {
+              "path": "qcom/venus-6.0/venus.mbn",
+              "version": "VIDEO.VE.6.0-00055-PROD-1"
+            },
+            {
+              "path": "qcom/vpu/vpu20_p4.mbn",
+              "version": "VIDEO.VPU.1.0-00119"
+            }
+          ],
+          "links": [
+            {
+              "path": "qcom/venus-5.4/venus.mdt",
+              "target": "venus.mbn"
+            },
+            {
+              "path": "qcom/vpu-1.0/venus.mbn",
+              "target": "../vpu/vpu20_p4.mbn"
+            },
+            {
+              "path": "qcom/vpu-1.0/venus.mdt",
+              "target": "../vpu/vpu20_p4.mbn"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.qcom-3 and NOTICE.qcom for details",
+            "files": [
+              "LICENSE.qcom-3",
+              "NOTICE.qcom"
+            ],
+            "spdx": "LicenseRef-LICENSE.qcom-3"
+          },
+          "notes": "Binary files supplied originally from\nhttps://developer.qualcomm.com/hardware/dragonboard-410c/tools"
+        }
+      ]
+    },
+    {
+      "driver": "iris",
+      "description": "Qualcomm Iris video codec accelerator",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "qcom/vpu/vpu30_p1_s7.mbn",
+              "version": "VIDEO.VPU.3.1-0100"
+            },
+            {
+              "path": "qcom/vpu/ar50lt_p1_gen2_s6.mbn",
+              "version": "VIDEO.VPU.2.6.2-0005"
+            },
+            {
+              "path": "qcom/vpu/vpu20_p1_gen2_s6.mbn",
+              "version": "VIDEO.VPU.3.4-0059"
+            },
+            {
+              "path": "qcom/vpu/vpu20_p4_sm8450_s7.mbn",
+              "version": "VIDEO.VPU.2.4-0096"
+            },
+            {
+              "path": "qcom/vpu/vpu30_p4_s7.mbn",
+              "version": "VIDEO.VPU.3.1-0095"
+            },
+            {
+              "path": "qcom/vpu/vpu30_p4_s6.mbn",
+              "version": "VIDEO.VPU.3.1-0093"
+            },
+            {
+              "path": "qcom/vpu/vpu30_p4_s6_16mb.mbn",
+              "version": "VIDEO.VPU.3.1-0093"
+            },
+            {
+              "path": "qcom/vpu/vpu33_p2_s7.mbn",
+              "version": "VIDEO.VPU.3.4-0062"
+            },
+            {
+              "path": "qcom/vpu/vpu33_p4_s7.mbn",
+              "version": "VIDEO.VPU.3.4-0054"
+            },
+            {
+              "path": "qcom/vpu/vpu35_p4_s7.mbn",
+              "version": "VIDEO.VPU.3.5-0040"
+            },
+            {
+              "path": "qcom/vpu/vpu36_p4_s7.mbn",
+              "version": "VIDEO.VPU.3.6-0049"
+            },
+            {
+              "path": "qcom/vpu/vpu40_p2_s7.mbn",
+              "version": "VIDEO.VPU.5.0-0042"
+            },
+            {
+              "path": "qcom/vpu/vpu40_p1_s8.mbn",
+              "version": "VIDEO.VPU.5.0-0039"
+            },
+            {
+              "path": "qcom/vpu/vpu50_p2_s8.mbn",
+              "version": "VIDEO.VPU.5.0-0039"
+            }
+          ],
+          "links": [
+            {
+              "path": "qcom/vpu/vpu20_p1_gen2.mbn",
+              "target": "vpu20_p1_gen2_s6.mbn"
+            },
+            {
+              "path": "qcom/vpu/vpu30_p4.mbn",
+              "target": "vpu30_p4_s7.mbn"
+            },
+            {
+              "path": "qcom/vpu/vpu33_p4.mbn",
+              "target": "vpu33_p4_s7.mbn"
+            },
+            {
+              "path": "qcom/vpu/vpu35_p4.mbn",
+              "target": "vpu35_p4_s7.mbn"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.qcom-3 and NOTICE.qcom for details",
+            "files": [
+              "LICENSE.qcom-3",
+              "NOTICE.qcom"
+            ],
+            "spdx": "LicenseRef-LICENSE.qcom-3"
+          }
+        },
+        {
+          "files": [
+            {
+              "path": "qcom/vpu/vpu20_p4_gen2_s6.mbn",
+              "version": "video-firmware.2.4.2-39cc47c1d64195c749014787e6ab938cc34a4071"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.qcom and NOTICE.qcom for details",
+            "files": [
+              "LICENSE.qcom",
+              "NOTICE.qcom"
+            ],
+            "spdx": "LicenseRef-LICENSE.qcom"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "adreno",
+      "description": "Qualcomm Adreno GPU firmware",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "qcom/leia_pfp_470.fw"
+            },
+            {
+              "path": "qcom/leia_pm4_470.fw"
+            },
+            {
+              "path": "qcom/a300_pfp.fw"
+            },
+            {
+              "path": "qcom/a300_pm4.fw"
+            },
+            {
+              "path": "qcom/a330_pfp.fw"
+            },
+            {
+              "path": "qcom/a330_pm4.fw"
+            },
+            {
+              "path": "qcom/a420_pfp.fw"
+            },
+            {
+              "path": "qcom/a420_pm4.fw"
+            },
+            {
+              "path": "qcom/a530_pfp.fw",
+              "version": "1.87.01"
+            },
+            {
+              "path": "qcom/a530_pm4.fw"
+            },
+            {
+              "path": "qcom/a530v3_gpmu.fw2"
+            },
+            {
+              "path": "qcom/apq8096/a530_zap.mbn",
+              "version": "v0.09"
+            },
+            {
+              "path": "qcom/qrb4210/a610_zap.mbn",
+              "version": "v0.20"
+            },
+            {
+              "path": "qcom/a630_gmu.bin"
+            },
+            {
+              "path": "qcom/a630_sqe.fw",
+              "version": "v2.07"
+            },
+            {
+              "path": "qcom/sdm845/a630_zap.mbn",
+              "version": "v0.19"
+            },
+            {
+              "path": "qcom/a650_gmu.bin",
+              "version": "v2.1.8"
+            },
+            {
+              "path": "qcom/sm8250/a650_zap.mbn",
+              "version": "v0.10"
+            },
+            {
+              "path": "qcom/a660_gmu.bin",
+              "version": "v3.01.0A"
+            },
+            {
+              "path": "qcom/a660_sqe.fw",
+              "version": "v1.12"
+            },
+            {
+              "path": "qcom/qcm6490/a660_zap.mbn",
+              "version": "v0.09"
+            },
+            {
+              "path": "qcom/a663_gmu.bin",
+              "version": "v3.05.01"
+            },
+            {
+              "path": "qcom/qcm2290/a702_zap.mbn",
+              "version": "v0.05"
+            },
+            {
+              "path": "qcom/gen70500_gmu.bin",
+              "version": "v4.03.11"
+            },
+            {
+              "path": "qcom/gen70500_sqe.fw",
+              "version": "v1.62"
+            }
+          ],
+          "links": [
+            {
+              "path": "a300_pfp.fw",
+              "target": "qcom/a300_pfp.fw"
+            },
+            {
+              "path": "a300_pm4.fw",
+              "target": "qcom/a300_pm4.fw"
+            },
+            {
+              "path": "qcom/a530_zap.mdt",
+              "target": "apq8096/a530_zap.mbn"
+            },
+            {
+              "path": "qcom/qcs6490/a660_zap.mbn",
+              "target": "../qcm6490/a660_zap.mbn"
+            },
+            {
+              "path": "qcom/sm8350/a660_zap.mbn",
+              "target": "../qcm6490/a660_zap.mbn"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.qcom and NOTICE.qcom for details",
+            "files": [
+              "LICENSE.qcom",
+              "NOTICE.qcom"
+            ],
+            "spdx": "LicenseRef-LICENSE.qcom"
+          },
+          "notes": "Version v2.04 (2015-08-31)"
+        },
+        {
+          "files": [
+            {
+              "path": "qcom/a225_pfp.fw"
+            },
+            {
+              "path": "qcom/a225_pm4.fw"
+            },
+            {
+              "path": "qcom/qcs615/a612_zap.mbn",
+              "version": "v0.21"
+            },
+            {
+              "path": "qcom/a612_rgmu.bin",
+              "version": "v2.11"
+            },
+            {
+              "path": "qcom/a623_gmu.bin",
+              "version": "v3.06.01"
+            },
+            {
+              "path": "qcom/qcs8300/a623_zap.mbn",
+              "version": "v0.12"
+            },
+            {
+              "path": "qcom/a640_gmu.bin",
+              "version": "v1.05"
+            },
+            {
+              "path": "qcom/sm8150/a640_zap.mbn",
+              "version": "v0.20"
+            },
+            {
+              "path": "qcom/a650_sqe.fw",
+              "version": "v1.12"
+            },
+            {
+              "path": "qcom/sa8775p/a663_zap.mbn",
+              "version": "v0.09"
+            },
+            {
+              "path": "qcom/a702_sqe.fw",
+              "version": "v0.49"
+            },
+            {
+              "path": "qcom/shikra/a704_zap.mbn",
+              "version": "v0.05"
+            },
+            {
+              "path": "qcom/a730_sqe.fw",
+              "version": "v1.81"
+            },
+            {
+              "path": "qcom/gmu_gen70000.bin",
+              "version": "v4.00.07"
+            },
+            {
+              "path": "qcom/sm8450/a730_zap.mbn",
+              "version": "v0.14"
+            },
+            {
+              "path": "qcom/a740_sqe.fw",
+              "version": "v1.81"
+            },
+            {
+              "path": "qcom/gmu_gen70200.bin",
+              "version": "v4.01.09"
+            },
+            {
+              "path": "qcom/sm8550/a740_zap.mbn",
+              "version": "v0.11"
+            },
+            {
+              "path": "qcom/x1e80100/gen70500_zap.mbn",
+              "version": "v0.15"
+            },
+            {
+              "path": "qcom/gen70900_aqe.fw",
+              "version": "v0.23"
+            },
+            {
+              "path": "qcom/gen70900_sqe.fw",
+              "version": "v1.81"
+            },
+            {
+              "path": "qcom/gmu_gen70900.bin",
+              "version": "v4.02.14"
+            },
+            {
+              "path": "qcom/sm8650/gen70900_zap.mbn",
+              "version": "v0.13"
+            },
+            {
+              "path": "qcom/gen71300_gmu.bin",
+              "version": "v4.11.00"
+            },
+            {
+              "path": "qcom/gen71300_sqe.fw",
+              "version": "v1.86"
+            },
+            {
+              "path": "qcom/nord/gen71300_zap.mbn",
+              "version": "v0.13"
+            },
+            {
+              "path": "qcom/gen71500_gmu.bin",
+              "version": "v4.06.04"
+            },
+            {
+              "path": "qcom/gen71500_sqe.fw",
+              "version": "v1.81"
+            },
+            {
+              "path": "qcom/x1p42100/gen71500_zap.mbn",
+              "version": "v0.13"
+            },
+            {
+              "path": "qcom/gen71600_gmu.bin",
+              "version": "v4.10.00"
+            },
+            {
+              "path": "qcom/gen71600_sqe.fw",
+              "version": "v1.86"
+            },
+            {
+              "path": "qcom/nord/gen71600_zap.mbn",
+              "version": "v0.13"
+            },
+            {
+              "path": "qcom/gen71700_gmu.bin",
+              "version": "v4.09.00"
+            },
+            {
+              "path": "qcom/gen71700_sqe.fw",
+              "version": "v1.79"
+            },
+            {
+              "path": "qcom/eliza/gen71700_zap.mbn",
+              "version": "v0.15"
+            },
+            {
+              "path": "qcom/gen80000_aqe.fw",
+              "version": "v0.14"
+            },
+            {
+              "path": "qcom/gen80000_gmu.bin",
+              "version": "v5.01.19"
+            },
+            {
+              "path": "qcom/gen80000_sqe.fw",
+              "version": "v0.77"
+            },
+            {
+              "path": "qcom/sm8750/gen80000_zap.mbn",
+              "version": "v0.02"
+            },
+            {
+              "path": "qcom/gen80200_aqe.fw",
+              "version": "v0.25"
+            },
+            {
+              "path": "qcom/gen80200_gmu.bin",
+              "version": "v5.03.17"
+            },
+            {
+              "path": "qcom/gen80200_sqe.fw",
+              "version": "v0.88"
+            },
+            {
+              "path": "qcom/kaanapali/gen80200_zap.mbn",
+              "version": "v0.03"
+            },
+            {
+              "path": "qcom/gen80100_aqe.fw",
+              "version": "v0.30"
+            },
+            {
+              "path": "qcom/gen80100_gmu.bin",
+              "version": "v5.02.26"
+            },
+            {
+              "path": "qcom/gen80100_sqe.fw",
+              "version": "v1.00"
+            },
+            {
+              "path": "qcom/glymur/gen80100_zap.mbn",
+              "version": "v0.03"
+            },
+            {
+              "path": "qcom/gen81100_aqe.fw",
+              "version": "v0.36"
+            },
+            {
+              "path": "qcom/gen81100_gmu.bin",
+              "version": "v5.06.17"
+            },
+            {
+              "path": "qcom/gen81100_sqe.fw",
+              "version": "v1.09"
+            },
+            {
+              "path": "qcom/hawi/gen81100_zap.mbn",
+              "version": "v0.05"
+            }
+          ],
+          "links": [
+            {
+              "path": "qcom/x1e80100/Thundercomm/DEVKIT/qcdxkmsuc8380.mbn",
+              "target": "../../gen70500_zap.mbn"
+            },
+            {
+              "path": "qcom/gen71300_aqe.fw",
+              "target": "gen70900_aqe.fw"
+            },
+            {
+              "path": "qcom/gen81400_gmu.bin",
+              "target": "gen81100_gmu.bin"
+            },
+            {
+              "path": "qcom/maili/gen81400_zap.mbn",
+              "target": "../hawi/gen81100_zap.mbn"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.qcom-3 and NOTICE.qcom for details",
+            "files": [
+              "LICENSE.qcom-3",
+              "NOTICE.qcom"
+            ],
+            "spdx": "LicenseRef-LICENSE.qcom-3"
+          },
+          "notes": "Binary files supplied originally from\nhttps://developer.qualcomm.com/hardware/dragonboard-410c/tools\n\n# Adreno ZAP shaders for Dell"
+        },
+        {
+          "files": [
+            {
+              "path": "qcom/x1e80100/dell/xps13-9345/qcdxkmsuc8380.mbn"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.dell and NOTICE.qcom for details",
+            "files": [
+              "LICENSE.dell",
+              "NOTICE.qcom"
+            ]
+          },
+          "notes": "# Adreno ZAP shaders for Lenovo"
+        },
+        {
+          "files": [
+            {
+              "path": "qcom/sc8280xp/LENOVO/21BX/qcdxkmsuc8280.mbn"
+            },
+            {
+              "path": "qcom/x1e80100/LENOVO/21N1/qcdxkmsuc8380.mbn"
+            },
+            {
+              "path": "qcom/x1e80100/LENOVO/83ED/qcdxkmsuc8380.mbn"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.qcom and NOTICE.qcom for details",
+            "files": [
+              "LICENSE.qcom",
+              "NOTICE.qcom"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "driver": "adreno",
+      "description": "Qualcomm Adreno GPU firmware",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "qcom/yamato_pfp.fw"
+            },
+            {
+              "path": "qcom/yamato_pm4.fw"
+            }
+          ],
+          "license": {
+            "text": "Redistributable, BSD-3-Clause licence, See LICENSE.qcom_yamato for details",
+            "files": [
+              "LICENSE.qcom_yamato"
+            ],
+            "spdx": "BSD-3-Clause"
+          },
+          "notes": "Binary files generated from header files in EfikaMX kernel sources. A prefix of\nfour zero bytes was prepended to make them work with the DRM MSM driver. See\nhttps://github.com/genesi/linux-legacy/tree/master/drivers/mxc/amd-gpu"
+        }
+      ]
+    },
+    {
+      "driver": "qcom_q6v5_pas",
+      "description": "Qualcomm remoteproc firmware",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "qcom/apq8016/mba.mbn"
+            },
+            {
+              "path": "qcom/apq8016/modem.mbn",
+              "version": "MPSS.DPM.2.0.2.C1.23-00008"
+            },
+            {
+              "path": "qcom/apq8016/wcnss.mbn",
+              "version": "CNSS.PR.2.0.1.2.C1-00074"
+            },
+            {
+              "path": "qcom/apq8016/WCNSS_qcom_wlan_nv_sbc.bin"
+            },
+            {
+              "path": "qcom/apq8096/adsp.mbn",
+              "version": "ADSP.8996.2.7.1-00138"
+            },
+            {
+              "path": "qcom/apq8096/mba.mbn"
+            },
+            {
+              "path": "qcom/apq8096/modem.mbn",
+              "version": "MPSS.TH.2.0.1-00481"
+            },
+            {
+              "path": "qcom/qcm2290/adsp.mbn",
+              "version": "ADSP.VT.5.4.1.c4-00013-KAMORTA-1"
+            },
+            {
+              "path": "qcom/qcm2290/modem.mbn",
+              "version": "MPSS.HA.1.1-00435-KD_ALL_PACK-1"
+            },
+            {
+              "path": "qcom/qcm6490/ipa_fws.mbn"
+            },
+            {
+              "path": "qcom/qcs6490/radxa/dragon-q6a/adsp.mbn",
+              "version": "ADSP.HT.5.5.c9-00028-KODIAK-2"
+            },
+            {
+              "path": "qcom/qcs6490/radxa/dragon-q6a/cdsp.mbn",
+              "version": "CDSP.HT.2.5.c4-00004-KODIAK-1"
+            },
+            {
+              "path": "qcom/qcs6490/Thundercomm/RubikPi3/adsp.mbn",
+              "version": "ADSP.HT.5.5.c8-00256.2-KODIAK-1"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.qcom and NOTICE.qcom for details",
+            "files": [
+              "LICENSE.qcom",
+              "NOTICE.qcom"
+            ],
+            "spdx": "LicenseRef-LICENSE.qcom"
+          },
+          "notes": "# qcom/apq8016\n\n# qcom/apq8096\n\n# qcom/qcm2290\n\n# qcom/qcm6490\n\n# qcom/qcs6490\n\n# qcom/qcm6490 and qcom/qcs6490"
+        },
+        {
+          "files": [
+            {
+              "path": "qcom/qcm6490/adsp.mbn",
+              "version": "ADSP.HT.5.5.c8-00256.2-KODIAK-1"
+            },
+            {
+              "path": "qcom/qcm6490/cdsp.mbn",
+              "version": "CDSP.HT.2.5.c3-00134-KODIAK-1"
+            }
+          ],
+          "links": [
+            {
+              "path": "qcom/qcs6490/adsp.mbn",
+              "target": "../qcm6490/adsp.mbn"
+            },
+            {
+              "path": "qcom/qcs6490/cdsp.mbn",
+              "target": "../qcm6490/cdsp.mbn"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.qcom-3 and NOTICE.qcom for details",
+            "files": [
+              "LICENSE.qcom-3",
+              "NOTICE.qcom"
+            ],
+            "spdx": "LicenseRef-LICENSE.qcom-3"
+          },
+          "notes": "# qcom/qcs615"
+        },
+        {
+          "files": [
+            {
+              "path": "qcom/qcs615/adsp.mbn",
+              "version": "ADSP.VT.5.2.c6-00105-SM6150-2"
+            },
+            {
+              "path": "qcom/qcs615/cdsp.mbn",
+              "version": "CDSP.VT.2.2.c4-00019-SM6150-1"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.qcom-3 and NOTICE.qcom for details",
+            "files": [
+              "LICENSE.qcom-3",
+              "NOTICE.qcom"
+            ],
+            "spdx": "LicenseRef-LICENSE.qcom-3"
+          },
+          "notes": "# qcom/qrb4210"
+        },
+        {
+          "files": [
+            {
+              "path": "qcom/qrb4210/adsp.mbn",
+              "version": "ADSP.VT.5.4.1.c4-00013-KAMORTA-1"
+            },
+            {
+              "path": "qcom/qrb4210/cdsp.mbn",
+              "version": "CDSP.VT.2.4.1-00269-KAMORTA-1"
+            },
+            {
+              "path": "qcom/qrb4210/modem.mbn",
+              "version": "MPSS.HA.1.1-00435-KD_ALL_PACK-1"
+            },
+            {
+              "path": "qcom/sdm845/adsp.mbn",
+              "version": "ADSP.HT.4.0-00593-SDM845-1"
+            },
+            {
+              "path": "qcom/sdm845/cdsp.mbn",
+              "version": "CDSP.HT.1.0-00559-SDM845-1"
+            },
+            {
+              "path": "qcom/sdm845/Thundercomm/db845c/slpi.mbn",
+              "version": "SLPI.HY.1.0-00365-SDM845AZL-1"
+            },
+            {
+              "path": "qcom/sdm845/SHIFT/axolotl/a630_zap.mbn",
+              "version": "v0.20",
+              "info": "Extracted from the SHIFT6mq's vendor partition"
+            },
+            {
+              "path": "qcom/sm8250/adsp.mbn",
+              "version": "ADSP.HT.5.3.c2-00082-SM8250-1"
+            },
+            {
+              "path": "qcom/sm8250/cdsp.mbn",
+              "version": "CDSP.HT.2.3.c1-00076-SM8250-1"
+            },
+            {
+              "path": "qcom/sm8250/Thundercomm/RB5/slpi.mbn",
+              "version": "SLPI.HY.3.1-00049-SM8250AZL-2"
+            },
+            {
+              "path": "qcom/sc8280xp/LENOVO/21BX/qcadsp8280.mbn",
+              "version": "ADSP.HT.5.6.c2-00013-MAKENA-1.75542.4"
+            },
+            {
+              "path": "qcom/sc8280xp/LENOVO/21BX/qccdsp8280.mbn",
+              "version": "CDSP.HT.2.6-00735.4-MAKENA-1"
+            },
+            {
+              "path": "qcom/sc8280xp/LENOVO/21BX/qcslpi8280.mbn",
+              "version": "SLPI.HY.4.1-00061-MAKENA-1"
+            },
+            {
+              "path": "qcom/sc8280xp/LENOVO/21BX/qcvss8280.mbn",
+              "version": "video-firmware.1.1-b158087140355883dc40b004032856a8feb5d565"
+            },
+            {
+              "path": "qcom/sc8280xp/radxa/dragon-q8b/qcadsp8280.mbn",
+              "version": "ADSP.HT.5.6.c2-00037-MAKENA-1"
+            },
+            {
+              "path": "qcom/x1e80100/LENOVO/21N1/qcvss8380.mbn",
+              "version": "VIDEO.VPU.3.1-0085"
+            },
+            {
+              "path": "qcom/x1e80100/LENOVO/21N1/qcadsp8380.mbn",
+              "version": "ADSP.HT.5.9.c7-00004-HAMOA-1"
+            },
+            {
+              "path": "qcom/x1e80100/LENOVO/21N1/adsp_dtbs.elf"
+            },
+            {
+              "path": "qcom/x1e80100/LENOVO/21N1/cdsp_dtbs.elf"
+            },
+            {
+              "path": "qcom/x1e80100/LENOVO/21N1/qccdsp8380.mbn",
+              "version": "CDSP.HT.2.9.c1-00078-HAMOA-1"
+            },
+            {
+              "path": "qcom/x1e80100/LENOVO/83ED/adsp_dtbs.elf"
+            },
+            {
+              "path": "qcom/x1e80100/LENOVO/83ED/qcadsp8380.mbn",
+              "version": "ADSP.HT.5.9.c1-00059-HAMOA-1"
+            },
+            {
+              "path": "qcom/x1e80100/LENOVO/83ED/qcav1e8380.mbn",
+              "version": "CDSP.HT.2.9.c2-00051-HAMOA-1"
+            },
+            {
+              "path": "qcom/x1e80100/LENOVO/83ED/qccdsp8380.mbn",
+              "version": "CDSP.HT.2.9.c1-00075-HAMOA-1"
+            },
+            {
+              "path": "qcom/x1e80100/LENOVO/83ED/qcvss8380.mbn",
+              "version": "video-firmware.3.1-e5aea20c64cb6df9a1c9be99e206053b36424939"
+            },
+            {
+              "path": "qcom/x1e80100/LENOVO/83ED/cdsp_dtbs.elf"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.qcom and NOTICE.qcom for details",
+            "files": [
+              "LICENSE.qcom",
+              "NOTICE.qcom"
+            ],
+            "spdx": "LicenseRef-LICENSE.qcom"
+          },
+          "notes": "# qcom/sdm845\n\n# qcom/sm8250\n\n# Lenovo X13s\n\n# Radxa Dragon Q8B\n\n# Lenovo T14s G6\n\n# Lenovo Yoga Slim 7x\n\nBinary files supplied originally from\nhttp://releases.linaro.org/96boards/dragonboard410c/qualcomm/firmware/linux-board-support-package-r1036.1.zip\nhttp://releases.linaro.org/96boards/dragonboard845c/qualcomm/firmware/RB3_firmware_20221121000000-v5.zip\nhttps://releases.linaro.org/96boards/rb1/qualcomm/firmware/RB1_firmware_20230823-v2.zip\nhttps://releases.linaro.org/96boards/rb2/qualcomm/firmware/RB2_firmware_20230823-v2.zip\nhttp://releases.linaro.org/96boards/rb5/qualcomm/firmware/RB5_firmware_20210331-v4.zip\n\nadsp.mbn has been converted from 20-adsp_split/firmware/adsp.* using\nhttps://github.com/andersson/pil-squasher\n\ncdsp.mbn has been converted from 21-cdsp_split/firmware/cdsp.* using\nhttps://github.com/andersson/pil-squasher\n\n# qcom/glymur"
+        },
+        {
+          "files": [
+            {
+              "path": "qcom/glymur/adsp.mbn"
+            },
+            {
+              "path": "qcom/glymur/adsp_dtb.mbn",
+              "version": "LPAIDSP.HT.1.6.2-00064-GLYMUR-1"
+            },
+            {
+              "path": "qcom/glymur/cdsp.mbn"
+            },
+            {
+              "path": "qcom/glymur/cdsp_dtb.mbn",
+              "version": "CDSP.HT.3.3-00315-GLYMUR-1"
+            },
+            {
+              "path": "qcom/glymur/soccp.mbn"
+            },
+            {
+              "path": "qcom/glymur/soccp_dtb.mbn",
+              "version": "SOCCP.FW.2.1-00263-GLYMUR_SOCCP_PACK-1"
+            },
+            {
+              "path": "qcom/hawi/adsp.mbn"
+            },
+            {
+              "path": "qcom/hawi/adsp_dtb.mbn",
+              "version": "LPAIDSP.HT.1.6-00962.8-HAWI-1"
+            },
+            {
+              "path": "qcom/hawi/cdsp.mbn"
+            },
+            {
+              "path": "qcom/hawi/cdsp_dtb.mbn",
+              "version": "CDSP.HT.3.6-00670.2-HAWI-1"
+            },
+            {
+              "path": "qcom/kaanapali/adsp.mbn"
+            },
+            {
+              "path": "qcom/kaanapali/adsp_dtb.mbn",
+              "version": "LPAIDSP.HT.1.6.1-00035-KAANAPALI-1"
+            },
+            {
+              "path": "qcom/kaanapali/cdsp.mbn"
+            },
+            {
+              "path": "qcom/kaanapali/cdsp_dtb.mbn",
+              "version": "CDSP.HT.3.2.c1-00001-KAANAPALI-3"
+            },
+            {
+              "path": "qcom/kaanapali/soccp.mbn"
+            },
+            {
+              "path": "qcom/kaanapali/soccp_dtb.mbn",
+              "version": "SOCCP.FW.2.1-00204-KAANAPALI_SOCCP_PACK-1"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.qcom-3 and NOTICE.qcom for details",
+            "files": [
+              "LICENSE.qcom-3",
+              "NOTICE.qcom"
+            ],
+            "spdx": "LicenseRef-LICENSE.qcom-3"
+          },
+          "notes": "# qcom/hawi\n\n# qcom/kaanapali\n\n# qcom/maili"
+        },
+        {
+          "files": [
+            {
+              "path": "qcom/maili/adsp.mbn"
+            },
+            {
+              "path": "qcom/maili/adsp_dtb.mbn",
+              "version": "LPAIDSP.HT.1.6-00962.8-HAWI-1"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.qcom-3 and NOTICE.qcom for details",
+            "files": [
+              "LICENSE.qcom-3",
+              "NOTICE.qcom"
+            ],
+            "spdx": "LicenseRef-LICENSE.qcom-3"
+          },
+          "notes": "# qcom/qcs8300"
+        },
+        {
+          "files": [
+            {
+              "path": "qcom/qcs8300/cdsp0.mbn",
+              "version": "DSP.AT.1.0.1-00204-LEMANS-1"
+            },
+            {
+              "path": "qcom/sa8775p/adsp.mbn",
+              "version": "DSP.AT.1.0.1-00205-LEMANS-1"
+            },
+            {
+              "path": "qcom/sa8775p/cdsp0.mbn",
+              "version": "DSP.AT.1.0.1-00204-LEMANS-1"
+            },
+            {
+              "path": "qcom/sa8775p/cdsp1.mbn",
+              "version": "DSP.AT.1.0.1-00204-LEMANS-1"
+            },
+            {
+              "path": "qcom/sa8775p/gpdsp0.mbn",
+              "version": "DSP.AT.1.0.1-00204-LEMANS-1"
+            },
+            {
+              "path": "qcom/sa8775p/gpdsp1.mbn",
+              "version": "DSP.AT.1.0.1-00204-LEMANS-1"
+            },
+            {
+              "path": "qcom/nord/adsp.mbn"
+            },
+            {
+              "path": "qcom/nord/adsp1.mbn"
+            },
+            {
+              "path": "qcom/nord/adsp2.mbn"
+            },
+            {
+              "path": "qcom/nord/adsp_dtb.mbn"
+            },
+            {
+              "path": "qcom/nord/adsp1_dtb.mbn"
+            },
+            {
+              "path": "qcom/nord/adsp2_dtb.mbn",
+              "version": "HPASS.AT.1.0.1-00032-NORD-1"
+            },
+            {
+              "path": "qcom/nord/cdsp.mbn"
+            },
+            {
+              "path": "qcom/nord/cdsp_dtb.mbn",
+              "version": "NSP.AT.1.0-00579-NORD-1"
+            },
+            {
+              "path": "qcom/nord/soccp.mbn",
+              "version": "SOCCP.FW.2.2-00009.4-NORD_SOCCP_PACK-1"
+            }
+          ],
+          "links": [
+            {
+              "path": "qcom/qcs8300/adsp.mbn",
+              "target": "../sa8775p/adsp.mbn"
+            },
+            {
+              "path": "qcom/qcs8300/gpdsp0.mbn",
+              "target": "../sa8775p/gpdsp0.mbn"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.qcom-3 and NOTICE.qcom for details",
+            "files": [
+              "LICENSE.qcom-3",
+              "NOTICE.qcom"
+            ],
+            "spdx": "LicenseRef-LICENSE.qcom-3"
+          },
+          "notes": "# qcom/sa8775p\n\n# qcom/nord\n\n# qcom/sm8750"
+        },
+        {
+          "files": [
+            {
+              "path": "qcom/sm8750/adsp.mbn"
+            },
+            {
+              "path": "qcom/sm8750/adsp_dtb.mbn",
+              "version": "LPAIDSP.HT.1.2.c2-00080-PAKALA-1"
+            },
+            {
+              "path": "qcom/sm8750/cdsp.mbn"
+            },
+            {
+              "path": "qcom/sm8750/cdsp_dtb.mbn",
+              "version": "CDSP.HT.3.1-00889-PAKALA-1"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.qcom-2 and NOTICE.qcom for details",
+            "files": [
+              "LICENSE.qcom-2",
+              "NOTICE.qcom"
+            ],
+            "spdx": "LicenseRef-LICENSE.qcom-2"
+          },
+          "notes": "# qcom/eliza"
+        },
+        {
+          "files": [
+            {
+              "path": "qcom/eliza/cdsp.mbn"
+            },
+            {
+              "path": "qcom/eliza/cdsp_dtb.mbn",
+              "version": "CDSP.HT.3.1-00893-PAKALA-1"
+            },
+            {
+              "path": "qcom/eliza/adsp.mbn"
+            },
+            {
+              "path": "qcom/eliza/adsp_dtb.mbn",
+              "version": "LPAIDSP.HT.1.2.c2-00080-PAKALA-1"
+            },
+            {
+              "path": "qcom/x1e80100/adsp.mbn"
+            },
+            {
+              "path": "qcom/x1e80100/adsp_dtb.mbn",
+              "version": "ADSP.HT.5.9-00839-HAMOA-1"
+            },
+            {
+              "path": "qcom/x1e80100/cdsp.mbn"
+            },
+            {
+              "path": "qcom/x1e80100/cdsp_dtb.mbn",
+              "version": "CDSP.HT.2.9.c1-00094-HAMOA-1"
+            },
+            {
+              "path": "qcom/shikra/cdsp.mbn",
+              "version": "CDSP.VT.2.4.3-00131-SHIKRA-2"
+            },
+            {
+              "path": "qcom/shikra/lpaicp.mbn"
+            },
+            {
+              "path": "qcom/shikra/lpaicp_dtb.mbn",
+              "version": "LPAICP.FW.1.2-00186.1-SHIKRA_LPAICP_TEST-1"
+            },
+            {
+              "path": "qcom/shikra/cqs/qdsp6sw.mbn",
+              "version": "MPSS.JO.4.0-00281-SHIKRA_LWG_PACK-1"
+            }
+          ],
+          "links": [
+            {
+              "path": "qcom/x1e80100/Thundercomm/DEVKIT/qcadsp8380.mbn",
+              "target": "../../adsp.mbn"
+            },
+            {
+              "path": "qcom/x1e80100/Thundercomm/DEVKIT/adsp_dtbs.elf",
+              "target": "../../adsp_dtb.mbn"
+            },
+            {
+              "path": "qcom/x1e80100/Thundercomm/DEVKIT/qccdsp8380.mbn",
+              "target": "../../cdsp.mbn"
+            },
+            {
+              "path": "qcom/x1e80100/Thundercomm/DEVKIT/cdsp_dtbs.elf",
+              "target": "../../cdsp_dtb.mbn"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.qcom-3 and NOTICE.qcom for details",
+            "files": [
+              "LICENSE.qcom-3",
+              "NOTICE.qcom"
+            ],
+            "spdx": "LicenseRef-LICENSE.qcom-3"
+          },
+          "notes": "# qcom/x1e80100\n\n# qcom/shikra\n\n# Dell XPS13"
+        },
+        {
+          "files": [
+            {
+              "path": "qcom/x1e80100/dell/xps13-9345/adsp_dtbs.elf"
+            },
+            {
+              "path": "qcom/x1e80100/dell/xps13-9345/cdsp_dtbs.elf"
+            },
+            {
+              "path": "qcom/x1e80100/dell/xps13-9345/qcadsp8380.mbn",
+              "version": "ADSP.HT.5.9-00810-HAMOA-1"
+            },
+            {
+              "path": "qcom/x1e80100/dell/xps13-9345/qccdsp8380.mbn",
+              "version": "CDSP.HT.2.9.c1-00046-HAMOA-1"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.dell and NOTICE.qcom for details",
+            "files": [
+              "LICENSE.dell",
+              "NOTICE.qcom"
+            ],
+            "spdx": "LicenseRef-LICENSE.dell"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "qcom_q6v5_mss",
+      "description": "Qualcomm modem subsystem firmware",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "qcom/sdm845/mba.mbn"
+            },
+            {
+              "path": "qcom/sdm845/modem_nm.mbn",
+              "version": "MPSS.AT.4.0.c2-01365-SDM845_GEN_PACK-1"
+            }
+          ],
+          "links": [
+            {
+              "path": "qcom/sdm845/SHIFT/axolotl/mba.mbn",
+              "target": "../../mba.mbn"
+            },
+            {
+              "path": "qcom/sdm845/modem.mbn",
+              "target": "modem_nm.mbn"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.qcom and NOTICE.qcom for details",
+            "files": [
+              "LICENSE.qcom",
+              "NOTICE.qcom"
+            ],
+            "spdx": "LicenseRef-LICENSE.qcom"
+          },
+          "notes": "Binary files supplied originally from\nhttp://releases.linaro.org/96boards/dragonboard845c/qualcomm/firmware/RB3_firmware_20221121000000-v5.zip\n\nmodem.mbn has been converted from 28-modem/modem.* using\nhttps://github.com/andersson/pil-squasher"
+        }
+      ]
+    },
+    {
+      "driver": "Qualcomm ASoC tplg Firmware",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "qcom/eliza/eliza-cqs-evk-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/glymur/GLYMUR-CRD-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/glymur/ASUSTeK/UX3407NA/GLYMUR-ASUS-Zenbook-A14-UX3407NA-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/glymur/ASUSTeK/UX3607OA/GLYMUR-ASUS-Zenbook-A16-UX3607OA-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/glymur/LENOVO/22A8/Lenovo-ThinkPad-T14s-Gen-7-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/hawi/HAWI-MTP-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/kaanapali/Kaanapali-MTP-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/maili/MAILI-MTP-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/molokai/Motorola-Vantage-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/nord/NORD-RIDE-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/nord/NORD-RRD-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/qcm6490/QCM6490-IDP-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/qcs615/TALOS-EVK-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/qcs6490/radxa/dragon-q6a/QCS6490-Radxa-Dragon-Q6A-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/qcs6490/Thundercomm/RubikPi3/QCS6490-Thundercomm-RubikPi3-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/qcs6490/QCS6490-RB3Gen2-Industrial-Mezz-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/qcs6490/QCS6490-RB3Gen2-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/qcs8300/MONACO-EVK-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/qcs8300/arduino-monza-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/sa8775p/LEMANS-AXON-PRO-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/sa8775p/LEMANS-EVK-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/sc8280xp/LENOVO/21BX/audioreach-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/sc8280xp/microsoft/blackrock/SC8280XP-MICROSOFT-BLACKROCK-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/sc8280xp/radxa/dragon-q8b/SC8280XP-Radxa-Dragon-Q8B-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/shikra/shikra-cqs-evk-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/shikra/shikra-iqs-evk-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/sm8450/SM8450-HDK-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/sm8550/SM8550-HDK-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/sm8550/SM8550-QRD-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/sm8650/ayaneo/ps2/SM8650-APS2-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/sm8650/SM8650-HDK-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/sm8650/SM8650-QRD-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/sm8650/SM8650-MTP-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/sm8750/SM8750-MTP-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/sm8750/SM8750-QRD-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/x1e80100/LENOVO/21N1/X1E80100-LENOVO-Thinkpad-T14s-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/x1e80100/LENOVO/83ED/X1E80100-LENOVO-Yoga-Slim7x-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/x1e80100/LENOVO/91B6/X1E80100-LENOVO-IdeaCentre-Mini-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/x1e80100/X1E80100-EVK-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/x1e80100/ASUSTeK/vivobook-16/X1E80100-ASUS-Vivobook-16-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/x1e80100/ASUSTeK/vivobook-s15/X1E80100-ASUS-Vivobook-S15-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/x1e80100/ASUSTeK/zenbook-a14/X1E80100-ASUS-Zenbook-A14-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/x1e80100/X1E001DE-DEVKIT-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/x1e80100/X1E80100-ACER-SWIFT-14-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/x1e80100/X1E80100-CRD-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/x1e80100/X1E80100-MEDION-SPRCHRGD-14-S1-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/x1e80100/X1E80100-Microsoft-Surface-Pro-11-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/x1e80100/X1E80100-Romulus-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/x1e80100/X1E80100-TUXEDO-Elite-14-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/x1e80100/dell/inspiron-14-plus-7441/X1E80100-Dell-Inspiron-14p-7441-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/x1e80100/dell/latitude-7455/X1E80100-Dell-Latitude-7455-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/x1e80100/dell/xps13-9345/X1E80100-Dell-XPS-13-9345-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/x1e80100/hp/omnibook-x14/X1E80100-HP-OMNIBOOK-X14-tplg.bin",
+              "version": "v1.0.6"
+            },
+            {
+              "path": "qcom/x1e80100/X1P42100-Microsoft-Surface-Pro-12in-tplg.bin",
+              "version": "v1.0.6"
+            }
+          ],
+          "links": [
+            {
+              "path": "qcom/glymur/GLYMUR-ASUS-Zenbook-A14-UX3407NA-tplg.bin",
+              "target": "ASUSTeK/UX3407NA/GLYMUR-ASUS-Zenbook-A14-UX3407NA-tplg.bin"
+            },
+            {
+              "path": "qcom/glymur/GLYMUR-ASUS-Zenbook-A16-UX3607OA-tplg.bin",
+              "target": "ASUSTeK/UX3607OA/GLYMUR-ASUS-Zenbook-A16-UX3607OA-tplg.bin"
+            },
+            {
+              "path": "qcom/glymur/Lenovo-ThinkPad-T14s-Gen-7-tplg.bin",
+              "target": "LENOVO/22A8/Lenovo-ThinkPad-T14s-Gen-7-tplg.bin"
+            },
+            {
+              "path": "qcom/qcs6490/QCS6490-Radxa-Dragon-Q6A-tplg.bin",
+              "target": "radxa/dragon-q6a/QCS6490-Radxa-Dragon-Q6A-tplg.bin"
+            },
+            {
+              "path": "qcom/qcs6490/QCS6490-Thundercomm-RubikPi3-tplg.bin",
+              "target": "Thundercomm/RubikPi3/QCS6490-Thundercomm-RubikPi3-tplg.bin"
+            },
+            {
+              "path": "qcom/qcs9100/LEMANS-EVK-tplg.bin",
+              "target": "../sa8775p/LEMANS-EVK-tplg.bin"
+            },
+            {
+              "path": "qcom/sc8280xp/SC8280XP-LENOVO-X13S-tplg.bin",
+              "target": "LENOVO/21BX/audioreach-tplg.bin"
+            },
+            {
+              "path": "qcom/sc8280xp/SC8280XP-MICROSOFT-BLACKROCK-tplg.bin",
+              "target": "microsoft/blackrock/SC8280XP-MICROSOFT-BLACKROCK-tplg.bin"
+            },
+            {
+              "path": "qcom/x1e80100/X1E80100-LENOVO-Thinkpad-T14s-tplg.bin",
+              "target": "LENOVO/21N1/X1E80100-LENOVO-Thinkpad-T14s-tplg.bin"
+            },
+            {
+              "path": "qcom/x1e80100/X1E80100-LENOVO-Yoga-Slim7x-tplg.bin",
+              "target": "LENOVO/83ED/X1E80100-LENOVO-Yoga-Slim7x-tplg.bin"
+            },
+            {
+              "path": "qcom/x1e80100/X1E80100-LENOVO-IdeaCentre-Mini-tplg.bin",
+              "target": "LENOVO/91B6/X1E80100-LENOVO-IdeaCentre-Mini-tplg.bin"
+            },
+            {
+              "path": "qcom/x1e80100/X1E80100-ASUS-Vivobook-16-tplg.bin",
+              "target": "ASUSTeK/vivobook-16/X1E80100-ASUS-Vivobook-16-tplg.bin"
+            },
+            {
+              "path": "qcom/x1e80100/X1E80100-ASUS-Vivobook-S15-tplg.bin",
+              "target": "ASUSTeK/vivobook-s15/X1E80100-ASUS-Vivobook-S15-tplg.bin"
+            },
+            {
+              "path": "qcom/x1e80100/X1E80100-ASUS-Zenbook-A14-tplg.bin",
+              "target": "ASUSTeK/zenbook-a14/X1E80100-ASUS-Zenbook-A14-tplg.bin"
+            },
+            {
+              "path": "qcom/x1e80100/X1E80100-Dell-Inspiron-14p-7441-tplg.bin",
+              "target": "dell/inspiron-14-plus-7441/X1E80100-Dell-Inspiron-14p-7441-tplg.bin"
+            },
+            {
+              "path": "qcom/x1e80100/X1E80100-Dell-Latitude-7455-tplg.bin",
+              "target": "dell/latitude-7455/X1E80100-Dell-Latitude-7455-tplg.bin"
+            },
+            {
+              "path": "qcom/x1e80100/X1E80100-Dell-XPS-13-9345-tplg.bin",
+              "target": "dell/xps13-9345/X1E80100-Dell-XPS-13-9345-tplg.bin"
+            },
+            {
+              "path": "qcom/x1e80100/X1E80100-HP-OMNIBOOK-X14-tplg.bin",
+              "target": "hp/omnibook-x14/X1E80100-HP-OMNIBOOK-X14-tplg.bin"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.linaro for details",
+            "files": [
+              "LICENCE.linaro"
+            ],
+            "spdx": "BSD-3-Clause"
+          },
+          "notes": "DATE=26.11.2026\n\nOriginates from https://github.com/linux-msm/audioreach-topology.git"
+        }
+      ]
+    },
+    {
+      "driver": "qaic",
+      "description": "Qualcomm Cloud AI accelerators",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "qcom/aic100/fw1.bin"
+            },
+            {
+              "path": "qcom/aic100/fw10.bin"
+            },
+            {
+              "path": "qcom/aic100/fw2.bin",
+              "version": "NSP.AIC.1.20.2.0"
+            },
+            {
+              "path": "qcom/aic100/fw5.bin"
+            },
+            {
+              "path": "qcom/aic100/fw9.bin",
+              "version": "NSP.AIC.1.20.2.0"
+            },
+            {
+              "path": "qcom/aic100/sbl.bin",
+              "version": "SBL.AIC.1.20.2.1"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.qcom and NOTICE.qcom for details",
+            "files": [
+              "LICENSE.qcom",
+              "NOTICE.qcom"
+            ],
+            "spdx": "LicenseRef-LICENSE.qcom"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "qdu100",
+      "description": "Qualcomm DU firmware image files",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "qcom/qdu100/xbl_s.melf",
+              "version": "BOOT.MXF.2.3.3-00044.1-LASSEN-1"
+            },
+            {
+              "path": "qcom/qdu100/abl_userdebug.elf"
+            },
+            {
+              "path": "qcom/qdu100/aop_devcfg.mbn"
+            },
+            {
+              "path": "qcom/qdu100/aop.mbn",
+              "version": "AOP.CSM.1.0-00105-LASSEN_E-2"
+            },
+            {
+              "path": "qcom/qdu100/cpucp.elf"
+            },
+            {
+              "path": "qcom/qdu100/efs1.bin"
+            },
+            {
+              "path": "qcom/qdu100/efs2.bin"
+            },
+            {
+              "path": "qcom/qdu100/efs3.bin"
+            },
+            {
+              "path": "qcom/qdu100/fw_csm_gsi_3.0.elf"
+            },
+            {
+              "path": "qcom/qdu100/hypvm.mbn",
+              "version": "TZ.XF.5.26-00043-LASSENAAAAANAZT-4"
+            },
+            {
+              "path": "qcom/qdu100/mdmddr.mbn"
+            },
+            {
+              "path": "qcom/qdu100/multi_image.mbn"
+            },
+            {
+              "path": "qcom/qdu100/multi_image_qti.mbn"
+            },
+            {
+              "path": "qcom/qdu100/qdsp6sw_dtbs.elf"
+            },
+            {
+              "path": "qcom/qdu100/qupv3fw.elf"
+            },
+            {
+              "path": "qcom/qdu100/shrm.elf"
+            },
+            {
+              "path": "qcom/qdu100/tz.mbn",
+              "version": "TZ.XF.5.26-00043-LASSENAAAAANAZT-4"
+            },
+            {
+              "path": "qcom/qdu100/uefi.elf",
+              "version": "BOOT.MXF.2.3.3-00044.1-LASSEN-1"
+            },
+            {
+              "path": "qcom/qdu100/xbl_config.elf"
+            },
+            {
+              "path": "qcom/qdu100/xbl_ramdump.elf",
+              "version": "BOOT.MXF.2.3.3-00044.1-LASSEN-1"
+            },
+            {
+              "path": "qcom/qdu100/zeros_1sector.bin"
+            },
+            {
+              "path": "qcom/qdu100/qdsp6sw.mbn.xz"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.qcom and NOTICE.qcom for details",
+            "files": [
+              "LICENSE.qcom",
+              "NOTICE.qcom"
+            ],
+            "spdx": "LicenseRef-LICENSE.qcom"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "qcom-geni-se",
+      "description": "Qualcomm QUPv3 firmware image file",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "qcom/eliza/qupv3fw.elf"
+            },
+            {
+              "path": "qcom/sa8775p/qupv3fw.elf"
+            },
+            {
+              "path": "qcom/nord/qupv3fw.elf"
+            },
+            {
+              "path": "qcom/qcs615/qupv3fw.elf"
+            },
+            {
+              "path": "qcom/qcs8300/qupv3fw.elf"
+            },
+            {
+              "path": "qcom/x1e80100/qupv3fw.elf"
+            },
+            {
+              "path": "qcom/shikra/qupv3fw.elf"
+            },
+            {
+              "path": "qcom/qcm6490/qupv3fw.elf"
+            }
+          ],
+          "links": [
+            {
+              "path": "qcom/qcs6490/qupv3fw.elf",
+              "target": "../qcm6490/qupv3fw.elf"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.qcom-3 and NOTICE.qcom for details",
+            "files": [
+              "LICENSE.qcom-3",
+              "NOTICE.qcom"
+            ],
+            "spdx": "LicenseRef-LICENSE.qcom-3"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "sdx61",
+      "description": "Qualcomm SDX61 firmware image file for Foxconn vendor",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "qcom/sdx61/foxconn/prog_firehose_lite.elf",
+              "version": "BOOT.MXF.1.1.1-00277-Olympic-1"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.qcom and NOTICE.qcom for details",
+            "files": [
+              "LICENSE.qcom",
+              "NOTICE.qcom"
+            ],
+            "spdx": "LicenseRef-LICENSE.qcom"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "sdx35",
+      "description": "Qualcomm SDX35 firmware image file for Foxconn vendor",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "qcom/sdx35/foxconn/xbl_s_devprg_ns.melf",
+              "version": "BOOT.MXF.2.3-00430-KUNO_E-1"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.qcom and NOTICE.qcom for details",
+            "files": [
+              "LICENSE.qcom",
+              "NOTICE.qcom"
+            ],
+            "spdx": "LicenseRef-LICENSE.qcom"
+          }
+        }
+      ]
+    },
+    {
+      "driver": "qcusb4",
+      "description": "Qualcomm USB4 Router firmware",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "qcom/glymur/usb4.bin",
+              "version": "2.2.80"
+            },
+            {
+              "path": "qcom/glymur/usb4_v2.bin",
+              "version": "3.2.80"
+            },
+            {
+              "path": "qcom/x1e80100/usb4.bin",
+              "version": "2.2.71"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENSE.qcom-3 and NOTICE.qcom-usb4 for details",
+            "files": [
+              "LICENSE.qcom-3",
+              "NOTICE.qcom-usb4"
+            ],
+            "spdx": "LicenseRef-LICENSE.qcom-3"
+          }
+        }
+      ]
+    }
+  ]
+}

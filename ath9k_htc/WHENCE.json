@@ -1,0 +1,74 @@
+{
+  "$schema": "../whence.schema.json",
+  "schema_version": 2,
+  "entries": [
+    {
+      "driver": "ath9k_htc",
+      "description": "Atheros HTC devices (USB)",
+      "sections": [
+        {
+          "files": [
+            {
+              "path": "ar9271.fw",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "ar7010.fw",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "ar7010_1_1.fw",
+              "architectures": [
+                "all"
+              ]
+            },
+            {
+              "path": "htc_9271.fw",
+              "architectures": [
+                "all"
+              ],
+              "version": "1.3.1"
+            },
+            {
+              "path": "htc_7010.fw",
+              "architectures": [
+                "all"
+              ],
+              "version": "1.3.1"
+            }
+          ],
+          "license": {
+            "text": "Redistributable. See LICENCE.atheros-firmware for details",
+            "files": [
+              "LICENCE.atheros-firmware"
+            ],
+            "spdx": "LicenseRef-LICENCE.atheros-firmware"
+          }
+        },
+        {
+          "files": [
+            {
+              "path": "ath9k_htc/htc_7010-1.4.0.fw",
+              "version": "1.4.0"
+            },
+            {
+              "path": "ath9k_htc/htc_9271-1.4.0.fw",
+              "version": "1.4.0"
+            }
+          ],
+          "license": {
+            "text": "Free software. See LICENCE.open-ath9k-htc-firmware for details",
+            "files": [
+              "LICENCE.open-ath9k-htc-firmware"
+            ],
+            "spdx": "LicenseRef-LICENCE.open-ath9k-htc-firmware"
+          }
+        }
+      ]
+    }
+  ]
+}
